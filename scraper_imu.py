@@ -315,7 +315,10 @@ def _processa_task_delibera(task: dict) -> dict | None:
     }
 
 
-def _processa_task_regolamento(task: dict) -> tuple[str, dict]:
+def _processa_task_regolamento(task: dict) -> tuple[str, dict] | None:
+    # Oltre la scadenza, o senza link con key, il regolamento resta da fare al run successivo
+    if _SCADENZA and time.time() > _SCADENZA:
+        return None
     anno = task["anno"]
     regione = task["regione"]
     pr = task["pr"]
@@ -323,14 +326,10 @@ def _processa_task_regolamento(task: dict) -> tuple[str, dict]:
     fn = task["fn"]
     fn_am = task["fn_am"]
 
-    url_reg = recupera_url_con_key(anno, regione, pr, cc, fn, tipo_cod="R") or (
-        f"{DOWNLOAD_LIB_URL}?{urlencode({'nome': fn})}"
-    )
-    url_am = ""
-    if fn_am:
-        url_am = recupera_url_con_key(anno, regione, pr, cc, fn_am, tipo_cod="R") or (
-            f"{DOWNLOAD_LIB_URL}?{urlencode({'nome': fn_am})}"
-        )
+    url_reg = recupera_url_con_key(anno, regione, pr, cc, fn, tipo_cod="R")
+    url_am = recupera_url_con_key(anno, regione, pr, cc, fn_am, tipo_cod="R") if fn_am else ""
+    if not url_reg or (fn_am and not url_am):
+        return None
 
     record = {
         "codice_catastale": cc,
@@ -432,7 +431,11 @@ def main():
 
                 if task_reg:
                     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
-                        for reg_key, rec in ex.map(_processa_task_regolamento, task_reg):
+                        for esito in ex.map(_processa_task_regolamento, task_reg):
+                            if esito is None:
+                                completo = False
+                                continue
+                            reg_key, rec = esito
                             regolamenti_links[reg_key] = rec
                             nuovi_link_reg += 1
 
