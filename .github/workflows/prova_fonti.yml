@@ -7,4 +7,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install requests && python .github/sonda/sonda.py
+      - run: pip install requests openpyxl && python .github/sonda/sonda.py
