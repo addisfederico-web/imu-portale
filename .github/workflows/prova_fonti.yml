@@ -7,8 +7,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          mkdir out
-          curl -sS --max-time 400 -o out/dataflow.xml "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/all/latest?detail=allstubs" || true
-          ls -la out
-      - uses: actions/upload-artifact@v4
-        with: {name: dataflow, path: out}
+          curl -sS --max-time 400 -o df.xml "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/all/latest?detail=allstubs" || true
+          python3 - <<'PY'
+          import re
+          x=open('df.xml',encoding='utf-8').read()
+          for m in re.finditer(r'<structure:Dataflow id="([^"]+)".*?</structure:Dataflow>',x,re.S):
+              b=m.group(0); n=re.search(r'<common:Name xml:lang="it">([^<]*)',b)
+              n=n.group(1) if n else ''
+              if re.search(r'delitt|reati|crimin|ricettiv|abitaz|edifici|permessi|compravend',n,re.I): print('DF',m.group(1),'|',n)
+          PY
