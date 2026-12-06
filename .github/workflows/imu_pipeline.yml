@@ -94,3 +94,15 @@ jobs:
               break
             fi
           done
+
+      - name: Salva i progressi anche se il run è stato interrotto
+        if: cancelled() || failure()
+        run: |
+          python estrai_aliquote_imu.py || true
+          rm -rf atti_imu_delibere
+          git add -A export_imu indici_csv manifest_imu.json
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Aggiorna dati IMU (salvataggio dopo interruzione)"
+            git pull -q --rebase origin main
+            git push -q origin main
+          fi
