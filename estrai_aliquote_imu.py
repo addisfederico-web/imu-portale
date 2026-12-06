@@ -5,6 +5,7 @@ import glob
 import json
 import os
 import re
+import time
 from collections import defaultdict
 from typing import Any, Dict, List
 from urllib.parse import urlencode
@@ -15,7 +16,7 @@ MANIFEST_FILE = "manifest_imu.json"
 EXPORT_DIR = "export_imu"
 DEFAULT_FLUSH_OGNI_FILE = 250
 DEFAULT_WORKERS = min(4, os.cpu_count() or 2)
-MAX_PAGINE_OCR = 4
+MAX_PAGINE_OCR = 10
 OCR_DPI = 150
 DOWNLOAD_LIB_URL = (
     "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/"
@@ -453,8 +454,14 @@ def leggi_intero_env(nome_var: str, predefinito: int | None) -> int | None:
         return predefinito
 
 
-def elabora_singolo_pdf(task: tuple[str, Dict[str, Any], str]) -> tuple[str, Dict[str, Any], List[Dict[str, Any]]]:
+def elabora_singolo_pdf(
+    task: tuple[str, Dict[str, Any], str],
+) -> tuple[str, Dict[str, Any], List[Dict[str, Any]]] | None:
     pdf_path, meta, anno_env = task
+    # Oltre la scadenza il PDF non viene elaborato: non finisce nei CSV e lo scraper lo riprende al run successivo.
+    scadenza = float(os.environ.get("SCADENZA_ESTRAZIONE_EPOCH") or 0)
+    if scadenza and time.time() > scadenza:
+        return None
     nome_file, anno, regione, comune, cc, _ = interpreta_percorso_pdf(pdf_path, anno_env)
     if meta:
         cc = meta.get("codice_catastale") or cc
@@ -622,10 +629,13 @@ def main():
         return
 
     with concurrent.futures.ProcessPoolExecutor(max_workers=num_workers) as executor:
-        for idx, (anno, riep_row, cat_rows) in enumerate(
-            executor.map(elabora_singolo_pdf, da_elaborare, chunksize=8),
+        for idx, esito in enumerate(
+            executor.map(elabora_singolo_pdf, da_elaborare, chunksize=1),
             start=1,
         ):
+            if esito is None:
+                continue
+            anno, riep_row, cat_rows = esito
             risultati[(anno, riep_row["file_pdf"])] = (riep_row, cat_rows)
 
             if idx % flush_ogni == 0:

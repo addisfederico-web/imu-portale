@@ -368,6 +368,7 @@ def main():
     global _SCADENZA
     _SCADENZA = time.time() + max_minuti * 60 if max_minuti else 0.0
     completo = True
+    in_coda_totale = 0  # MAX_ATTIVITA_PER_RUN vale per tutto il run, non per singolo anno
 
     gia_estratti = atti_gia_estratti()
     anni = risolvi_anni_target()
@@ -503,9 +504,14 @@ def main():
                     "note": _get_ci(row, "NOTE", "OGGETTO", "DESCRIZIONE"),
                 })
 
-        if max_atti > 0 and len(tasks_d) > max_atti:
-            tasks_d = tasks_d[:max_atti]
-            print(f"  Limite MAX_ATTIVITA_PER_RUN attivo: {len(tasks_d)} PDF in coda.", flush=True)
+        troncato_da_limite = False
+        if max_atti > 0:
+            disponibili = max(0, max_atti - in_coda_totale)
+            if len(tasks_d) > disponibili:
+                troncato_da_limite = True
+                tasks_d = tasks_d[:disponibili]
+                print(f"  Limite MAX_ATTIVITA_PER_RUN attivo: {len(tasks_d)} PDF in coda.", flush=True)
+        in_coda_totale += len(tasks_d)
 
         scaricati_anno = 0
         if tasks_d:
@@ -521,7 +527,6 @@ def main():
                         print(f"    Scaricate {scaricati_anno} delibere per {anno}...", flush=True)
                         save_manifest(manifest)
 
-        troncato_da_limite = max_atti > 0 and len(tasks_d) >= max_atti
         scadenza_raggiunta = bool(_SCADENZA) and time.time() > _SCADENZA
         anno_completo = not troncato_da_limite and not scadenza_raggiunta
         if anno_completo:
@@ -545,10 +550,10 @@ def main():
         f"Nuovi link regolamenti: {nuovi_link_reg}",
         flush=True,
     )
-    github_output = os.environ.get("GITHUB_OUTPUT")
-    if github_output:
-        with open(github_output, "a", encoding="utf-8") as f:
-            f.write(f"completo={'true' if completo else 'false'}\n")
+    esito_file = os.environ.get("SCRAPER_ESITO")
+    if esito_file:
+        with open(esito_file, "w", encoding="utf-8") as f:
+            f.write("completo" if completo else "incompleto")
 
 
 if __name__ == "__main__":

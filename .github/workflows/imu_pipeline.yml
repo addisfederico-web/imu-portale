@@ -1,48 +1,31 @@
-name: Aggiorna IMU per Anno
+name: Aggiorna IMU
 
+# Ogni giorno controlla gli indici MEF di tutti gli anni (dal 2014 all'anno prossimo) ed elabora
+# solo i documenti non ancora presenti nei CSV. Lo storico si completa da solo un blocco al giorno;
+# poi il run si limita a trovare i documenti nuovi o aggiornati.
 on:
   schedule:
-    # Ogni giorno: controlla i nuovi documenti degli anni con prospetto standard (2025 -> anno prossimo)
     - cron: "17 3 * * *"
   workflow_dispatch:
-    inputs:
-      anno_corrente:
-        description: "Anno da processare (es. 2024). Vuoto = tutti gli anni dal 2025 all'anno prossimo"
-        required: false
-        default: ""
-      anno_minimo:
-        description: "Ultimo anno storico da raggiungere prima di fermarsi"
-        required: false
-        default: "2014"
-      auto_continua:
-        description: "Avvia automaticamente l'anno precedente al termine"
-        required: false
-        default: "false"
-        type: choice
-        options:
-          - "false"
-          - "true"
-      esegui_estrazione:
-        description: "Esegui estrazione CSV dopo il download"
-        required: false
-        default: "true"
-        type: choice
-        options:
-          - "true"
-          - "false"
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: imu-pipeline
   cancel-in-progress: false
 
+env:
+  ANNO_MINIMO: "2014"
+  # Tempo massimo di lavoro per run (minuti): tiene il consumo sotto i minuti mensili di Actions
+  MINUTI_MASSIMI: "50"
+  # PDF per blocco: dopo ogni blocco i CSV vengono salvati e i PDF eliminati
+  PDF_PER_BLOCCO: "200"
+
 jobs:
   aggiorna-imu:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 90
 
     steps:
       - name: Checkout repository
@@ -63,73 +46,39 @@ jobs:
         run: |
           pip install -r requirements.txt
 
-      - name: Determina gli anni da processare
-        id: anni
-        run: |
-          if [ -n "${{ github.event.inputs.anno_corrente }}" ]; then
-            echo "anni=${{ github.event.inputs.anno_corrente }}" >> "$GITHUB_OUTPUT"
-          else
-            PROSSIMO=$(( $(date +%Y) + 1 ))
-            echo "anni=$(seq -s ' ' "$PROSSIMO" -1 2025)" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Esegui scraper IMU
-        id: scraper
-        env:
-          ANNI_IMU: ${{ steps.anni.outputs.anni }}
-          MAX_MINUTI_SCRAPER: "300"
-        run: |
-          python scraper_imu.py
-
-      - name: Estrai aliquote IMU per anno in CSV
-        if: always() && (github.event.inputs.esegui_estrazione || 'true') == 'true'
-        env:
-          ANNI_IMU: ${{ steps.anni.outputs.anni }}
-        run: |
-          python estrai_aliquote_imu.py
-
-      - name: Commit e push progressi IMU
-        if: always()
+      - name: Scarica ed elabora i documenti nuovi
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # I PDF servono solo per l'estrazione e non vengono salvati nella repo (vedi .gitignore)
-          git add -A export_imu indici_csv manifest_imu.json
-          git status --short
-          if ! git diff --cached --quiet; then
-            git commit -m "Aggiorna dati e CSV IMU anni ${{ steps.anni.outputs.anni }}"
-          fi
-          git pull --rebase --autostash origin main
-          git push origin main
 
-      - name: Avvia automaticamente l'anno successivo da processare
-        if: always() && steps.scraper.outcome == 'success' && github.event.inputs.anno_corrente != '' && (github.event.inputs.auto_continua || 'false') == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GH_PAT != '' && secrets.GH_PAT || secrets.GITHUB_TOKEN }}
-          WORKFLOW_FILE: ${{ github.event.workflow_path }}
-          ANNO_ATTUALE: ${{ github.event.inputs.anno_corrente }}
-          ANNO_MIN: ${{ github.event.inputs.anno_minimo || '2014' }}
-          ESTRAI: ${{ github.event.inputs.esegui_estrazione || 'true' }}
-          COMPLETO: ${{ steps.scraper.outputs.completo }}
-        run: |
-          if [ "$COMPLETO" = "true" ]; then
-            NEXT_ANNO=$((ANNO_ATTUALE - 1))
-          else
-            echo "Anno $ANNO_ATTUALE non completato entro il tempo massimo: riparte lo stesso anno"
-            NEXT_ANNO=$ANNO_ATTUALE
-          fi
-          WF_NAME="${WORKFLOW_FILE##*/}"
-          if [ -z "$WF_NAME" ]; then
-            echo "Errore: impossibile determinare il nome del file workflow"
-            exit 1
-          fi
-          if [ "$NEXT_ANNO" -ge "$ANNO_MIN" ]; then
-            echo "Avvio automatico IMU per anno $NEXT_ANNO tramite $WF_NAME..."
-            gh workflow run "$WF_NAME" \
-              -f anno_corrente="$NEXT_ANNO" \
-              -f anno_minimo="$ANNO_MIN" \
-              -f auto_continua="true" \
-              -f esegui_estrazione="$ESTRAI"
-          else
-            echo "Tutti gli anni fino a $ANNO_MIN completati!"
-          fi
+          export ANNI_IMU="$(seq -s ' ' $(( $(date +%Y) + 1 )) -1 "$ANNO_MINIMO")"
+          export SCRAPER_ESITO="$RUNNER_TEMP/esito_scraper"
+          export MAX_ATTIVITA_PER_RUN="$PDF_PER_BLOCCO"
+          FINE=$(( SECONDS + MINUTI_MASSIMI * 60 ))
+          BLOCCO=0
+
+          while [ "$SECONDS" -lt "$FINE" ]; do
+            BLOCCO=$(( BLOCCO + 1 ))
+            export MAX_MINUTI_SCRAPER=$(( (FINE - SECONDS) / 60 + 1 ))
+            # L'estrazione (OCR delle scansioni) può sforare di poco: oltre, i PDF restano per il run successivo
+            export SCADENZA_ESTRAZIONE_EPOCH=$(( $(date +%s) + FINE - SECONDS + 15 * 60 ))
+            echo "::group::Blocco $BLOCCO (anni $ANNI_IMU)"
+            python scraper_imu.py
+            python estrai_aliquote_imu.py
+            rm -rf atti_imu_delibere
+            echo "::endgroup::"
+
+            git add -A export_imu indici_csv manifest_imu.json
+            if git diff --cached --quiet; then
+              echo "Nessun dato nuovo in questo blocco."
+              break
+            fi
+            git commit -q -m "Aggiorna dati IMU (blocco $BLOCCO)"
+            git pull -q --rebase origin main
+            git push -q origin main
+
+            if [ "$(cat "$SCRAPER_ESITO" 2>/dev/null)" = "completo" ]; then
+              echo "Tutti i documenti disponibili sono elaborati."
+              break
+            fi
+          done

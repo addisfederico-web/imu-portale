@@ -19,8 +19,10 @@ Formato di tutti i CSV: UTF-8, separatore `;`, così le virgole dei numeri non s
 
 `indici_csv/` contiene gli indici scaricati dal MEF; `manifest_imu.json` tiene traccia dei documenti già elaborati.
 
-## Aggiornamento
+## Aggiornamento (automatico)
 
-Il workflow `Aggiorna IMU per Anno` gira ogni giorno e controlla i nuovi documenti dal 2025 all'anno prossimo. I PDF vengono scaricati, elaborati e poi scartati: nella repo restano solo i CSV.
+Il workflow `Aggiorna IMU` gira ogni giorno da solo e controlla gli indici MEF di tutti gli anni, dal 2014 all'anno prossimo. Elabora solo i documenti che non sono ancora nei CSV: quelli già elaborati non vengono mai riscaricati.
 
-Per un anno specifico (es. lo storico) avviarlo a mano indicando `anno_corrente`; con `auto_continua = true` prosegue da solo con gli anni precedenti fino ad `anno_minimo`, riprendendo lo stesso anno se non finisce entro il tempo massimo.
+- Lavora a blocchi (`PDF_PER_BLOCCO`) per al massimo `MINUTI_MASSIMI` al giorno: lo storico si completa da solo nei primi giorni o settimane, poi il run trova solo i documenti nuovi o aggiornati in pochi minuti.
+- Dopo ogni blocco i CSV vengono salvati e i PDF eliminati: nella repo restano solo i CSV.
+- PDF senza testo selezionabile (scansioni): OCR in italiano sulle prime 10 pagine.
