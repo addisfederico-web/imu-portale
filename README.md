@@ -1,4 +1,4 @@
-# imu-portale-immobiliare
+# imu-portale
 
 Aliquote IMU di ogni comune, per anno, dai dati del Dipartimento delle Finanze (MEF), con i link a delibere e regolamenti.
 
