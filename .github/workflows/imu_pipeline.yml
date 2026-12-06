@@ -1,0 +1,135 @@
+name: Aggiorna IMU per Anno
+
+on:
+  schedule:
+    # Ogni giorno: controlla i nuovi documenti degli anni con prospetto standard (2025 -> anno prossimo)
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+    inputs:
+      anno_corrente:
+        description: "Anno da processare (es. 2024). Vuoto = tutti gli anni dal 2025 all'anno prossimo"
+        required: false
+        default: ""
+      anno_minimo:
+        description: "Ultimo anno storico da raggiungere prima di fermarsi"
+        required: false
+        default: "2014"
+      auto_continua:
+        description: "Avvia automaticamente l'anno precedente al termine"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      esegui_estrazione:
+        description: "Esegui estrazione CSV dopo il download"
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: imu-pipeline
+  cancel-in-progress: false
+
+jobs:
+  aggiorna-imu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Installa dipendenze di sistema per OCR e PDF
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-ita poppler-utils
+
+      - name: Installa dipendenze Python
+        run: |
+          pip install -r requirements.txt
+
+      - name: Determina gli anni da processare
+        id: anni
+        run: |
+          if [ -n "${{ github.event.inputs.anno_corrente }}" ]; then
+            echo "anni=${{ github.event.inputs.anno_corrente }}" >> "$GITHUB_OUTPUT"
+          else
+            PROSSIMO=$(( $(date +%Y) + 1 ))
+            echo "anni=$(seq -s ' ' "$PROSSIMO" -1 2025)" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Esegui scraper IMU
+        id: scraper
+        env:
+          ANNI_IMU: ${{ steps.anni.outputs.anni }}
+          MAX_MINUTI_SCRAPER: "300"
+        run: |
+          python scraper_imu.py
+
+      - name: Estrai aliquote IMU per anno in CSV
+        if: always() && (github.event.inputs.esegui_estrazione || 'true') == 'true'
+        env:
+          ANNI_IMU: ${{ steps.anni.outputs.anni }}
+        run: |
+          python estrai_aliquote_imu.py
+
+      - name: Commit e push progressi IMU
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # I PDF servono solo per l'estrazione e non vengono salvati nella repo (vedi .gitignore)
+          git add -A export_imu indici_csv manifest_imu.json
+          git status --short
+          if ! git diff --cached --quiet; then
+            git commit -m "Aggiorna dati e CSV IMU anni ${{ steps.anni.outputs.anni }}"
+          fi
+          git pull --rebase --autostash origin main
+          git push origin main
+
+      - name: Avvia automaticamente l'anno successivo da processare
+        if: always() && steps.scraper.outcome == 'success' && github.event.inputs.anno_corrente != '' && (github.event.inputs.auto_continua || 'false') == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT != '' && secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          WORKFLOW_FILE: ${{ github.event.workflow_path }}
+          ANNO_ATTUALE: ${{ github.event.inputs.anno_corrente }}
+          ANNO_MIN: ${{ github.event.inputs.anno_minimo || '2014' }}
+          ESTRAI: ${{ github.event.inputs.esegui_estrazione || 'true' }}
+          COMPLETO: ${{ steps.scraper.outputs.completo }}
+        run: |
+          if [ "$COMPLETO" = "true" ]; then
+            NEXT_ANNO=$((ANNO_ATTUALE - 1))
+          else
+            echo "Anno $ANNO_ATTUALE non completato entro il tempo massimo: riparte lo stesso anno"
+            NEXT_ANNO=$ANNO_ATTUALE
+          fi
+          WF_NAME="${WORKFLOW_FILE##*/}"
+          if [ -z "$WF_NAME" ]; then
+            echo "Errore: impossibile determinare il nome del file workflow"
+            exit 1
+          fi
+          if [ "$NEXT_ANNO" -ge "$ANNO_MIN" ]; then
+            echo "Avvio automatico IMU per anno $NEXT_ANNO tramite $WF_NAME..."
+            gh workflow run "$WF_NAME" \
+              -f anno_corrente="$NEXT_ANNO" \
+              -f anno_minimo="$ANNO_MIN" \
+              -f auto_continua="true" \
+              -f esegui_estrazione="$ESTRAI"
+          else
+            echo "Tutti gli anni fino a $ANNO_MIN completati!"
+          fi
