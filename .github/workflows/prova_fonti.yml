@@ -6,24 +6,9 @@ jobs:
   prova:
     runs-on: ubuntu-latest
     steps:
-      - name: OMI storico
-        run: |
-          OMI="https://www1.agenziaentrate.gov.it/servizi/geopoi_omi"
-          for s in 20161 20261; do
-            curl -s -A "Mozilla/5.0" -e "$OMI/index.htm" "$OMI/stampaomi.php?G015/SS00000473/$s/R/B1/0/0" -o /tmp/s.html
-            echo "== $s"; python3 -c "
-          import re,sys
-          h=open('/tmp/s.html',encoding='utf-8',errors='replace').read()
-          for tr in re.findall(r'<tr[^>]*>(.*?)</tr>',h,re.S):
-              c=[re.sub(r'<[^>]*>','',v).strip() for v in re.findall(r'<td[^>]*>(.*?)</td>',tr,re.S)]
-              if len(c)==8: print(c)
-          "
-          done
-          for i in 1 2 3; do curl -s -o /dev/null -w "perimetri try $i: %{http_code} %{size_download}\n" -A "Mozilla/5.0" -e "$OMI/index.htm" "$OMI/perimetri.php?id=1&prov=OT&codcom=&semestre=20252&formato=kml"; curl -s -o /dev/null -w "perimetri SS 20252: %{http_code} %{size_download}\n" -A "Mozilla/5.0" -e "$OMI/index.htm" "$OMI/perimetri.php?id=1&prov=SS&codcom=&semestre=20252&formato=kml"; sleep 20; done
-      - name: Istat SDMX
-        continue-on-error: true
-        run: |
-          curl -sS --max-time 300 -o /tmp/df.xml -w "esploradati dataflow: %{http_code} %{size_download} %{time_total}s\n" "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/all/latest?detail=allstubs" || true
-          grep -oE 'id="[^"]*"[^>]*' /tmp/df.xml | grep -iE "DELIT|CRIM|REAT" | head -20 || true
-          grep -oE '<common:Name xml:lang="it">[^<]*(elitt|reat)[^<]*' /tmp/df.xml | head || true
-          curl -sS --max-time 120 -o /tmp/a -w "sdmx.istat.it: %{http_code} %{size_download}\n" "https://sdmx.istat.it/SDMXWS/rest/dataflow/IT1/all/latest?detail=allstubs" || true
+      - run: |
+          mkdir out
+          curl -sS --max-time 400 -o out/dataflow.xml "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/all/latest?detail=allstubs" || true
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with: {name: dataflow, path: out}
