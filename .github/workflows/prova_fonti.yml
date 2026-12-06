@@ -10,18 +10,12 @@ jobs:
         run: |
           UA="Mozilla/5.0 (X11; Linux x86_64) dati-portale-immobiliare/1.0"
           OMI="https://www1.agenziaentrate.gov.it/servizi/geopoi_omi"
-          p() { echo "=== $1"; curl -sS -L -A "$UA" -e "$OMI/index.htm" --max-time 90 -o /tmp/o -w "HTTP %{http_code} size %{size_download}\n" "$1"; head -c ${2:-300} /tmp/o | tr -d '\0' ; echo; }
+          p() { echo "=== $1"; curl -sS -L -A "$UA" -e "$OMI/index.htm" --max-time 60 -o /tmp/o -w "HTTP %{http_code} size %{size_download}\n" "$1" || true; head -c ${2:-300} /tmp/o | tr -d '\0' || true; echo; }
           p "$OMI/zoneomi.php?richiesta=5" 2000
-          p "$OMI/zoneomi.php?richiesta=1"
-          p "$OMI/zoneomi.php?richiesta=2&prov=SS" 
-          p "$OMI/zoneomi.php?richiesta=3&codcom=G015" 600
-          p "$OMI/zoneomi.php?richiesta=8&codcom=G015&semestre=20101&zo=B1" 600
-          p "$OMI/zoneomi.php?richiesta=8&codcom=G015&semestre=20251&zo=B1" 600
+          p "$OMI/perimetri.php?id=1&prov=SS&codcom=&semestre=20261&formato=kml" 100
+          p "$OMI/perimetri.php?id=1&prov=SS&codcom=G015&semestre=20261&formato=kml" 100
+          p "$OMI/stampaomi.php?G015/SS00000473/20101/R/B1/0/0" 1500
           p "$OMI/perimetri.php?id=1&prov=SS&codcom=&semestre=20251&formato=kml" 100
-          p "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv" 400
-          p "https://www.istat.it/it/archivio/6789" 200
-          p "https://demo.istat.it/data/posas/POSAS_2025_it_Comuni.zip" 50
-          p "https://demo.istat.it/data/d7b/D7B2024.csv.zip" 50
           p "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1" 300
           p "https://idrogeo.isprambiente.it/api/pir/comuni/90047" 600
           p "https://www.isprambiente.gov.it/it/attivita/suolo-e-territorio/suolo/il-consumo-di-suolo/i-dati-sul-consumo-di-suolo" 100
