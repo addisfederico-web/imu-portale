@@ -63,36 +63,39 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          export ANNI_IMU="$(seq -s ' ' $(( $(date +%Y) + 1 )) -1 "$ANNO_MINIMO")"
+          ANNI="$(seq -s ' ' $(( $(date +%Y) + 1 )) -1 "$ANNO_MINIMO")"
           export SCRAPER_ESITO="$RUNNER_TEMP/esito_scraper"
           export MAX_ATTIVITA_PER_RUN="$PDF_PER_BLOCCO"
           FINE=$(( SECONDS + MINUTI_MASSIMI * 60 ))
-          BLOCCO=0
 
-          while [ "$SECONDS" -lt "$FINE" ]; do
-            BLOCCO=$(( BLOCCO + 1 ))
-            export MAX_MINUTI_SCRAPER=$(( (FINE - SECONDS) / 60 + 1 ))
-            # L'estrazione (OCR delle scansioni) può sforare di poco: oltre, i PDF restano per il run successivo
-            export SCADENZA_ESTRAZIONE_EPOCH=$(( $(date +%s) + FINE - SECONDS + 15 * 60 ))
-            echo "::group::Blocco $BLOCCO (anni $ANNI_IMU)"
-            python scraper_imu.py
-            python estrai_aliquote_imu.py
-            rm -rf atti_imu_delibere
-            echo "::endgroup::"
+          # Un anno alla volta; per ogni anno blocchi di PDF finché l'anno è completo.
+          # Dopo ogni blocco i CSV vengono salvati e i PDF eliminati.
+          for ANNO in $ANNI; do
+            BLOCCO=0
+            while [ "$SECONDS" -lt "$FINE" ]; do
+              BLOCCO=$(( BLOCCO + 1 ))
+              export ANNI_IMU="$ANNO"
+              export MAX_MINUTI_SCRAPER=$(( (FINE - SECONDS) / 60 + 1 ))
+              # L'estrazione (OCR delle scansioni) può sforare di poco: oltre, i PDF restano per il run successivo
+              export SCADENZA_ESTRAZIONE_EPOCH=$(( $(date +%s) + FINE - SECONDS + 15 * 60 ))
+              echo "::group::Anno $ANNO, blocco $BLOCCO"
+              python scraper_imu.py
+              python estrai_aliquote_imu.py
+              rm -rf atti_imu_delibere
+              echo "::endgroup::"
 
-            git add -A export_imu indici_csv manifest_imu.json
-            if git diff --cached --quiet; then
-              echo "Nessun dato nuovo in questo blocco."
-              break
-            fi
-            git commit -q -m "Aggiorna dati IMU (blocco $BLOCCO)"
-            git pull -q --rebase origin main
-            git push -q origin main
+              git add -A export_imu indici_csv manifest_imu.json
+              if git diff --cached --quiet; then
+                echo "Anno $ANNO: nessun dato nuovo."
+                break
+              fi
+              git commit -q -m "Aggiorna dati IMU $ANNO (blocco $BLOCCO)"
+              git pull -q --rebase origin main
+              git push -q origin main
 
-            if [ "$(cat "$SCRAPER_ESITO" 2>/dev/null)" = "completo" ]; then
-              echo "Tutti i documenti disponibili sono elaborati."
-              break
-            fi
+              [ "$(cat "$SCRAPER_ESITO" 2>/dev/null)" = "completo" ] && break
+            done
+            [ "$SECONDS" -ge "$FINE" ] && { echo "Tempo massimo raggiunto: si riprende al prossimo run."; break; }
           done
 
       - name: Salva i progressi anche se il run è stato interrotto
