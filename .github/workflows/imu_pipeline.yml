@@ -17,15 +17,17 @@ concurrency:
 
 env:
   ANNO_MINIMO: "2014"
-  # Tempo massimo di lavoro per run (minuti): tiene il consumo sotto i minuti mensili di Actions
-  MINUTI_MASSIMI: "50"
+  # Tempo massimo di lavoro per run (minuti). Repo pubblica: minuti di Actions illimitati, si recupera
+  # lo storico in fretta. Repo privata: si resta sotto i minuti mensili inclusi nel piano.
+  MINUTI_MASSIMI_PUBBLICA: "300"
+  MINUTI_MASSIMI_PRIVATA: "50"
   # PDF per blocco: dopo ogni blocco i CSV vengono salvati e i PDF eliminati
   PDF_PER_BLOCCO: "200"
 
 jobs:
   aggiorna-imu:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 340
 
     steps:
       - name: Checkout repository
@@ -47,7 +49,17 @@ jobs:
           pip install -r requirements.txt
 
       - name: Scarica ed elabora i documenti nuovi
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          # Se la verifica non riesce si usa il limite più prudente (repo privata)
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY" -q .private 2>/dev/null)" = "false" ]; then
+            MINUTI_MASSIMI="$MINUTI_MASSIMI_PUBBLICA"
+          else
+            MINUTI_MASSIMI="$MINUTI_MASSIMI_PRIVATA"
+          fi
+          echo "Tempo massimo per questo run: $MINUTI_MASSIMI minuti"
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
