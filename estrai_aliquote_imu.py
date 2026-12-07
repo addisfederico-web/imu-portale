@@ -70,12 +70,12 @@ CATEGORIE_CHIAVE = [
     ("abitazione_principale_lusso", r"abitazione\s+principale.*?(?:a/1|a/8|a/9|lusso|signorili|ville|castelli)"),
     ("assimilazione_anziani_disabili", r"assimilazione\s+all.?abitazione\s+principale.*?(?:anziani|disabili|741)"),
     ("pertinenze_abitazione_principale", r"pertinenze.*?(?:c/2|c/6|c/7|abitazione\s+principale)"),
-    ("fabbricati_rurali_strumentali", r"(?:fabbricati\s+rurali\s+strumentali|rurale\s+strumentale|d/10)"),
+    ("fabbricati_rurali_strumentali", r"(?:fabbricati\s+rurali\s+(?:ad\s+uso\s+)?strumental|rurali?\s+(?:ad\s+uso\s+)?strumental|d/10)"),
     ("fabbricati_costruiti_merce", r"(?:fabbricati\s+costruiti.*?vendita|beni\s+merce|immobili\s+merce)"),
     ("terreni_agricoli", r"terreni\s+agricoli"),
     ("aree_fabbricabili", r"aree\s+fabbricabili"),
     ("gruppo_d_stato", r"(?:gruppo\s+catastale\s+d|immobili.*?gruppo\s+d|categoria\s+d)"),
-    ("altri_fabbricati", r"(?:altri\s+fabbricati|restanti\s+fabbricati|diversi\s+dall.?abitazione\s+principale)"),
+    ("altri_fabbricati", r"(?:altri\s+fabbricati|restanti\s+fabbricati|diversi\s+dall.?abitazione\s+principale|altri\s+immobili)"),
     ("canone_concordato", r"canone\s+concordato"),
     ("comodato_gratuito", r"comodato(?:\s+d.?uso)?\s+gratuito"),
 ]
@@ -319,26 +319,64 @@ _RE_ALIQUOTA_CON_UNITA = re.compile(
 )
 
 
+# Nel testo libero (delibere prima del 2025, IMIS/GIS) molti numeri non sono aliquote decise dal comune:
+# limiti di legge ("può aumentarla sino al 10,6 per mille"), quote dello Stato, aliquote TASI,
+# variazioni percentuali di altre tabelle. Si guarda il testo subito prima del numero.
+_RE_LIMITE_DI_LEGGE = re.compile(
+    r"sino\s+a|fino\s+a|non\s+pu[oò]\s+eccedere|non\s+superiore|massim[ao]|minim[ao]|"
+    r"riservat[ao]\s+allo\s+stato|spettanza\s+statale|quota\s+statale|allo\s+stato|"
+    r"incrementabil|riducibil|aumentarl|diminuirl|ridurl|azzera|variazion|comma\s+\d|"
+    r"aliquota\s+di\s+base|aliquota\s+base",
+    flags=re.IGNORECASE,
+)
+_RE_TASI = re.compile(r"\btasi\b|servizi\s+indivisibili|tributo\s+per\s+i\s+servizi", flags=re.IGNORECASE)
+
+
+_RE_QUOTA_STATO_DOPO = re.compile(r"^[^\d]{0,25}(riservat|spettanza\s+statal|allo\s+stato|quota\s+statal)", flags=re.IGNORECASE)
+
+
+def aliquota_testo_scartata(prima: str, dopo: str, contesto: str, val: float, unita: str) -> bool:
+    """True se il numero non è un'aliquota IMU decisa dal comune.
+
+    `prima` è il testo che lo precede sulla stessa riga (dal numero precedente), `dopo` quello che segue.
+    """
+    if prima.rstrip().endswith(("-", "−", "–")):
+        return True  # variazioni negative di altre tabelle
+    if _RE_LIMITE_DI_LEGGE.search(prima[-70:]) or _RE_QUOTA_STATO_DOPO.search(dopo) or _RE_TASI.search(contesto):
+        return True
+    # scala IMU: al massimo 1,2% (12 per mille), maggiorazioni comprese
+    return val > (1.2 if unita == "percentuale" else 12.0)
+
+
 def estrai_aliquote_generiche(testo: str) -> List[Dict[str, Any]]:
     risultati: List[Dict[str, Any]] = []
     visti: set[tuple[str, float, str]] = set()
     righe = [re.sub(r"\s+", " ", r).strip() for r in testo.splitlines() if r.strip()]
 
     for i, riga in enumerate(righe):
-        trovati = _RE_ALIQUOTA_CON_UNITA.findall(riga)
-        if not trovati:
+        if not _RE_ALIQUOTA_CON_UNITA.search(riga):
             continue
 
         precedente = righe[i - 1] if i > 0 else ""
         contesto = riga if len(riga) >= 60 or not precedente else f"{precedente} {riga}"
-        cat_codice = _detect_categoria(contesto)
         desc_pulita = pulisci_testo_csv(contesto[:220])
 
-        for numero, unita_raw in trovati[:3]:
+        fine_precedente = 0
+        for m in list(_RE_ALIQUOTA_CON_UNITA.finditer(riga))[:3]:
+            numero, unita_raw = m.group(1), m.group(2)
+            prima = riga[fine_precedente:m.start()]
+            dopo = riga[m.end():m.end() + 40]
+            fine_precedente = m.end()
             val = normalizza_aliquota(numero)
-            if val is None or val > 20.0:
+            if val is None:
                 continue
             unita = "percentuale" if unita_raw == "%" else "per_mille"
+            if aliquota_testo_scartata(prima, dopo, contesto, val, unita):
+                continue
+            # la categoria è quella scritta davanti al numero; se lì non c'è, quella della riga
+            cat_codice = _detect_categoria(prima)
+            if cat_codice == "altra_fattispecie":
+                cat_codice = _detect_categoria(contesto)
             chiave = (cat_codice, val, desc_pulita[:120])
             if chiave in visti:
                 continue
