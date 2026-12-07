@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2027_R": "3903cdbb6f5164687d767d62f7b736fc11bd51631c78abfe534c542aff14d719",
-    "2027_D": "bb35a129dad8aa12ccd9a785e58e22662193c397889bdfbb7dfe11f1d7000fcd"
+    "2027_R": "26da701942d292337c18d1e414bcdc8b5e5d46d6e90ddcdab84254f32e46b3de",
+    "2027_D": "fb4572289a573e0e75075e1404b7ca07d77f2fb2cd49d7e30fe0580e7c985dc2"
   },
   "regolamenti_links": {
     "D086_2027_200844_CIMUNIC-03cs27d086d.pdf": {
@@ -168,6 +168,21 @@
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d5a186&nome=201125_CIMUNIC-17bz27i591dAM.pdf",
       "url_variante_am": "",
       "ha_variante_am": "no",
+      "note": ""
+    },
+    "D486_2027_201123_CIMUNIC-05mo27d486d.pdf": {
+      "codice_catastale": "D486",
+      "comune": "FANANO",
+      "provincia": "MO",
+      "regione": "Emilia romagna",
+      "anno": "2027",
+      "numero_atto": "34",
+      "data_atto": "20/11/2026",
+      "data_pubblicazione": "07/12/2026",
+      "nome_file_principale": "201123_CIMUNIC-05mo27d486d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d59659&nome=201123_CIMUNIC-05mo27d486d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d592c9&nome=201123_CIMUNIC-05mo27d486dAM.pdf",
+      "ha_variante_am": "si",
       "note": ""
     }
   }
