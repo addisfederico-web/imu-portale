@@ -12963,6 +12963,21 @@
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f230801255ef&nome=46211_CIMUNIC-20vr17l949dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
+    },
+    "A496_2017_46243_CIMUNIC-16ms17a496d.pdf": {
+      "codice_catastale": "A496",
+      "comune": "AULLA",
+      "provincia": "MS",
+      "regione": "Toscana",
+      "anno": "2017",
+      "numero_atto": "3",
+      "data_atto": "16/03/2017",
+      "data_pubblicazione": "24/03/2017",
+      "nome_file_principale": "46243_CIMUNIC-16ms17a496d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080125351&nome=46243_CIMUNIC-16ms17a496d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080125601&nome=46243_CIMUNIC-16ms17a496dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
     }
   }
 }
