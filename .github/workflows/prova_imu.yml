@@ -1,0 +1,17 @@
+name: Prova IMU
+on:
+  push:
+    branches: [prova-imu]
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-ita poppler-utils
+      - run: pip install -r requirements.txt
+      - run: ANNI_IMU=2022 MAX_ATTIVITA_PER_RUN=24 python scraper_imu.py
+      - run: python .github/sonda/profila.py
