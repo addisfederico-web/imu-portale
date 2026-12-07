@@ -23,6 +23,8 @@ env:
   MINUTI_MASSIMI_PRIVATA: "50"
   # PDF per blocco: dopo ogni blocco i CSV vengono salvati e i PDF eliminati
   PDF_PER_BLOCCO: "200"
+  # Link di regolamenti per blocco (richieste lente al MEF): così ogni blocco avanza anche sulle delibere
+  REGOLAMENTI_PER_BLOCCO: "300"
 
 jobs:
   anni:
@@ -88,6 +90,7 @@ jobs:
 
           export SCRAPER_ESITO="$RUNNER_TEMP/esito_scraper"
           export MAX_ATTIVITA_PER_RUN="$PDF_PER_BLOCCO"
+          export MAX_REGOLAMENTI_PER_RUN="$REGOLAMENTI_PER_BLOCCO"
           FINE=$(( SECONDS + MINUTI_MASSIMI * 60 ))
 
           # Blocchi di PDF finché l'anno è completo: dopo ogni blocco i CSV vengono salvati e i PDF eliminati
@@ -115,8 +118,10 @@ jobs:
               sleep $(( RANDOM % 20 + 5 ))
             done
 
-            [ "$(cat "$SCRAPER_ESITO" 2>/dev/null)" = "completo" ] && break
+            if [ "$(cat "$SCRAPER_ESITO" 2>/dev/null)" = "completo" ]; then break; fi
           done
+          # un anno non ancora completo allo scadere del tempo non è un errore: riprende al run successivo
+          exit 0
 
       - name: Salva i progressi anche se il run è stato interrotto
         if: cancelled() || failure()

@@ -382,6 +382,9 @@ def main():
     save_every = leggi_intero_env("SAVE_EVERY_N_PDFS", SAVE_EVERY_N_PDFS)
     max_atti = leggi_intero_env("MAX_ATTIVITA_PER_RUN", 0)
     max_minuti = leggi_intero_env("MAX_MINUTI_SCRAPER", 0)
+    # I link dei regolamenti richiedono una richiesta lenta al MEF per comune: senza limite, sugli anni
+    # storici il primo blocco li raccoglieva per ore e non restava tempo per le delibere
+    max_regolamenti = leggi_intero_env("MAX_REGOLAMENTI_PER_RUN", 0)
 
     global _SCADENZA
     _SCADENZA = time.time() + max_minuti * 60 if max_minuti else 0.0
@@ -448,6 +451,10 @@ def main():
                         "note": _get_ci(row, "NOTE", "OGGETTO", "DESCRIZIONE"),
                     })
 
+                if max_regolamenti > 0 and len(task_reg) > max_regolamenti:
+                    print(f"  Limite MAX_REGOLAMENTI_PER_RUN attivo: {max_regolamenti} di {len(task_reg)}.", flush=True)
+                    task_reg = task_reg[:max_regolamenti]
+                    completo = False
                 if task_reg:
                     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
                         for esito in ex.map(_processa_task_regolamento, task_reg):
