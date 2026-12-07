@@ -5,6 +5,7 @@ import glob
 import json
 import os
 import re
+import signal
 import time
 from collections import defaultdict
 from typing import Any, Dict, List
@@ -18,6 +19,8 @@ DEFAULT_FLUSH_OGNI_FILE = 250
 DEFAULT_WORKERS = min(4, os.cpu_count() or 2)
 MAX_PAGINE_OCR = 10
 OCR_DPI = 150
+# Tempo massimo per un PDF: un documento anomalo non deve bloccare il blocco intero
+TEMPO_MASSIMO_PDF = 180
 DOWNLOAD_LIB_URL = (
     "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/"
     "fiscalitalocale/nuova_imu/download_lib.php"
@@ -496,7 +499,45 @@ def leggi_intero_env(nome_var: str, predefinito: int | None) -> int | None:
         return predefinito
 
 
+class TempoScaduto(Exception):
+    pass
+
+
+def _tempo_scaduto(*_):
+    raise TempoScaduto()
+
+
 def elabora_singolo_pdf(
+    task: tuple[str, Dict[str, Any], str],
+) -> tuple[str, Dict[str, Any], List[Dict[str, Any]]] | None:
+    """Elabora un PDF entro TEMPO_MASSIMO_PDF secondi; oltre, lo registra come "tempo_scaduto"."""
+    signal.signal(signal.SIGALRM, _tempo_scaduto)
+    signal.alarm(TEMPO_MASSIMO_PDF)
+    try:
+        return _elabora_singolo_pdf(task)
+    except TempoScaduto:
+        pdf_path, meta, anno_env = task
+        nome_file, anno, regione, comune, cc, _ = interpreta_percorso_pdf(pdf_path, anno_env)
+        print(f"Tempo scaduto ({TEMPO_MASSIMO_PDF}s): {nome_file}", flush=True)
+        return str(meta.get("anno") or anno), {
+            "codice_catastale": pulisci_testo_csv(meta.get("codice_catastale") or cc),
+            "comune": pulisci_testo_csv(meta.get("comune") or comune),
+            "provincia": pulisci_testo_csv(meta.get("provincia", "")),
+            "regione": pulisci_testo_csv(meta.get("regione") or regione),
+            "anno": pulisci_testo_csv(meta.get("anno") or anno),
+            "numero_delibera": pulisci_testo_csv(meta.get("numero_delibera", "")),
+            "data_delibera": pulisci_testo_csv(meta.get("data_delibera", "")),
+            "file_pdf": pulisci_testo_csv(nome_file),
+            "url_delibera": pulisci_url_csv(risolvi_url_delibera(meta, nome_file)),
+            "stato_estrazione": "tempo_scaduto",
+            "metodo": "tempo_scaduto",
+            "aliquote_trovate": 0,
+        }, []
+    finally:
+        signal.alarm(0)
+
+
+def _elabora_singolo_pdf(
     task: tuple[str, Dict[str, Any], str],
 ) -> tuple[str, Dict[str, Any], List[Dict[str, Any]]] | None:
     pdf_path, meta, anno_env = task
