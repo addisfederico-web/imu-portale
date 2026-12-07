@@ -12,7 +12,7 @@ from urllib.parse import urlencode
 
 VERSIONE_SCRIPT = "VERSIONE_TABELLA_PROSPETTO_V15"
 ATTIS_DIR = "atti_imu_delibere"
-MANIFEST_FILE = "manifest_imu.json"
+MANIFEST_DIR = "manifest_imu"
 EXPORT_DIR = "export_imu"
 DEFAULT_FLUSH_OGNI_FILE = 250
 DEFAULT_WORKERS = min(4, os.cpu_count() or 2)
@@ -355,45 +355,49 @@ def estrai_aliquote_generiche(testo: str) -> List[Dict[str, Any]]:
     return risultati
 
 
-def carica_metadata_manifest() -> Dict[str, Dict[str, Any]]:
-    if not os.path.exists(MANIFEST_FILE):
-        return {}
-    with open(MANIFEST_FILE, "r", encoding="utf-8") as f:
-        data = json.load(f)
-    return data.get("files", {})
+def carica_metadata_manifest(anni: List[str]) -> Dict[str, Dict[str, Any]]:
+    files: Dict[str, Dict[str, Any]] = {}
+    for anno in anni:
+        path = os.path.join(MANIFEST_DIR, f"{anno}.json")
+        if os.path.exists(path):
+            with open(path, "r", encoding="utf-8") as f:
+                files.update(json.load(f).get("files", {}))
+    return files
 
 
-def pota_manifest(elaborati: set[tuple[str, str]]) -> None:
+def pota_manifest(anni: List[str], elaborati: set[tuple[str, str]]) -> None:
     """Toglie dal manifest le schede dei PDF già presenti nei CSV.
 
     Le schede servono solo finché il PDF non è stato elaborato (i suoi dati sono poi nel
-    riepilogo): così il manifest non cresce con lo storico.
+    riepilogo): così il manifest non cresce con lo storico. Tocca solo gli anni del run.
     """
-    if not os.path.exists(MANIFEST_FILE):
-        return
-    with open(MANIFEST_FILE, "r", encoding="utf-8") as f:
-        data = json.load(f)
-    files = data.get("files", {})
-    restanti = {
-        file_id: rec
-        for file_id, rec in files.items()
-        if (str(rec.get("anno", "")), pulisci_testo_csv(file_id.rsplit("/", 1)[-1])) not in elaborati
-    }
-    if len(restanti) == len(files):
-        return
-    data["files"] = restanti
-    tmp_path = f"{MANIFEST_FILE}.tmp"
-    with open(tmp_path, "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=2, ensure_ascii=False)
-    os.replace(tmp_path, MANIFEST_FILE)
-    print(f"Manifest: rimosse {len(files) - len(restanti)} schede di PDF già elaborati", flush=True)
+    for anno in anni:
+        path = os.path.join(MANIFEST_DIR, f"{anno}.json")
+        if not os.path.exists(path):
+            continue
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        files = data.get("files", {})
+        restanti = {
+            file_id: rec
+            for file_id, rec in files.items()
+            if (str(rec.get("anno", "")), pulisci_testo_csv(file_id.rsplit("/", 1)[-1])) not in elaborati
+        }
+        if len(restanti) == len(files):
+            continue
+        data["files"] = restanti
+        tmp_path = f"{path}.tmp"
+        with open(tmp_path, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
+        os.replace(tmp_path, path)
+        print(f"Manifest {anno}: rimosse {len(files) - len(restanti)} schede di PDF già elaborati", flush=True)
 
 
-def carica_cache_csv_esistenti() -> tuple[Dict[tuple[str, str], Dict[str, Any]], Dict[tuple[str, str], List[Dict[str, Any]]]]:
+def carica_cache_csv_esistenti(anni: List[str]) -> tuple[Dict[tuple[str, str], Dict[str, Any]], Dict[tuple[str, str], List[Dict[str, Any]]]]:
     riep_cache: Dict[tuple[str, str], Dict[str, Any]] = {}
     cat_cache: Dict[tuple[str, str], List[Dict[str, Any]]] = defaultdict(list)
 
-    for riep_path in glob.glob(os.path.join(EXPORT_DIR, "*", "riepilogo_imu_comuni_*.csv")):
+    for riep_path in (p for a in anni for p in glob.glob(os.path.join(EXPORT_DIR, a, f"riepilogo_imu_comuni_{a}.csv"))):
         try:
             with open(riep_path, "r", encoding="utf-8") as f:
                 for row in csv.DictReader(f, delimiter=";"):
@@ -402,7 +406,7 @@ def carica_cache_csv_esistenti() -> tuple[Dict[tuple[str, str], Dict[str, Any]],
         except Exception:
             pass
 
-    for cat_path in glob.glob(os.path.join(EXPORT_DIR, "*", "aliquote_imu_categorie_*.csv")):
+    for cat_path in (p for a in anni for p in glob.glob(os.path.join(EXPORT_DIR, a, f"aliquote_imu_categorie_{a}.csv"))):
         try:
             with open(cat_path, "r", encoding="utf-8") as f:
                 for row in csv.DictReader(f, delimiter=";"):
@@ -579,11 +583,11 @@ def salva_csv_per_anno(
 def main():
     print(f"Avvio {VERSIONE_SCRIPT}", flush=True)
     os.makedirs(EXPORT_DIR, exist_ok=True)
-    manifest_files = carica_metadata_manifest()
-    riep_cache, cat_cache = carica_cache_csv_esistenti()
-
-    anni_env = re.split(r"[\s,;]+", (os.environ.get("ANNO_CORRENTE") or os.environ.get("ANNI_IMU") or "").strip())
-    anno_env = anni_env[0] if anni_env and anni_env[0] else str(datetime.date.today().year)
+    anni_env = [a for a in re.split(r"[\s,;]+", (os.environ.get("ANNO_CORRENTE") or os.environ.get("ANNI_IMU") or "").strip()) if a]
+    anno_env = anni_env[0] if anni_env else str(datetime.date.today().year)
+    anni_manifest = anni_env or [anno_env]
+    manifest_files = carica_metadata_manifest(anni_manifest)
+    riep_cache, cat_cache = carica_cache_csv_esistenti(anni_manifest)
     max_atti = leggi_intero_env("MAX_ATTIVITA_PER_RUN", None)
     flush_ogni = leggi_intero_env("FLUSH_OGNI_FILE", DEFAULT_FLUSH_OGNI_FILE) or DEFAULT_FLUSH_OGNI_FILE
     num_workers = leggi_intero_env("EXTRACT_WORKERS", DEFAULT_WORKERS) or DEFAULT_WORKERS
@@ -625,7 +629,7 @@ def main():
 
     if not da_elaborare:
         salva_csv_per_anno(*raggruppa_per_anno(), "finale")
-        pota_manifest(set(risultati))
+        pota_manifest(anni_manifest, set(risultati))
         return
 
     with concurrent.futures.ProcessPoolExecutor(max_workers=num_workers) as executor:
@@ -642,7 +646,7 @@ def main():
                 salva_csv_per_anno(*raggruppa_per_anno(), f"flush_{idx}")
 
     salva_csv_per_anno(*raggruppa_per_anno(), "finale")
-    pota_manifest(set(risultati))
+    pota_manifest(anni_manifest, set(risultati))
 
 
 if __name__ == "__main__":

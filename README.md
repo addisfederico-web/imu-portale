@@ -17,7 +17,7 @@ Formato di tutti i CSV: UTF-8, separatore `;`, così le virgole dei numeri non s
 - `riepilogo_imu_comuni_<anno>.csv`: una riga per delibera, con `url_delibera` e l'esito dell'estrazione.
 - `link_regolamenti_imu_<anno>.csv`: un regolamento per riga, con `url_regolamento` e `url_variante_am`.
 
-`indici_csv/` contiene gli indici scaricati dal MEF; `manifest_imu.json` tiene traccia dei documenti già elaborati.
+`indici_csv/` contiene gli indici scaricati dal MEF; `manifest_imu/<anno>.json` tiene traccia dei documenti già elaborati (un file per anno).
 
 ## Aggiornamento (automatico)
 

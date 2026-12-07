@@ -1,11 +1,13 @@
 name: Aggiorna IMU
 
-# Ogni giorno controlla gli indici MEF di tutti gli anni (dal 2014 all'anno prossimo) ed elabora
-# solo i documenti non ancora presenti nei CSV. Lo storico si completa da solo un blocco al giorno;
-# poi il run si limita a trovare i documenti nuovi o aggiornati.
+# Controlla gli indici MEF di tutti gli anni (dal 2014 all'anno prossimo) ed elabora solo i documenti
+# non ancora presenti nei CSV. Ogni anno gira in un job a parte, tutti in parallelo: ogni anno ha i suoi
+# file (CSV e manifest), quindi i job non si pestano i piedi.
+# Repo pubblica: un run ogni 6 ore finché lo storico non è completo (minuti illimitati).
+# Repo privata: un solo run al giorno (quello delle 3:17 UTC) per restare nei minuti del piano.
 on:
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 3,9,15,21 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,17 +19,48 @@ concurrency:
 
 env:
   ANNO_MINIMO: "2014"
-  # Tempo massimo di lavoro per run (minuti). Repo pubblica: minuti di Actions illimitati, si recupera
-  # lo storico in fretta. Repo privata: si resta sotto i minuti mensili inclusi nel piano.
   MINUTI_MASSIMI_PUBBLICA: "300"
   MINUTI_MASSIMI_PRIVATA: "50"
   # PDF per blocco: dopo ogni blocco i CSV vengono salvati e i PDF eliminati
   PDF_PER_BLOCCO: "200"
 
 jobs:
-  aggiorna-imu:
+  anni:
+    runs-on: ubuntu-latest
+    outputs:
+      anni: ${{ steps.anni.outputs.anni }}
+      minuti: ${{ steps.anni.outputs.minuti }}
+    steps:
+      - id: anni
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Se la verifica non riesce si usa il limite più prudente (repo privata)
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY" -q .private 2>/dev/null)" = "false" ]; then
+            echo "minuti=$MINUTI_MASSIMI_PUBBLICA" >> "$GITHUB_OUTPUT"
+          else
+            echo "minuti=$MINUTI_MASSIMI_PRIVATA" >> "$GITHUB_OUTPUT"
+            if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$(date -u +%H)" != "03" ]; then
+              echo "Repo privata: si lavora solo nel run delle 3:17 UTC."
+              echo "anni=[]" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo "anni=$(seq $(( $(date +%Y) + 1 )) -1 "$ANNO_MINIMO" | jq -Rsc 'split("\n") | map(select(length > 0))')" >> "$GITHUB_OUTPUT"
+
+  anno:
+    needs: anni
+    if: needs.anni.outputs.anni != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        anno: ${{ fromJSON(needs.anni.outputs.anni) }}
+    env:
+      ANNO: ${{ matrix.anno }}
+      ANNI_IMU: ${{ matrix.anno }}
+      MINUTI_MASSIMI: ${{ needs.anni.outputs.minuti }}
 
     steps:
       - name: Checkout repository
@@ -45,57 +78,44 @@ jobs:
           sudo apt-get install -y tesseract-ocr tesseract-ocr-ita poppler-utils
 
       - name: Installa dipendenze Python
-        run: |
-          pip install -r requirements.txt
+        run: pip install -r requirements.txt
 
       - name: Scarica ed elabora i documenti nuovi
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
-          # Se la verifica non riesce si usa il limite più prudente (repo privata)
-          if [ "$(gh api "repos/$GITHUB_REPOSITORY" -q .private 2>/dev/null)" = "false" ]; then
-            MINUTI_MASSIMI="$MINUTI_MASSIMI_PUBBLICA"
-          else
-            MINUTI_MASSIMI="$MINUTI_MASSIMI_PRIVATA"
-          fi
-          echo "Tempo massimo per questo run: $MINUTI_MASSIMI minuti"
-
+          echo "Anno $ANNO, tempo massimo $MINUTI_MASSIMI minuti"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          ANNI="$(seq -s ' ' $(( $(date +%Y) + 1 )) -1 "$ANNO_MINIMO")"
           export SCRAPER_ESITO="$RUNNER_TEMP/esito_scraper"
           export MAX_ATTIVITA_PER_RUN="$PDF_PER_BLOCCO"
           FINE=$(( SECONDS + MINUTI_MASSIMI * 60 ))
 
-          # Un anno alla volta; per ogni anno blocchi di PDF finché l'anno è completo.
-          # Dopo ogni blocco i CSV vengono salvati e i PDF eliminati.
-          for ANNO in $ANNI; do
-            BLOCCO=0
-            while [ "$SECONDS" -lt "$FINE" ]; do
-              BLOCCO=$(( BLOCCO + 1 ))
-              export ANNI_IMU="$ANNO"
-              export MAX_MINUTI_SCRAPER=$(( (FINE - SECONDS) / 60 + 1 ))
-              # L'estrazione (OCR delle scansioni) può sforare di poco: oltre, i PDF restano per il run successivo
-              export SCADENZA_ESTRAZIONE_EPOCH=$(( $(date +%s) + FINE - SECONDS + 15 * 60 ))
-              echo "::group::Anno $ANNO, blocco $BLOCCO"
-              python scraper_imu.py
-              python estrai_aliquote_imu.py
-              rm -rf atti_imu_delibere
-              echo "::endgroup::"
+          # Blocchi di PDF finché l'anno è completo: dopo ogni blocco i CSV vengono salvati e i PDF eliminati
+          BLOCCO=0
+          while [ "$SECONDS" -lt "$FINE" ]; do
+            BLOCCO=$(( BLOCCO + 1 ))
+            export MAX_MINUTI_SCRAPER=$(( (FINE - SECONDS) / 60 + 1 ))
+            # L'estrazione (OCR delle scansioni) può sforare di poco: oltre, i PDF restano per il run successivo
+            export SCADENZA_ESTRAZIONE_EPOCH=$(( $(date +%s) + FINE - SECONDS + 15 * 60 ))
+            echo "::group::Anno $ANNO, blocco $BLOCCO"
+            python scraper_imu.py
+            python estrai_aliquote_imu.py
+            rm -rf atti_imu_delibere
+            echo "::endgroup::"
 
-              git add -A export_imu indici_csv manifest_imu.json
-              if git diff --cached --quiet; then
-                echo "Anno $ANNO: nessun dato nuovo."
-                break
-              fi
-              git commit -q -m "Aggiorna dati IMU $ANNO (blocco $BLOCCO)"
-              git pull -q --rebase origin main
-              git push -q origin main
-
-              [ "$(cat "$SCRAPER_ESITO" 2>/dev/null)" = "completo" ] && break
+            git add -A export_imu/"$ANNO" indici_csv manifest_imu/"$ANNO".json
+            if git diff --cached --quiet; then
+              echo "Anno $ANNO: nessun dato nuovo."
+              break
+            fi
+            git commit -q -m "Aggiorna dati IMU $ANNO (blocco $BLOCCO)"
+            # Gli altri anni salvano in parallelo: se il push viene rifiutato si riallinea e si riprova
+            for i in 1 2 3 4 5 6; do
+              git pull -q --rebase origin main && git push -q origin main && break
+              sleep $(( RANDOM % 20 + 5 ))
             done
-            [ "$SECONDS" -ge "$FINE" ] && { echo "Tempo massimo raggiunto: si riprende al prossimo run."; break; }
+
+            [ "$(cat "$SCRAPER_ESITO" 2>/dev/null)" = "completo" ] && break
           done
 
       - name: Salva i progressi anche se il run è stato interrotto
@@ -103,9 +123,11 @@ jobs:
         run: |
           python estrai_aliquote_imu.py || true
           rm -rf atti_imu_delibere
-          git add -A export_imu indici_csv manifest_imu.json
+          git add -A export_imu/"$ANNO" indici_csv manifest_imu/"$ANNO".json
           if ! git diff --cached --quiet; then
-            git commit -q -m "Aggiorna dati IMU (salvataggio dopo interruzione)"
-            git pull -q --rebase origin main
-            git push -q origin main
+            git commit -q -m "Aggiorna dati IMU $ANNO (salvataggio dopo interruzione)"
+            for i in 1 2 3 4 5 6; do
+              git pull -q --rebase origin main && git push -q origin main && exit 0
+              sleep $(( RANDOM % 20 + 5 ))
+            done
           fi

@@ -24,7 +24,7 @@ RISULTATO_URL = BASE_DIR_URL + "risultato.htm"
 OUTPUT_DELIBERE_DIR = "atti_imu_delibere"
 INDICI_DIR = "indici_csv"
 EXPORT_DIR = "export_imu"
-MANIFEST_FILE = "manifest_imu.json"
+MANIFEST_DIR = "manifest_imu"
 SAVE_EVERY_N_PDFS = 50
 DEFAULT_WORKERS = 6
 
@@ -107,23 +107,42 @@ def estrai_nomi_pdf(row: dict) -> list[str]:
     return nomi
 
 
-def load_manifest() -> dict:
-    if os.path.exists(MANIFEST_FILE):
-        with open(MANIFEST_FILE, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        data.setdefault("files", {})
-        data.setdefault("csv_hashes", {})
-        data.setdefault("regolamenti_links", {})
-        return data
-    return {"files": {}, "csv_hashes": {}, "regolamenti_links": {}}
+def _manifest_anno(anno: str) -> str:
+    return os.path.join(MANIFEST_DIR, f"{anno}.json")
+
+
+def load_manifest(anni: list[str]) -> dict:
+    """Un file per anno: i run dei diversi anni girano in parallelo senza toccare gli stessi file."""
+    data = {"files": {}, "csv_hashes": {}, "regolamenti_links": {}}
+    for anno in anni:
+        if os.path.exists(_manifest_anno(anno)):
+            with open(_manifest_anno(anno), "r", encoding="utf-8") as f:
+                parte = json.load(f)
+            for sezione in data:
+                data[sezione].update(parte.get(sezione, {}))
+    return data
+
+
+def _anno_voce(sezione: str, chiave: str, valore) -> str:
+    if sezione == "csv_hashes":
+        return chiave.split("_")[0]
+    return str(valore.get("anno", ""))
 
 
 def save_manifest(manifest: dict):
+    per_anno: dict[str, dict] = {}
+    for sezione in ("files", "csv_hashes", "regolamenti_links"):
+        for chiave, valore in manifest.get(sezione, {}).items():
+            parte = per_anno.setdefault(_anno_voce(sezione, chiave, valore),
+                                        {"files": {}, "csv_hashes": {}, "regolamenti_links": {}})
+            parte[sezione][chiave] = valore
     with _LOCK:
-        tmp_path = f"{MANIFEST_FILE}.tmp"
-        with open(tmp_path, "w", encoding="utf-8") as f:
-            json.dump(manifest, f, indent=2, ensure_ascii=False)
-        os.replace(tmp_path, MANIFEST_FILE)
+        os.makedirs(MANIFEST_DIR, exist_ok=True)
+        for anno, parte in per_anno.items():
+            tmp_path = f"{_manifest_anno(anno)}.tmp"
+            with open(tmp_path, "w", encoding="utf-8") as f:
+                json.dump(parte, f, indent=2, ensure_ascii=False)
+            os.replace(tmp_path, _manifest_anno(anno))
 
 
 _CACHE_LINK_COMUNE: dict[tuple[str, str, str], dict[str, str]] = {}
@@ -354,7 +373,7 @@ def main():
     os.makedirs(INDICI_DIR, exist_ok=True)
     os.makedirs(EXPORT_DIR, exist_ok=True)
 
-    manifest = load_manifest()
+    manifest = load_manifest(risolvi_anni_target())
     files_db = manifest.setdefault("files", {})
     csv_hashes = manifest.setdefault("csv_hashes", {})
     regolamenti_links = manifest.setdefault("regolamenti_links", {})
