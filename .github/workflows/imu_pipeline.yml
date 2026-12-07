@@ -22,7 +22,7 @@ env:
   MINUTI_MASSIMI_PUBBLICA: "300"
   MINUTI_MASSIMI_PRIVATA: "50"
   # PDF per blocco: dopo ogni blocco i CSV vengono salvati e i PDF eliminati
-  PDF_PER_BLOCCO: "200"
+  PDF_PER_BLOCCO: "100"
   # Link di regolamenti per blocco (richieste lente al MEF): così ogni blocco avanza anche sulle delibere
   REGOLAMENTI_PER_BLOCCO: "300"
 
@@ -57,6 +57,9 @@ jobs:
     timeout-minutes: 340
     strategy:
       fail-fast: false
+      # GitHub consente un numero limitato di job contemporanei per account, condiviso con la TARI
+      # e con le altre repo: al massimo 7 anni alla volta, gli altri partono man mano
+      max-parallel: 7
       matrix:
         anno: ${{ fromJSON(needs.anni.outputs.anni) }}
     env:
