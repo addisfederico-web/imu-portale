@@ -1,7 +1,7 @@
 {
   "files": {},
   "csv_hashes": {
-    "2026_R": "15d47024d21a83c9aaab2782ffa38d264b003148c97eca61a7557d0d9ddff704",
+    "2026_R": "c67e1c63a07f7ae7813852ddb9a3c44bfd949e0168bba1431185c244078901cb",
     "2026_D": "a720681b629c2c000941b89d1686af41d93eb509f511705a2cb3848298006164"
   },
   "regolamenti_links": {
@@ -3932,6 +3932,21 @@
       "nome_file_principale": "200603_CIMUNIC-17bz26b203d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d10c4b&nome=200603_CIMUNIC-17bz26b203d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d10c4a&nome=200603_CIMUNIC-17bz26b203dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "D662_2026_201263_CIMUNIC-07lt26d662d.pdf": {
+      "codice_catastale": "D662",
+      "comune": "FONDI",
+      "provincia": "LT",
+      "regione": "Lazio",
+      "anno": "2026",
+      "numero_atto": "90",
+      "data_atto": "19/12/2025",
+      "data_pubblicazione": "13/10/2026",
+      "nome_file_principale": "201263_CIMUNIC-07lt26d662d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d76814&nome=201263_CIMUNIC-07lt26d662d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d76bd2&nome=201263_CIMUNIC-07lt26d662dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
