@@ -2,6 +2,7 @@ name: Aggiorna IMU
 
 # Lo storico (dal 2014) è completo: i run automatici controllano solo l'anno in corso e il prossimo
 # (nel 2026: 2026 e 2027; nel 2027: 2027 e 2028) ed elaborano solo i documenti non ancora presenti nei CSV.
+# Gli anni passati tornano in automatico solo se hanno delibere lette con una versione precedente del lettore.
 # Per ricontrollare tutti gli anni dal 2014: Actions > Aggiorna IMU > Run workflow > "storico completo".
 # Ogni anno gira in un job a parte, tutti in parallelo: ogni anno ha i suoi
 # file (CSV e manifest), quindi i job non si pestano i piedi.
@@ -40,6 +41,9 @@ jobs:
       anni: ${{ steps.anni.outputs.anni }}
       minuti: ${{ steps.anni.outputs.minuti }}
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
       - id: anni
         env:
           GH_TOKEN: ${{ github.token }}
@@ -58,7 +62,21 @@ jobs:
           # Di norma solo l'anno in corso e il prossimo; tutto lo storico solo se richiesto a mano
           DA=$(date +%Y)
           if [ "${{ github.event.inputs.storico }}" = "true" ]; then DA="$ANNO_MINIMO"; fi
-          echo "anni=$(seq $(( $(date +%Y) + 1 )) -1 "$DA" | jq -Rsc 'split("\n") | map(select(length > 0))')" >> "$GITHUB_OUTPUT"
+          # più gli anni con delibere lette da un lettore precedente (METODI_ATTUALI in estrai_aliquote_imu.py):
+          # vengono riscaricate e rilette, così lo storico per i grafici resta allineato
+          DA_RILEGGERE=$(python3 - <<'PY'
+          import csv, glob, re
+          s = open("estrai_aliquote_imu.py", encoding="utf-8").read()
+          attuali = set(re.findall(r'"([a-z0-9_]+)"', s[s.index("METODI_ATTUALI"):s.index("}", s.index("METODI_ATTUALI"))]))
+          for p in sorted(glob.glob("export_imu/*/riepilogo_imu_comuni_*.csv")):
+              with open(p, encoding="utf-8") as f:
+                  if any(r.get("metodo") not in attuali for r in csv.DictReader(f, delimiter=";")):
+                      print(p.split("/")[1])
+          PY
+          )
+          ANNI="$(printf '%s\n%s\n' "$(seq $(( $(date +%Y) + 1 )) -1 "$DA")" "$DA_RILEGGERE" | sort -ru)"
+          echo "Anni: $(echo $ANNI)"
+          echo "anni=$(echo "$ANNI" | jq -Rsc 'split("\n") | map(select(length > 0))')" >> "$GITHUB_OUTPUT"
 
   anno:
     needs: anni
@@ -151,3 +169,34 @@ jobs:
               sleep $(( RANDOM % 20 + 5 ))
             done
           fi
+
+  serie:
+    # Serie storica per comune e anno (grafici), rigenerata dopo ogni aggiornamento
+    needs: anno
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Genera la serie IMU
+        run: |
+          git pull -q origin main
+          python serie_imu.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add export_imu/serie
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Aggiorna serie storica IMU"
+          for i in 1 2 3 4 5 6; do
+            git pull -q --rebase -X theirs origin main && git push -q origin main && exit 0
+            sleep $(( RANDOM % 20 + 5 ))
+          done
+          exit 1

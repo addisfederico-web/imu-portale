@@ -192,13 +192,17 @@ def atti_gia_estratti() -> set[tuple[str, str]]:
     """(anno, nome_file) delle delibere già presenti nei CSV di riepilogo.
 
     I PDF non restano nella repo: una delibera è da scaricare finché le sue aliquote non sono
-    nei CSV (così un PDF scaricato ma non elaborato, ad esempio per un run interrotto, viene ripreso).
+    nei CSV (così un PDF scaricato ma non elaborato, ad esempio per un run interrotto, viene ripreso)
+    o finché è stata letta con una versione precedente del lettore.
     """
+    from estrai_aliquote_imu import METODI_ATTUALI
+
     visti: set[tuple[str, str]] = set()
     for path in glob.glob(os.path.join(EXPORT_DIR, "*", "riepilogo_imu_comuni_*.csv")):
         with open(path, "r", encoding="utf-8") as f:
             for row in csv.DictReader(f, delimiter=";"):
-                if row.get("anno") and row.get("file_pdf"):
+                # lette con un lettore precedente: si riscaricano per rileggerle
+                if row.get("anno") and row.get("file_pdf") and row.get("metodo") in METODI_ATTUALI:
                     visti.add((row["anno"], row["file_pdf"]))
     return visti
 
