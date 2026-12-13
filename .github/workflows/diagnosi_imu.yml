@@ -1,0 +1,47 @@
+name: Diagnosi IMU testo libero
+
+# Salva i testi di un campione di delibere IMU 2014-2024 (testo libero) per migliorarne la lettura.
+on:
+  push:
+    branches: [main]
+    paths: [diagnosi_imu.py, .github/workflows/diagnosi_imu.yml]
+  workflow_dispatch:
+    inputs:
+      campione:
+        description: "Delibere per anno"
+        default: "8"
+
+permissions:
+  contents: write
+
+jobs:
+  diagnosi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      CAMPIONE_PER_ANNO: ${{ github.event.inputs.campione || '8' }}
+      OMP_THREAD_LIMIT: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Dipendenze
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-ita poppler-utils
+          pip install -r requirements.txt
+      - name: Testi
+        run: python diagnosi_imu.py
+      - name: Salva
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add diagnosi
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Diagnosi IMU: testi delibere"
+          for i in 1 2 3 4 5 6; do
+            git pull -q --rebase --autostash -X theirs origin main && git push -q origin main && exit 0
+            sleep $(( RANDOM % 20 + 5 ))
+          done
+          exit 1
