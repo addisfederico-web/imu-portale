@@ -21,7 +21,7 @@ Formato di tutti i CSV: UTF-8, separatore `;`, così le virgole dei numeri non s
 
 ## Aggiornamento (automatico)
 
-Il workflow `Aggiorna IMU` gira ogni giorno da solo e controlla gli indici MEF di tutti gli anni, dal 2014 all'anno prossimo. Elabora solo i documenti che non sono ancora nei CSV: quelli già elaborati non vengono mai riscaricati.
+Il workflow `Aggiorna IMU` gira ogni giorno da solo e controlla gli indici MEF dell'anno in corso e del prossimo (nel 2026: 2026 e 2027). Lo storico dal 2014 è già completo: per ricontrollarlo si avvia il workflow a mano con l'opzione "storico completo". Elabora solo i documenti che non sono ancora nei CSV: quelli già elaborati non vengono mai riscaricati.
 
 - Lavora a blocchi (`PDF_PER_BLOCCO`) per al massimo 300 minuti al giorno se la repo è pubblica, 50 se è privata (lo rileva da solo): lo storico si completa nei primi giorni, poi il run trova solo i documenti nuovi o aggiornati in pochi minuti.
 - Dopo ogni blocco i CSV vengono salvati e i PDF eliminati: nella repo restano solo i CSV.

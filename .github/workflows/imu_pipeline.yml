@@ -1,7 +1,9 @@
 name: Aggiorna IMU
 
-# Controlla gli indici MEF di tutti gli anni (dal 2014 all'anno prossimo) ed elabora solo i documenti
-# non ancora presenti nei CSV. Ogni anno gira in un job a parte, tutti in parallelo: ogni anno ha i suoi
+# Lo storico (dal 2014) è completo: i run automatici controllano solo l'anno in corso e il prossimo
+# (nel 2026: 2026 e 2027; nel 2027: 2027 e 2028) ed elaborano solo i documenti non ancora presenti nei CSV.
+# Per ricontrollare tutti gli anni dal 2014: Actions > Aggiorna IMU > Run workflow > "storico completo".
+# Ogni anno gira in un job a parte, tutti in parallelo: ogni anno ha i suoi
 # file (CSV e manifest), quindi i job non si pestano i piedi.
 # Repo pubblica: un run ogni 6 ore finché lo storico non è completo (minuti illimitati).
 # Repo privata: un solo run al giorno (quello delle 3:17 UTC) per restare nei minuti del piano.
@@ -9,6 +11,11 @@ on:
   schedule:
     - cron: "17 3,9,15,21 * * *"
   workflow_dispatch:
+    inputs:
+      storico:
+        description: "Ricontrolla tutti gli anni dal 2014 (non solo l'anno in corso e il prossimo)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -48,7 +55,10 @@ jobs:
               exit 0
             fi
           fi
-          echo "anni=$(seq $(( $(date +%Y) + 1 )) -1 "$ANNO_MINIMO" | jq -Rsc 'split("\n") | map(select(length > 0))')" >> "$GITHUB_OUTPUT"
+          # Di norma solo l'anno in corso e il prossimo; tutto lo storico solo se richiesto a mano
+          DA=$(date +%Y)
+          if [ "${{ github.event.inputs.storico }}" = "true" ]; then DA="$ANNO_MINIMO"; fi
+          echo "anni=$(seq $(( $(date +%Y) + 1 )) -1 "$DA" | jq -Rsc 'split("\n") | map(select(length > 0))')" >> "$GITHUB_OUTPUT"
 
   anno:
     needs: anni
