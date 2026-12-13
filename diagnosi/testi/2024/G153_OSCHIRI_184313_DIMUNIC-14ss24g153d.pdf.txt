@@ -1,0 +1,397 @@
+# OSCHIRI (SS) 2024 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# abitazione_principale_lusso | 4,00 per_mille | a) abitazione principale classificata nelle categorie catastali A/1, A/8 e A/9 e relative pertinenze: aliquota pari al 4
+# fabbricati_rurali_strumentali | 1,00 per_mille | c) fabbricati rurali ad uso strumentale: aliquota pari allo 1,00‰
+# aree_fabbricabili | 8,60 per_mille | c) fabbricati rurali ad uso strumentale: aliquota pari allo 1,00‰ d) aree fabbricabili: aliquota pari al 8,60‰
+# altra_fattispecie | 9,10 per_mille | nella misura del 9,10 ‰
+# altra_fattispecie | 10,10 per_mille | nella misura del 10,10 ‰
+# altra_fattispecie | 10,60 per_mille | h) fabbricati con rendita catastale superiore a € 60.000,00 aliquota nella misura del 10,60‰.
+# altra_fattispecie | 0,00 per_mille | i) Unità collabenti classificate con categoria F/2: aliquota pari allo 0,00‰
+# ===== testo =====
+Originale 
+ 
+ 
+COMUNE DI OSCHIRI 
+VIA MARCONI, 9 – 07027 
+PROVINCIA DI SASSARI 
+P. IVA 00110800901 
+ 
+VERBALE DI DELIBERAZIONE DEL CONSIGLIO COMUNALE  
+N.2 del 30/04/2024 
+ 
+OGGETTO:APPROVAZIONE ALIQUOTE IMU ANNO 2024. 
+ 
+L’anno duemilaventiquattro addì trenta del mese di aprile alle ore diciannove e minuti zero nella 
+sala delle adunanze della Casa Comunale, convocato con avvisi scritti contenenti l’elenco degli 
+oggetti da trattare, spediti dal Sindaco e notificati sin dal 26.04.2024 prot. 3867 ai singoli 
+Consiglieri come da dichiarazione in atti, si è riunito il CONSIGLIO COMUNALE in sessione 
+Straordinaria e in seduta pubblica di 1ª convocazione, con l’intervento dei Signori Consiglieri: 
+ 
+Cognome e Nome Presente Modalità 
+Videoconferenza 
+1. CARTA ROBERTO - Presidente  Sì  
+2. CHISCUZZU GIUSEPPINA - Consigliere  Sì  
+3. ROSU MARIA PAOLA - Consigliere  Sì  
+4. LANGIU SALVATORE - Consigliere No  
+5. SOTGIA LORENZO - Consigliere Sì  
+6. PUTZU ROSSELLA - Consigliere Sì  
+7. SAIU GIANLUCA - Consigliere Sì  
+8. MASIA GIOVANNA BATTISTINA - 
+Consigliere 
+Sì  
+9. DECANDIA ANDREA - Consigliere Sì  
+10. USAI PIERO RAFFAELE - Consigliere Sì  
+11. BRIANDA ANTONELLA - Consigliere Sì  
+12. CARTA SALVATORE - Consigliere Sì  
+13. DE CANDIA MARIO GIOVANNI 
+FRANCESCO - Consigliere 
+Sì  
+Totale Presenti: 12  
+Totale Assenti: 1  
+ 
+ 
+ 
+Risultano presenti n.12 e assenti n.1. Constatata la legalità dell’adunanza per il numero degli 
+intervenuti, assume la presidenza il Sindaco Sig. Roberto Carta in qualità di Presidente del 
+Consiglio Comunale.  
+
+ 
+Risultano inoltre presenti i seguenti Assessori esterni: 
+ 
+Cognome e nome Presente 
+FRESU PIETRO – Assessore esterno X 
+BUA MARCO – Assessore esterno X 
+ 
+Partecipa il Segretario Comunale Dott. FAIS Fabio con funzioni consultive, referenti e di assistenza (art. 97, 
+c. 2, Decreto Legislativo n. 267 del 2000)  
+ 
+Come da previsione regolamentare, la seduta è trasmessa in diretta e videoregistrata. 
+ 
+Ai sensi degli artt. 13 e 14 del GDPR 2016/679, l’informativa sul trattamento dei dati personali ottenute 
+tramite riprese audio-video durante le sedute del Consiglio Comunale, è stata affissa nell’antisala della sala 
+consiliare e consegnata ai sigg. Consiglieri partecipanti ed Assessori esterni presenti nello svolgimento della 
+seduta consiliare.  
+ 
+Gli interventi integrali del Sindaco e dei sigg. Consiglieri sono riascoltabili sia nel file in formato MP3 e 
+MP4 depositati agli atti dell’Ente e sia al link:  
+ 
+https://www.youtube.com/watch?v=4Cz2v_wwzGI 
+ 
+Il file in formato MP3 viene allegato alla deliberazione 
+ 
+Si attesta la conformità dell'atto alle leggi, allo Statuto e ai Regolamenti ai sensi dell’art. 97 c. 2 D.Lgs 
+267/2000.  
+ 
+Il Segretario Comunale 
+      Dr. Fabio FAIS 
+ 
+ 
+ 
+IL CONSIGLIO COMUNALE 
+ 
+ 
+Premesso che sulla proposta della presente deliberazione, ai sensi dell’art. 49 del Decreto Legislativo 18 
+agosto 2000, N° 267 ha/hanno espresso parere favorevole. 
+ 
+Parere Esito Data Il Responsabile Firma 
+Regolarità tecnica  Favorevole  30.04.2024 Dr. Roberto Carta  
+Regolarità contabile  Favorevole  30.04.2024 Dr. Roberto Carta  
+ 
+Il Presidente del Consiglio, Roberto Carta, riepiloga ed elenca le singole aliquote, rilevando l’invarianza 
+rispetto all’annualità precedente, senza alcun aggravio per i cittadini.  
+ 
+ 
+IL CONSIGLIO COMUNALE 
+ 
+Premesso  che l’art. 1, commi 738 della legge n. 160 del 2019 ha disposto che l’imposta 
+municipale propria (IMU) è disciplinata dalle disposizioni di cui ai commi da 739 
+a 783 della medesima legge n. 160. 
+ 
+Visto l’art. 1, comma 780 della legge n. 160 del 2019, il quale ha disposto l’abrogazione 
+a decorrere dall’anno 2020, delle disposizioni concernenti l’istituzione e la 
+disciplina dell’imposta comunale unica (IUC), limitatamente alle disposizioni 
+riguardanti la disciplina dell’IMU e della TASI, fermo restando quelle riguardanti 
+la TARI. 
+ 
+Visto il vigente Regolamento comunale per l’applicazione dell’IMU. 
+ 
+Visto l’articolo 1, comma 748 della legge n. 160 del 2019 il quale dispone che l'aliquota 
+di base per l'abitazione principale classificata nelle categorie catastali A/1, A/8 e 
+A/9 e per le relative pertinenze è pari allo 0,5 per cento e il Comune, con 
+deliberazione del consiglio comunale, può aumentarla di 0,1 punti percentuali o 
+diminuirla fino all'azzeramento; 
+ 
+ l’articolo 1, comma 749 della legge n. 160 del 2019 il quale dispone che 
+dall’imposta dovuta per l’unità immobiliare adibita ad abitazione principale del 
+soggetto passivo e classificata nelle categorie catastali A/1, A/8 e A/9, nonché 
+per le relative pertinenze si detraggono, fino a concorrenza del suo ammontare, 
+euro 200 rapportati al periodo dell’anno durante il quale si protrae tale 
+destinazione; se l’unità immobiliare è adibita ad abitazione principale da più 
+soggetti passivi, la detrazione spetta a ciascuno di essi proporzionalmente alla 
+quota per la quale la destinazione medesima si verifica.  
+ 
+Considerato che la suddetta detrazione si applica anche agli alloggi regolarmente assegnati 
+dagli istituti autonomi per le case popolari (IACP) o dagli enti di edilizia 
+residenziale pubblica, comunque denominati, aventi le stesse finalità degli IACP, 
+istituiti in attuazione dell’articolo 93 del decreto del Presidente della Repubblica 
+24 luglio 1977, n. 616. 
+ 
+Visto  l’articolo 1, comma 750 della legge n. 160 del 2019 il quale dispone che l'aliquota 
+di base per i fabbricati rurali ad uso strumentale di cui all'articolo 9, comma 3-
+bis, del decreto-legge n. 557 del 1993, è pari allo 0,1 per cento e i comuni 
+possono solo ridurla fino all'azzeramento. 
+ 
+Visto   l’articolo 1, comma 751 della legge n. 160 del 2019 il quale dispone che a 
+decorrere dall’anno di imposta 2022 sono esenti i fabbricati costruiti e destinati 
+dall'impresa costruttrice alla vendita, fintanto che permanga tale destinazione e 
+non siano in ogni caso locati. 
+ 
+Visto l’articolo 1, comma 81 della legge 197/2022 il quale ha aggiunto la lettera g) bis 
+all’articolo 1, comma 759 della L. 160/2019 prevedendo che sono esenti “gli 
+immobili non utilizzabili né disponibili, per i quali sia stata presentata denuncia 
+all’autorità giudiziaria in relazione ai reati di cui agli articoli 614, secondo comma, 
+o 633 del codice penale o per la cui occupazione abusiva sia stata presentata 
+denuncia o iniziata azione giudiziaria penale.  Il soggetto passivo comunica al 
+comune interessato, secondo   modalità   telematiche stabilite con decreto del 
+Ministro dell'economia e delle finanze, da emanare entro sessanta giorni dalla 
+data di entrata in vigore della presente disposizione, sentita la   Conferenza   
+Stato-città   ed autonomie locali, il possesso dei requisiti che danno diritto 
+all'esenzione. Analoga comunicazione deve essere trasmessa allorché cessa il 
+diritto all'esenzione»”. 
+ 
+Visto  l’articolo 1, comma 752 della legge n. 160 del 2019 il quale dispone che l’aliquota 
+di base per i terreni agricoli è pari allo 0,76 per cento e i comuni, con 
+deliberazione del consiglio comunale, possono aumentarla sino all'1,06 per cento 
+o diminuirla fino all'azzeramento. 
+ 
+Visto l’articolo 1, comma 753 della legge n. 160 del 2019, il quale dispone che per gli 
+immobili ad uso produttivo classificati nel gruppo catastale D l'aliquota di base è 
+pari allo 0,86 per cento, di cui la quota pari allo 0,76 per cento è riservata allo 
+Stato, e i comuni, con deliberazione del consiglio comunale, possono aumentarla 
+sino all'1,06 per cento o diminuirla fino al 0,76 per cento; 
+ 
+l’articolo 1, comma 754 della legge n. 160 del 2019, il quale dispone che per gli 
+immobili diversi dall'abitazione principale e diversi da quelli di cui ai commi da 
+750 a 753, l'aliquota di base è pari allo 0,86 per cento e i comuni, con 
+deliberazione del consiglio comunale, possono aumentarla sino all'1,06 per cento 
+o diminuirla fino all'azzeramento. 
+ 
+l’articolo 1, comma 755 della legge n. 160 del 2019, il quale dispone che a 
+decorrere dall'anno 2020, limitatamente agli immobili non esentati ai sensi dei 
+commi da 10 a 26 dell'articolo 1 della legge 28 dicembre 2015, n. 208, i comuni, 
+con espressa deliberazione del consiglio comunale, da adottare ai sensi del 
+comma 779, pubblicata nel sito internet del Dipartimento delle finanze del 
+Ministero dell'economia e delle finanze ai sensi del comma 767, possono 
+aumentare ulteriormente l'aliquota massima dell'1,06 per cento di cui al comma 
+754 sino al limite dell'1,14 per cento, in sostituzione della maggiorazione del 
+tributo per i servizi indivisibili (TASI) di cui al comma 677 dell'articolo 1 della 
+legge 27 dicembre 2013, n. 147, nella stessa misura applicata per l'anno 2015 e 
+confermata fino all'anno 2019 alle condizioni di cui al comma 28 dell'articolo 1 
+della legge n. 208 del 2015. I comuni negli anni successivi possono solo ridurre la 
+maggiorazione di cui al presente comma, restando esclusa ogni possibilità di 
+variazione in aumento. 
+ 
+Considerato  che il comune negli anni dal 2015 al 2019 non si è avvalso della facoltà di 
+applicare la maggiorazione TASI di cui al comma 677 dell'articolo 1 della legge 27 
+dicembre 2013, n. 147. 
+ 
+Visto l’articolo 1, comma 756 della legge n. 160 del 2019, il quale dispone che a 
+decorrere dall’anno 2021 il Comune ha la possibilità di diversificare le aliquote 
+esclusivamente con riferimento alle fattispecie individuate con decreto del 
+Ministro dell'economia e delle finanze, che doveva essere adottato entro il 29 
+giugno 2020. 
+ 
+ l’articolo 1, comma 837 lett. a) della legge n. 197/2022, rubricata “Bilancio di 
+previsione dello Stato per l'anno finanziario 2023 e bilancio pluriennale per il 
+triennio 2023-2025”, con il quale è stato integrato l'articolo 1, comma 756 della 
+legge 27 dicembre 2019, n.  160, aggiungendo, in fine, il seguente periodo: “Con 
+decreto del Ministro dell'economia e delle finanze, sentita la Conferenza Stato-
+città ed autonomie locali, possono essere modificate   o integrate le fattispecie 
+individuate con il decreto di cui al primo periodo”;  
+ 
+l’articolo 1, comma 837 lett. b) della legge n.  197/2022, rubricata “Bilancio di 
+previsione dello Stato per l'anno finanziario 2023 e bilancio pluriennale per il 
+triennio 2023-2025” con il quale è stato integrato l'articolo 1, comma 767 della 
+legge n.  160/2019, concernente la pubblicazione e l'efficacia delle aliquote e dei 
+regolamenti comunali per l'applicazione dell'IMU,  aggiungendo, in fine, il 
+seguente periodo:: “In deroga  all'articolo  1, comma 169, della legge 27 dicembre 
+2006, n. 296, e al  terzo  periodo del presente comma,  a  decorrere  dal  primo  
+anno  di  applicazione obbligatoria del prospetto di cui ai commi 756  e  757  del  
+presente articolo, in mancanza di una delibera approvata secondo le  modalità 
+previste dal comma 757 e pubblicata nel termine di  cui  al  presente comma, si 
+applicano le aliquote di base previste dai commi da  748  a 755”. 
+ 
+Visto  il Decreto del Ministero dell’Economia e delle Finanze del 7 luglio 2023 avente ad 
+oggetto l’individuazione delle fattispecie in base alle quali i comuni possono 
+diversificare le aliquote dell’imposta municipale propria (IMU) di cui all’articolo 
+1, commi da 748 a 755, della legge 27 dicembre 2019, n. 160 e modalità di 
+elaborazione e di successiva trasmissione al Dipartimento delle finanze del 
+Ministero dell'economia e delle finanze del relativo prospetto di cui all’articolo 1, 
+comma 757, della legge n. 160 del 2019; 
+ 
+Considerato che le fattispecie per le quali è ammessa la diversificazione delle aliquote IMU 
+sono le seguenti: 
+ abitazione principale di categoria catastale A/1, A/8 e A/9; 
+ fabbricati rurali ad uso strumentale; 
+ fabbricati appartenenti al gruppo catastale D; 
+ terreni agricoli; 
+ aree fabbricabili; 
+ altri fabbricati (fabbricati diversi dall’abitazione principale e dai fabbricati 
+appartenenti al gruppo catastale D); 
+ 
+che il comune, nell’ambito della propria autonomia regolamentare di cui 
+all’articolo 52 del decreto legislativo 15 dicembre 1997, n. 446, ha facoltà di 
+introdurre ulteriori differenziazioni all’interno di ciascuna delle fattispecie di cui 
+sopra esclusivamente con riferimento alle condizioni individuate nell’Allegato A, 
+del summenzionato Decreto. 
+ 
+Considerato che l’art. 6 ter del DL 132/2023, così come convertito dalla L.  170/2023, 
+rubricato “Proroga del termine di decorrenza dell’obbligo di utilizzare il prospetto 
+delle aliquote dell'IMU e proroga in materia di spending review degli enti locali” 
+ha disposto che “In considerazione delle criticità riscontrate dai comuni, a 
+seguito   della   fase   di sperimentazione, nell'elaborazione del prospetto di cui 
+all’articolo 1, commi 756 e 757, della legge 27 dicembre 2019, n.  160, e 
+dell’esigenza di tener conto di alcune   rilevanti   fattispecie attualmente non 
+considerate dal predetto prospetto, l’obbligo di redigere la delibera di 
+approvazione delle aliquote dell’IMU tramite l'elaborazione del prospetto, 
+utilizzando l’applicazione informatica messa a disposizione sul portale del 
+Ministero dell'economia e delle finanze, decorre dall'anno d'imposta 2025”. 
+ 
+Richiamata la propria deliberazione n. 22 del 07/07/2023, con cui erano state determinate 
+per l’anno 2023 le aliquote d’imposta IMU.  
+ 
+Considerato che per garantire gli equilibri di bilancio il comune deve approvare le aliquote 
+IMU per l’anno di imposta 2024. 
+ 
+Vista   la deliberazione della G.C. n. 18 del 16.02.2024, esecutiva, avente ad oggetto 
+“Applicazione delle aliquote dei tributi comunali TA.RI, IMU - Anno 2024. Indirizzi 
+alla Responsabile del Settore Finanziario” 
+ 
+Ritenuto  per i motivi sopra espressi, di poter approvare per l’anno 2024 le aliquote IMU 
+così come da dispositivo della presente deliberazione, senza l’uso del prospetto 
+di cui all'articolo 1, commi 756 e 757, della legge 27 dicembre 2019, n.  160. 
+ 
+Visto  l’articolo 1, comma 779 della legge n. 160/2019 secondo il quale le aliquote e i 
+regolamenti hanno effetto per l'anno di riferimento a condizione che siano 
+pubblicati sul sito internet del Dipartimento delle finanze del Ministero 
+dell'economia e delle finanze, entro il 28 ottobre dello stesso anno. Ai fini della 
+pubblicazione, il comune è tenuto a inserire il prospetto delle aliquote di cui al 
+comma 757 e il testo del regolamento, entro il termine perentorio del 14 ottobre 
+dello stesso anno, nell'apposita sezione del Portale del federalismo fiscale. In 
+caso di mancata pubblicazione entro il 28 ottobre, si applicano le aliquote e i 
+regolamenti vigenti nell'anno precedente. 
+ 
+Visto  l'articolo 151, comma 1, del decreto legislativo 18 agosto 2000, n. 267 che fissa il 
+31 dicembre come termine per deliberare il bilancio di previsione per l'anno 
+successivo. 
+ 
+Visto  il decreto del Ministro dell'Interno del 22 dicembre 2023 ha differito, al 15 marzo 
+2024, il termine per la deliberazione del bilancio di previsione 2024-2026 degli 
+enti locali, ai sensi dell'art. 151, comma 1, del TUEL. 
+ 
+Visto   l’articolo 172 del Dlgs 267/2000. 
+ 
+Acquisiti  sulla proposta della presente deliberazione, ai sensi dell'art. 49, comma 1, del 
+D.lgs. 18/08/2000 n. 267, i pareri favorevoli del Funzionario Responsabile del 
+Servizio Finanziario. 
+ 
+Visto   il parere dell’Organo di Revisione dei conti. 
+ 
+Non essendoci interventi, il Presidente pone in votazione la proposta. 
+ 
+Presenti e votanti n.12 consiglieri 
+ 
+Voti favorevoli n.8 
+Astenuti n. 4 (Conss. Decandia A., Brianda A., De Candia M., Carta S.) 
+ 
+ 
+ 
+D E L I B E R A 
+ 
+1) Di approvare, per le motivazioni esposte in premessa e qui integralmente richiamate, 
+per l’esercizio 2024 le seguenti aliquote dell’IMU e detrazioni per l’abitazione principale: 
+ 
+a) abitazione principale classificata nelle categorie catastali A/1, A/8 e A/9 e relative  
+pertinenze: aliquota pari al 4,00‰; 
+b) detrazione per l’abitazione principale e pertinenze della stessa, classificate nelle  
+categorie catastali A/1, A/8 e A/9 nella misura di € 200,00. 
+c) fabbricati rurali ad uso strumentale: aliquota pari allo 1,00‰; 
+d) aree fabbricabili: aliquota pari al 8,60‰ 
+e) fabbricati con rendita catastale fino a € 20.000,00 aliquota nella misura del 8,60‰; 
+f) fabbricati con rendita catastale compresa tra € 20.000,01 e € 40.000,00 aliquota 
+nella  
+misura del 9,10 ‰; 
+g) fabbricati con rendita catastale compresa tra € 40.000,01 e € 60.000,00 aliquota 
+nella  
+misura del 10,10 ‰; 
+h) fabbricati con rendita catastale superiore a € 60.000,00 aliquota nella misura del  
+10,60‰. 
+i) Unità collabenti classificate con categoria F/2: aliquota pari allo 0,00‰ 
+ 
+2) di procedere all’inserimento del testo della presente delibera nell’apposita sezione del 
+Portale del Federalismo Fiscale. 
+3) di dare atto che la presente deliberazione costituisce allegato al Bilancio di previsione 
+2024 ai sensi dell’articolo 172 del Dlgs 267/2000. 
+ 
+Con separata votazione ad esito: 
+ 
+ n. 8 voti favorevoli 
+ n.4 astenuti (Conss. Decandia A., Brianda A., De Candia M., Carta S.) 
+ 
+il presente atto è dichiarato immediatamente esecutivo ai sensi dell’art. 134 c. 4 del D.Lgs 
+267/2000. 
+ 
+ 
+ 
+ 
+ 
+ 
+Il presente verbale salva l’ulteriore lettura e sua definitiva approvazione nella prossima seduta, 
+viene sottoscritto come segue: 
+ 
+Il PRESIDENTE DEL CONSIGLIO COMUNALE 
+Il Sindaco 
+Roberto Carta 
+ 
+____________________ 
+            
+Il Segretario         
+ Dr. Fabio FAIS 
+ 
+________________________ 
+ 
+ 
+Prot. N°4068, lì 03/05/2024 
+Della su estesa deliberazione, ai sensi dell’art. 124 del Decreto Legislativo n. 267 del 2000, viene 
+iniziata oggi la Pubblicazione all’Albo Pretorio comunale per quindici giorni consecutivi. 
+ 
+Dalla Casa Comunale di Oschiri, 03/05/2024 
+ 
+Il Segretario Comunale 
+ Dr. Fabio FAIS 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+Il sottoscritto Segretario Comunale, visti gli atti d’ufficio, 
+ 
+ATTESTA 
+che la presente deliberazione:  
+È stata affissa all’Albo Pretorio comunale per quindici giorni consecutivi dal 03/05/2024 al 18/05/2024, 
+con numero 630 come prescritto dall’art. 124, c. 1, del Decreto Legislativo n. 267 del 2000, senza 
+reclami; 
+ 
+è divenuta esecutiva il giorno 30/04/2024 
+perché dichiarata immediatamente eseguibile (art. 134, c. 4. del Decreto Legislativo n. 267 del 2000); 
+decorsi 10 gg dalla Pubblicazione (Art.134, c.3, Decreto Legislativo n. 267 del 2000) 
+ 
+ 
+Dalla Casa Comunale di Oschiri, 03/05/2024 
+ 
+Il Segretario Comunale 
+ Dr. Fabio FAIS

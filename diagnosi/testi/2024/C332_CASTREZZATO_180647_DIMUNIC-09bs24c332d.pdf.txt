@@ -1,0 +1,179 @@
+# CASTREZZATO (BS) 2024 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 5,2 per_mille | Abitazione principale e relative pertinenze solo per A1/A8/A9 5,2 ‰ (per mille)
+# fabbricati_rurali_strumentali | 1,00 per_mille | pertinenze solo per A1/A8/A9 5,2 ‰ (per mille) Fabbricati rurali ad uso strumentale 1,00 ‰ (per mille)
+# terreni_agricoli | 8,8 per_mille | Fabbricati rurali ad uso strumentale 1,00 ‰ (per mille) Terreni agricoli 8,8 ‰ (per mille)
+# altra_fattispecie | 10 per_mille | Fabbricati D (di cui 7,6 di competenza statale) 10 ‰ (per mille)
+# aree_fabbricabili | 10 per_mille | competenza statale) 10 ‰ (per mille) Aree fabbricabili, altri fabbricati 10 ‰ (per mille)
+# ===== testo =====
+DELIBERAZIONE DEL CONSIGLIO N. 3        DEL 24/01/2024  
+ 
+ 
+COMUNE  di  CASTREZZATO 
+(Provincia  di  Brescia)  
+ 
+VERBALE DI DELIBERAZIONE DEL CONSIGLIO COMUNALE  
+ 
+ 
+ N° 3 del 24/01/2024  
+ 
+OGGETTO: APPROVAZIONE ALIQUOTE E DETRAZIONI IMU PER L'ANNO 2024 
+ 
+ 
+L'anno duemilaventiquattro, addì  ventiquattro del mese di Gennaio  alle ore 20:30, nella sala 
+consigliare, previa l’osservanza di tutte le formalità prescritte dalla vigente legge si è riunito il 
+Consiglio Comunale.  
+ 
+N. Cognome e Nome P A 
+1 ALDI GIOVANNI SI  
+2 LUPATINI ANGELO SI  
+3 TERLENGHI ANNAROSA  AG 
+4 LOTTA MAURA SI  
+5 BIANCHI ROBERTO SI  
+6 CAPOFERRI ANDREA SI  
+7 MENEGOI ROBERTO SI  
+8 BIANCHI SERENA SI  
+9 MORENI MILENA SI  
+10 BARUCCO ALDO SI  
+11 LUPATINI GABRIELLA SI  
+12 ZANINI MARCO  AG 
+13 DALLAGRASSA DAVIDE  AG 
+ 
+PRESENTI: 10                    ASSENTI: 3 
+ 
+       
+Partecipano all’adunanza, senza diritto di voto, gli Assessori esterni:  
+BETTONI Ilaria, COLA Lara, ZANINI Davide  
+ 
+Partecipa all’adunanza  Il Segretario Comunale Luigi Fadda, il quale provvede alla redazione del 
+presente verbale. 
+ 
+Constatato il numero legale degli intervenuti, il sig.  Giovanni Aldi, nella sua qualità di Sindaco, 
+assume la presidenza e dichiara aperta la seduta per la trattazione dell’oggetto sopra indicato.  
+ 
+ 
+DELIBERAZIONE DEL CONSIGLIO N. 3        DEL 24/01/2024  
+OGGETTO: APPROVAZIONE ALIQUOTE E DETRAZIONI IMU PER L'ANNO 2024  
+ 
+Quanto agli interventi susseguitisi nel corso della discussione, si rinvia alla registrazione audio/video rinvenibile al link  
+https://www.digital4democracy.com/seduteonline/castrezzato/ , altresì depositata al protocollo comunale n. 1127/2024. 
+ 
+ 
+IL CONSIGLIO COMUNALE 
+ 
+ 
+PREMESSO  che in materia di tributi dal 2020 sono intervenute disposizioni apportanti novità in 
+materia di IMU, di TASI e di TARI e più precisamente: 
+- la legge di bilancio (Legge 27/12/2019, n.160) ha unificato l’IMU e la TASI e ha 
+riformato la riscossione e ha previsto dal 2021 l’istituzione e la disciplina del canone 
+patrimoniale di concessione, autorizzazione o esposizione pubblicitaria (canone unico), 
+che riunisce in una sola forma di prelievo le entrate relative all’occupazione di aree 
+pubbliche e la diffusione di messaggi pubblicitari; 
+- il decreto “fiscale” (D.L. n.  124/2019 convertito nella L. 157/19) ha modificato la 
+disciplina della TARI e il riversamento del tributo provinciale TEFA; 
+- il decreto “crescita” (D.L. n. 34/2019 convertito nella L. 58/2019) è intervenuto in tema di 
+termini presentazione dichiarazioni ed efficacia delle deliberazioni regolamentari e 
+tariffarie; 
+- la legge 27 dicembre 2017, n. 205 ha attribuito all'Autorità “ARERA” funzioni di 
+regolazione e controllo del ciclo dei rifiuti, anche differenziati, urbani e assimilati, da 
+esercitarsi "con i medesimi poteri e nel quadro dei principi, delle finalità e delle 
+attribuzioni, anche di natura sanzionatoria, stabiliti dalla legge 14 novembre 1995, n. 481" 
+e già esercitati negli altri settori di competenza; 
+ 
+VISTI :  
+- l’articolo 1, comma 169, della legge 27 d icembre 2007, n. 296 il quale stabilisce che gli enti 
+locali deliberino le tariffe e le aliquote relative ai tributi di loro competenza entro la data 
+fissata da norme statali per la deliberazione del bilancio di previsione e le eventuali deroghe 
+in materia di IMU e TARI; 
+- infine, l’articolo 172 comma 1 lett. c) del D. Lgs. n. 267/2000  e s.m.i. il quale dispone che il 
+presente atto costituisca allegato obbligatorio al bilancio di previsione; 
+- l’art icolo 12 comma 4 del vigente Regolamento Tari, approvato con delibera CC n. 21/2023, 
+che recita “ La deliberazione, anche se approvata successi vamente all’inizio dell’esercizio, 
+ha effetto dal 1º gennaio dell’anno di riferimento. Se la delibera non è adotta ta entro i 
+termini di legge, si applicano le tariffe deliberate per l’anno precedente ”: 
+ 
+PRESO ATTO che, sentita la Conferenza Stato-città ed autonomie locali nella seduta del 22 
+dicembre 2023 e previa intesa con il Ministro dell’economia e delle finanze, il Ministro dell’interno, 
+con proprio decreto in data 22 dicembre 2023, pubblicato nella Gazzetta Ufficiale della Repubblica 
+Italiana n. 303 d el 30 dicembre 2023, ha disposto il differimento del termine per l’approvazione del 
+bilancio di previsione 2024/20 26 da parte degli enti locali al 15 marzo 2024, ai sensi dell’a rt. 151, 
+comma 1, del Testo unico delle leggi sull’ordinamento degli enti local i, approvato con decreto 
+legislativo 18 agosto 2000, n. 267 (TUEL); 
+ 
+VISTE  le seguenti deliberazioni del Consiglio Comunale: 
+- n. 28 del 31/07/2020 di approvazione del regolamento per l’applicazione dell’imposta 
+municipale propria (I.M.U.), ai sensi della legge di bilancio 2020 (Legge 27/12/2019, 
+n.160) che ha unificato l’IMU e la TASI e ha riformato la riscossione;  
+ 
+DELIBERAZIONE DEL CONSIGLIO N. 3        DEL 24/01/2024  
+- la deliberazione della Giunta Comunale n. 80 del 26/11/2012 ad oggetto: "Approvazione 
+valore indicativo delle aree edificabili quale base imponibile per l'applicazione 
+del l’I.M.U.”;  
+ 
+RITENUTO  opportuno e necessario predisporre la manovra tariffaria per procedere 
+all’approvazione del bilancio e garantirne l’attendibilità e veridicità; 
+ 
+VISTI  i pareri favorevoli in ordine alla regolarità tecnica e contabile espressi dal Responsabile 
+dell’Area Finanziaria, ai sensi dell’art. 49, comma 1, del D. Lgs. 18 agosto 200 0, n. 267; 
+ 
+CIÒ PREMESSO , con voti favorevoli n. 7, contrari n. 3 (Consiglieri Barucco Aldo, Lupatini 
+Gabriella e Bianchi Roberto), espressi per alzata di mano dai n. 10 (dieci) consiglieri presenti, il 
+Consiglio comunale  
+ 
+DELIBERA  
+ 
+1)  le premesse sono parte integrante e sostanziale del presente atto; 
+ 
+2)  DI CONFERMARE  per l’anno 202 4 le seguenti aliquote per l’applicazione dell’ imposta 
+comunale unificata: 
+         
+Aliquota base  10 ‰ (per mille)  
+Abitazione principale e relative 
+pertinenze solo per A1/A8/A9  5,2 ‰ (per mille)  
+Fabbricati rurali ad uso strumentale  1,00 ‰ (per mille)  
+Terreni agricoli  8,8 ‰ (per mille)  
+Fabbricati D (di cui 7,6 di 
+competenza statale) 10 ‰ (per mille)  
+Aree fabbricabili, altri fabbricati 10 ‰ (per mille)  
+ 
+• confermando, altresì, indicativamente, ai fini IMU il valore delle aree fabbricabili 
+per l’anno 202 4, come stabilito con propria deliberazione n. 80/2012, precisando che 
+i valori così determinati, non assumono per il Comune autolimitazione del potere di 
+accertamento, ma carattere di indirizzo pe r l’attività di verifica dell’Ufficio Tributi, 
+così da poter essere disconosciuti in presenza di atti e di documenti di natura 
+pubblica o privata dai quali si possano evincere valori superiori, quali atti notarili, 
+perizie tecniche, rivalutazioni fiscali, rettifiche fiscali, ecc.; 
+ 
+3)  DI DISPORRE  che la presente deliberazione sia inviata  per via telematica mediante 
+inserimento nell ’apposita sezione del Portale del Federalismo Fiscale , ai sensi di quanto 
+previsto dall’articolo 13, comma 13bis, del decreto legge  n. 201/2011, convertito dalla 
+legge n. 214/2011 e successive modificazioni in materia. 
+ 
+* 
+ 
+ Inoltre,  
+IL CONSIGLIO COMUNALE 
+ 
+ 
+DELIBERAZIONE DEL CONSIGLIO N. 3        DEL 24/01/2024  
+valutata l’urgenza imposta dalla volontà di concludere tempestivamente il procedimento, con 
+ulteriore votazione, con voti favorevoli n. 7, contrari n. 3 (Consiglieri Barucco Aldo, Lupatini 
+Gabriella e Bianchi Roberto), espressi per alzata di mano dai n. 10 (dieci) consiglieri presenti 
+ 
+DELIBERA 
+ 
+di dichiarare immediatamente eseguibile la presente (articolo 134, comma 4, del TUEL). 
+ 
+  
+ 
+ 
+DELIBERAZIONE DEL CONSIGLIO N. 3        DEL 24/01/2024  
+Letto, confermato e sottoscritto 
+ 
+ 
+Il  Sindaco  
+Giovanni Aldi  
+Il Segretario Comunale  
+ Luigi Fadda 
+ 
+(Atto Sottoscritto Digitalmente)

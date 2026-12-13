@@ -1,0 +1,364 @@
+# SALUDECIO (RN) 2023 - metodo testo_libero_ocr
+# aliquote lette oggi:
+# altra_fattispecie | 10,20 per_mille | 1) aliquota 10,20 per mille per i fabbricati posseduti da cittadini italiani
+# altra_fattispecie | 9,50 per_mille | concordato 2) aliquota 9,50 per mille per le aree edificabili
+# altra_fattispecie | 5,50 per_mille | 3) aliquota 5,50 per mille per le abitazioni principali di lusso, di cui alle
+# altra_fattispecie | 8,60 per_mille | 4) aliquota 8,60 per mille per le u.i. appartenenti alla cat.C1-C3-D(ad
+# altra_fattispecie | 10,20 per_mille | 5) aliquota 10,60 mille per le u.i. appartenenti alla cat. D5 6) aliquota ordinaria 10,20 per mille
+# altra_fattispecie | 0,00 per_mille | 1) aliquota 0,00 per mille per le abitazioni principali di lusso, di cui alle
+# altra_fattispecie | 1,00 per_mille | categorie catastali A/1, A/8 e A/9 2) aliquota 1,00 per mille per i fabbricati merce
+# fabbricati_rurali_strumentali | 1,00 per_mille | 3) aliquota 1,00 per mille per i fabbricati rurali strumentali
+# altra_fattispecie | 2,00 per_mille | 4) aliquota 2,00 per mille per le u.i. appartenenti alla cat.C1-C3-D (ad
+# altri_fabbricati | 0,40 per_mille | 5) aliquota 0,40 per mille per gli altri fabbricati, escluse le abitazioni principali
+# aree_fabbricabili | 0,00 per_mille | non di lusso 6) aliquota 0,00 per mille per le aree fabbricabili
+# aree_fabbricabili | 0,40 per_mille | 6) aliquota 0,00 per mille per le aree fabbricabili 7) aliquota ordinaria 0,40 per mille
+# altra_fattispecie | 10,60 per_mille | ALIQUOTA ORDINARIA DEL TUTTI | CASI RIMANENTI 10,60 PER MILLE
+# ===== testo =====
+COPIA
+COMUNE DI SALUDECIO
+( PROVINCIA DI RIMINI )
+| DELIBERAZIONE DEL CONSIGLIO COMUNALE
+puro»
+Del 27-02-2023
+L'anno duemilaventitre, il giorno ventisette del mese di febbraio alle ore 20:30, nella
+solita sala delle adunanze consiliari del Comune suddetto.
+Alla Prima convocazione in seduta Ordinaria, che é stata partecipata ai signori Consiglieri a norma di
+legge, risultano all'appello nominale:
+[POLIDORI DILVO ________|P___[MeLEGARIELISA __ ______]P___|]
+[CASADEI CARLO |P ___|BAZZANIGIULIANIMARCO ___|P___|
+[DINA PIETRO __________|[P___ |sAancHiniGIusere |A]
+[TENTIANDREA_____|]P___|ciaLoTTIROBERTO |P]
+[FRONZONI GIGLIOLA ____|P___|FAcoNpiNI AUGUSTO _____]P__|
+GIUSEPPE
+Iraccisara da L{___L__ |
+Presenti n. 12 Assenti n. 1
+E° intervenuto l’ Assessore esterno:
+Risultato che gli intervenuti sono in numero legale:
+- Presiede il Sig. POLIDORI DILVO in qualità di SINDACO
+- Partecipa il VICE SEGRETARIO COMUNALE Dott. Bergnesi Oscar.
+- Vengono nominati scrutatori i Signori:
+- La seduta é Pubblica.
+Il Presidente dichiara aperta la discussione sull'argomento in oggetto regolarmente iscritto
+all'ordine del giorno, premettendo che, sulla proposta della presente deliberazione sono
+stati espressi i pareri di cui all'art. 49 del T.U. 18.08.2000, n.267 come segue:
+IL CONSIGLIO COMUNALE
+
+die HH 5:((€]fÒIIII ERFEEEEEEIE E, SS) >B) 5;;*>R(Mn)/W!hkàcabbbpa::oa:AAAaAn:,);I
+Introduce l'argomento il Sindaco che dà lettura al punto all’ordine del giorno e cede la
+parola al Dott. Di Pasqua, assessore al Bilancio — Organizzazione, che dà lettura di propria
+relazione scritta allegata in uno al presente verbale.
+Terminato l’intervento di Di Pasqua interviene il Consigliere Facondini del gruppo
+Saludecio Futura, il quale anticipa il voto contrario del proprio gruppo consigliare per le
+stesse motivazioni già esplicitate al punto precedente, ribadendo che era il momento di
+aspettarsi da parte dell’Amministrazione qualcosa in più in termini di detrazioni, riduzioni
+fiscali a vantaggio della cittadinanza e delle famiglie in un momento così difficile.
+Terminato il dibattito si prosegue con la trattazione del sotto riportato argomento.
+Visto l'art. 1, comma 738, della legge 27 dicembre 2019, n. 160 (legge di bilancio 2020) il quale
+reca la disciplina della nuova IMU e testualmente recita:
+«A decorrere dall'anno 2020, l'imposta unica comunale di cui all'articolo 1, comma 639,
+della legge 27 dicembre 2013, n. 147, è abolita, ad eccezione delle disposizioni relative alla
+tassa sui rifiuti (TARI); l'imposta municipale propria (IMU) è disciplinata dalle disposizioni di cui
+ai commi da 739 a 783.»;
+Richiamata |a disciplina inerente la suddetta imposta, contenuta nei commi da 739 a 783 del
+succitato art. 1 della legge 27 dicembre 2019, n. 160;
+Visti in particolare i commi da 748 a 757 dell'art. 1 della citata legge 27 dicembre 2019, n. 160
+che recano la disciplina delle aliquote della nuova imposta, qui di seguito testualmente riportati:
+«748. L'aliquota di base per l'abitazione principale classificata nelle categorie catastali A/1,
+A/8 e A/9 e per le relative pertinenze e' pari allo 0,5 per cento e il comune, con deliberazione del
+consiglio comunale, puo' aumentaria di 0,1 punti percentuali o diminuita fino all'azzeramento.
+| 749. Dall'imposta dovuta per l'unita' immobiliare adibita ad abitazione principale del
+soggetto passivo e classificata nelle categorie catastali A/1, A/8 e A/9 nonche' per le relative
+pertinenze si detraggono, fino a concorrenza del suo ammontare, euro 200 rapportati al periodo
+dell'anno durante il quale si protrae tale destinazione; se l'unita' immobiliare e' adibita ad
+abitazione principale da piu' soggetti passivi, la detrazione spetta a ciascuno di essi
+proporzionalmente alla quota per la quale la destinazione medesima si verifica. La suddetta
+detrazione si applica agli alloggi regolarmente assegnati dagli istituti autonomi per le case
+popolari (IACP) o dagli enti di edilizia residenziale pubblica, comunque denominati, aventi le
+stesse finalita' degli IACP, istituiti in attuazione dell'articolo 93 del decreto del Presidente della
+Repubblica 24 luglio 1977, n. 616.
+750. L'aliguota di base per i fabbricati rurali ad uso strumentale di cui all'articolo 9, comma
+3-bis, del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26
+febbraio 1994, n. 133, e' pari allo 0,1 per cento e i comuni possono solo ridurla fino
+all'azzeramento.
+751. Fino all'anno 2021, l'aliquota di base per i fabbricati costruiti e destinati dall'impresa
+costruttrice alla vendita, fintanto che permanga tale destinazione e non siano in ogni caso locati,
+e' pari allo 0,1 per cento. | comuni possono aumentarta fino allo 0,25 per cento o diminuirta fino
+all'azzeramento. A decorrere dal 1° gennaio 2022, i fabbricati costruiti e destinati dall'impresa
+costruttrice alla vendita, finche' permanga tale destinazione e non siano in ogni caso locati,
+sono esenti dall'IMU.
+752. L'aliquota di base per i terreni agricoli e' pari allo 0,76 per cento e i comuni, con
+deliberazione del consiglio comunale, possono aumentarta sino all'1,06 per cento o diminuirla
+fino all'azzeramento.
+753. Per gli immobili ad uso produttivo classificati nel gruppo catastale D l'aliquota di base e'
+pari allo 0,86 per cento, di cui la quota pari allo 0,76 per cento e' riservata allo Stato, e i comuni,
+con deliberazione del consiglio comunale, possono aumentaria sino all'1,06 per cento o
+diminuira fino al limite dello 0,76 per cento.
+754. Per gli immobili diversi dall'abitazione principale e diversi da quelli di cui ai commi da
+750 a 753, l'aliquota di base e' pari allo 0,86 per cento e i comuni, con deliberazione del
+DELIBERA DI CONSIGLIO n. 10 del 27-02-2023 - Pag. 2 - Comune di Saludecio
+
+consiglio comunale, possono aumentaria sino all'1,06 per cento o diminuirla fino
+all'azzeramento.
+
+755. A decorrere dall'anno 2020, limitatamente agli immobili non esentati ai sensi dei commi
+da 10 a 26 dell'articolo 1 della legge 28 dicembre 2015, n. 208, i comuni, con espressa
+deliberazione del consiglio comunale pubblicata nel sito intemet del Dipartimento delle finanze
+del Ministero dell'economia e delle finanze ai sensi del comma 767, possono aumentare
+ulteriormente l'aliquota massima nella misura aggiuntiva massima dello 0,08 per cento, in
+sostituzione della maggiorazione del tributo per i servizi indivisibili (TASI) di cui al comma 677
+dell'articolo 1 della legge 27 dicembre 2013, n. 147, nella stessa misura applicata per l'anno
+2015 e confermata fino all'anno 2019 alle condizioni di cui al comma 28 dell'articolo 1 della
+legge n. 208 del 2015. | comuni negli anni successivi possono solo ridurre la maggiorazione di
+cui al presente comma, restando esclusa ogni possibilita' di variazione in aumento.
+
+756. A decorrere dall'anno 2021, i comuni, in deroga all'articolo 52 del decreto legislativo 15
+dicembre 1997, n. 446, possono diversificare le aliquote di cui ai commi da 748 a 755
+esclusivamente con riferimento alle fattispecie individuate con decreto del Ministro
+dell'economia e delle finanze, da adottare entro centottanta giorni dalla data di entrata in vigore
+della presente legge, sentita la Conferenza Stato-citta' ed autonomie locali, che si pronuncia
+entro quarantacinque giomi dalla data di trasmissione. Decorso il predetto termine di
+quarantacinque giorni, il decreto puo' essere comunque adottato.
+
+757. In ogni caso, anche se non si intenda diversificare le aliquote rispetto a quelle indicate
+ai commi da 748 a 755, la delibera di approvazione delle aliquote deve essere redatta
+accedendo all'applicazione disponibile nel Portale del federalismo fiscale che consente, previa
+selezione delle fattispecie di interesse del comune tra quelle individuate con il decreto di cui al
+comma 756, di elaborare il prospetto delle aliquote che forma parte integrante della delibera
+stessa. La delibera approvata senza il prospetto non e' idonea a produrre gli effetti di cui ai
+commi da 761 a 771. Con lo stesso decreto di cui al comma 756 sono stabilite le modalita' di
+elaborazione e di successiva trasmissione al Dipartimento delle finanze del Ministero
+dell'economia e delle finanze del prospetto delle aliquote.»;
+
+Visto che con delibera di Consiglio Comunale n. 08 del 19/03/2019 sono state
+
+approvate per l’anno 2019 le seguenti aliquote IMU:
+
+1) aliquota 10,20 per mille per i fabbricati posseduti da cittadini italiani
+residenti all’estero, per i fabbricati oggetto di comodati registrati e canone
+concordato;
+
+2) aliquota 9,50 per mille per le aree edificabili ;
+
+3) aliquota 5,50 per mille per le abitazioni principali di lusso, di cui alle
+categorie catastali A/1, A/8 e A/9;
+
+4) aliquota 8,60 per mille per le u.i. appartenenti alla cat.C1-C3-D(ad
+esclusione dei D5) a condizione che siano utilizzati direttamente ed
+esclusivamente dal soggetto passivo IMU — TASI per lo svolgimento della
+propria attività lavorativa;
+
+5) aliquota 10,60 mille per le u.i. appartenenti alla cat. D5;
+
+6) aliquota ordinaria 10,20 per mille
+
+Visto che con delibera di Consiglio Comunale n. 07 del 19/03/2019 sono state
+
+approvate per l’anno 2019 le seguenti aliquote TASI:
+
+1) aliquota 0,00 per mille per le abitazioni principali di lusso, di cui alle
+categorie catastali A/1, A/8 e A/9;
+
+2) aliquota 1,00 per mille per i fabbricati merce;
+
+3) aliquota 1,00 per mille per i fabbricati rurali strumentali;
+
+DELIBERA DI CONSIGLIO n. 10 del 27-02-2023 - Pag. 3 - Comune di Saludecio
+
+4) aliquota 2,00 per mille per le u.i. appartenenti alla cat.C1-C3-D (ad
+esclusione dei D5) a condizione che siano utilizzati direttamente ed
+esclusivamente dal soggetto passivo IMU — TASI per lo svolgimento della
+propria attività lavorativa;
+
+5) aliquota 0,40 per mille per gli altri fabbricati, escluse le abitazioni principali
+non di lusso;
+
+6) aliquota 0,00 per mille per le aree fabbricabili;
+
+7) aliquota ordinaria 0,40 per mille
+
+Visto che con delibera di Consiglio Comunale n.56 del 29/12/2021 sono state
+
+approvate le aliquote IMU 2022 in base alla normativa vigente;
+
+Visto che con delibera di Consiglio Comunale n.18 del 25/07/2020 è stato
+| approvato il regolamento per l'applicazione della nuova IMU in base alla normativa
+| vigente;
+
+I Visto:
+
+- il comma 756 della legge n. 160 del 2019 che prevede a decorrere dall'anno
+
+2021 la possibilità per il Comune di diversificare le aliquote esclusivamente
+
+con riferimento alle fattispecie individuate con decreto del Ministro
+
+dell'economia e delle finanze, che dovrà essere adottato entro il 29 giugno
+
+2020;
+
+- il comma 757 della legge n. 160 del 2019 che prevede che la delibera di
+
+approvazione delle aliquote deve essere redatta accedendo all'applicazione
+
+disponibile nel Portale del federalismo fiscale che consente, previa selezione
+
+delle fattispecie di interesse del Comune tra quelle individuate con il decreto di
+
+cui al comma 756, di elaborare il prospetto delle aliquote che forma parte
+
+integrante della delibera stessa e in assenza del quale la delibera è priva di
+
+efficacia;
+
+- che il Dipartimento delle finanze, con risoluzione n. 1/DF del 18 febbraio
+
+2020, ha precisato che la limitazione della potestà di diversificazione delle
+
+aliquote alle sole fattispecie che saranno individuate dal decreto ministeriale di
+
+cui al citato comma 756 decorre solo dall'anno 2021 e in ogni caso solo in
+
+seguito all'adozione del decreto stesso vigerà l'obbligo di redigere la delibera
+
+di approvazione delle aliquote dell'IMU previa elaborazione, tramite
+
+un'apposita applicazione del Portale del federalismo fiscale, del prospetto che
+
+ne formerà parte integrante; pertanto, ad avviso del Dipartimento delle finanze,
+
+la disposizione che sancisce l’inidoneità della delibera priva del prospetto a
+
+produrre effetti non si può che riferire al momento in cui il modello di prospetto
+
+verrà reso disponibile in esito all'approvazione del decreto di cui al citato
+
+comma 756.
+
+Preso atto che allo stato attuale non è presente l'applicazione nel Portale del
+1 DELIBERA DI CONSIGLIO n. 10 del 27-02-2023 - Pag. 4 - Comune di Saludecio
+
+federalismo fiscale che consente, previa selezione delle fattispecie di interesse del
+
+Comune tra quelle individuate con il decreto di cui al comma 756, di elaborare il
+
+prospetto delle aliquote che forma parte integrante della delibera stessa e in
+
+assenza del quale la delibera è priva di efficacia
+
+Vista le modifiche introdotte dalla Legge di Bilancio 2023: legge 197/2022 che ha
+
+previsto l'esonero degli immobili occupati abusivamente;
+
+Visto l'art. 35, comma 4, D.L. n. 73/2022 (decreto Semplificazioni), così come
+| modificato dal decreto Milleproroghe che proroga al 30 giugno 2023 il termine per
+O la presentazione della dichiarazione sull'IMU relativa all'anno di imposta 2021.
+
+Visto che per raggiungere l'equilibrio di bilancio e garantire l'erogazione dei propri
+
+servizi il Comune ha la necessità di reperire dal gettito IMU un importo pari ad euro
+
+562.000,00 comprensivi del precedente gettito tasi di 45.000,00
+| Preso atto che le circostanze di generale incertezza sul gettito tributario, non
+| consentono all'ente di prevedere ulteriori agevolazioni oltre quelle previste dalle
+
+normative vigenti;
+
+Considerato che dalle stime operate dal Servizio Tributi sulle basi imponibili IMU il
+
+fabbisogno finanziario dell'Ente può essere soddisfatto con l'adozione delle
+
+seguenti aliquote:
+DELIBERA DI CONSIGLIO n. 10 del 27-02-2023 - Pag. 5 - Comune di Saludecio
+)
+
+Aliquote IMU
+per mille
+I TIPOLOGIA 2023
+ABITAZIONE PRINCIPALE DI CATEGORIA A/ A/8 ED A/9 E RELATIVE PERTINENZE |5:59 © detrazione di
+200,00 €
+ABITAZIONE PRINCIPALE E RELATIVE PERTINENZE, COSl' COME DEFINITE
+DALL'ART.13, COMMA2, D.L. 201/2011, CONVERTITO IN L.2014/2011, ED IMMOBILI
+EQUIPARATI ALL'ABITAZIONE PRINCIPALE
+ABITAZIONI e relative pertinenze DI CITTADINI ITALIANI RESIDENTI ALL'ESTERO
+Si applicano le disposizioni normative vigenti. 10,60
+n
+Per l'applicazione di eventuali agevolazioni riconosciute dalle disposizioni vigenti occorre
+presentare la dichiarazione IMU su modello ministeriale.
+fabbricati abitativi in comodato registrato a parenti entro il primo grado nel rispetto della
+Vigente normativa e con applicazione riduz. 50% base imponibile IMU - TASI (art.13 del
+decreto-legge 6 dicembre 2011, n. 201, al comma 3). Sono esclusi i comodati per le abitazioni
+di lusso (Categorie catastali A1, A8 e A9).
+fabbricati abitativi locati con contratto di locazione a canone concordato (L'imposta
+determinata applicando l'aliquota stabilita dal comune è ridotta al 75% ai sensi della legge n.
+160/2019, articolo 1, comma 760.) 10,60
+fabbricati rurali ad uso strumentale
+(rientrano in tale fattispecie i fabbricati di cui all’articolo 9, comma 3-bis, 1,00
+decreto-legge n. 557/1993, convertito, con modificazioni, dalla legge n. 133/1994, | '*
+e successive modifiche ed integrazioni, che risultino iscritti al catasto edilizio
+urbano in categoria D/10 o, nel caso di diversa categoria, sia presente
+l'attestazione di ruralità nel certificato catastale (visura))
+Comma 751. Fino all'anno 2021, l'aliquota di base per i fabbricati costruiti e
+destinati dall'impresa costruttrice alla vendita, fintanto che permanga tale
+destinazione e non siano in ogni caso locati, e' pari allo 0,1 per cento. | comuni
+possono aumentarfa fino allo 0,25 per cento o diminuirta fino all'azzeramento. Esenti
+A decorrere dal 1° gennaio 2022, i fabbricati costruiti e destinati dall'impresa
+costruttrice alla vendita, finche' permanga tale destinazione e non siano in ogni come indicato da comma 751 dell'art.
+caso locati, sono esenti dall'IMU. 1 della legge 27 dicembre 2019, n.
+160
+Unità immobiliari appartenenti alle categorie DS 1060 |
+creste
+TERRENI AGRICOLI. Per il Comune di Saludecio dal 2016 l'esenzione opera sull'intero territorio
+comunale. (Si invita il contribuente a verificare la destinazione urbanistica del terreno)
+ALIQUOTA ORDINARIA DEL
+TUTTI | CASI RIMANENTI 10,60 PER MILLE
+DELIBERA DI CONSIGLIO n. 10 del 27-02-2023 - Pag. 6 - Comune di Saludecio
+
+Visto lo schema di proposta predisposto dal Responsabile del Procedimento,
+Dott.ssa Elisa Saioni
+Tenuto conto che qualora intervenissero modifiche normative verranno acquisite
+con successivo provvedimento;
+Visto il parere del revisore dei conti conservato agli atti;
+Visto l'allegato parere di regolarità tecnica espresso dal Responsabile di Settore,
+Dott.ssa Elisa Saioni, ai sensi dell'art. 49, comma 1, del D.lgs. n. 267 del 2000;
+Visto l'allegato parere di regolarità contabile espressa dal Responsabile del
+Servizio di Ragioneria, ai sensi dell'art. 49, comma 1, del D.lgs. n. 267 del 2000;
+con voti: favorevoli ; 9
+Astenuti: nessuno ;
+contrari 3 ( Cialotti, Facondini, Casadei P.).
+DELIBERA
+A) Di approvare le seguenti aliquote IMU per l'anno 2023, confermando quelle previste nel
+2022:
+Inoltre stante le ragioni d'urgenza, ai sensi dell’Art. 134 comma quarto, del D.Lgs
+18 Agosto 2000 n° 267-TUEL, con separata votazione espressa in forma palese,
+con voti: favorevoli ; 9
+Astenuti: nessuno ;
+contrari 3 ( Cialotti, Facondini, Casadei P.).
+DELIBERA DI CONSIGLIO n. 10 del 27-02-2023 - Pag. 7 - Comune di Saludecio
+
+| Il presente verbale, salva l'ulteriore lettura e sua definitiva approvazione nella prossima
+seduta, viene sottoscritto come segue:
+IL SINDACO IL VICE SEGRETARIO COMUNALE
+F.to DILVO POLIDORI F.to Dott. Oscar Bergnesi
+Il sottoscritto, visti gli atti d'ufficio,
+ATTESTA
+che la presente deliberazione:
+| E' stata pubblicata nel sito informatico istituzionale di questo Comune il giorno 05-05-23
+| per rimanervi quindici giorni consecutivi. ( Art.124 c.1 del T.U. n.267/2000) — Reg. N.
+Dalla Residenza comunale, li 05-05-2023
+| Il Responsabile del Procedimento
+I F.to Dott. Bergnesi Oscar
+Il sottoscritto, visti gli atti d'ufficio,
+ATTESTA
+che la presente deliberazione è divenuta esecutiva:
+O perché dichiarata immediatamente eseguibile (art.134 c.4 del T.U. 267/2000)
+O decorsi 10 giorni dall’ultimo della pubblicazione (Art.134, c.3 del T.U.n.267/2000);
+O F' stata pubblicata nel sito informatico istituzionale di questo Comune , come prescritto
+dall'art.124, comma 1, del T.U. n.267/200, per quindici giorni consecutivi dal
+05-05-2023 al 20-05-2023.
+Dalla Residenza Comunale, li 20-05-2023
+Il Responsabile del Procedimento
+F.to Dott. Bergnesi Oscar
+COPIA CONFORME ALL'ORIGINALE PER USO AMMINISTRATIVO E D'UFFICIO
+DELLA DELIBERAZIONE DEL CONSIGLIO COMUNALE N.10 DEL 27-02-2023
+Saludecio, li Il Funzionario Incaricato
+DELIBERA DI CONSIGLIO n. 10 del 27-02-2023 - Pag. 8 - Comune di Saludecio

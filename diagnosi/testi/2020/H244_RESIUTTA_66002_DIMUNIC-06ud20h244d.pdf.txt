@@ -1,0 +1,360 @@
+# RESIUTTA (UD) 2020 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 0,76 percentuale | immobili accatastati nel gruppo “D”, che resta pari allo 0,76%
+# abitazione_principale_lusso | 0,50 percentuale | base massima minima 0,50% 0,60% 0,00% abitazione principale di lusso
+# abitazione_principale_lusso | 0,60 percentuale | base massima minima 0,50% 0,60% 0,00% abitazione principale di lusso
+# abitazione_principale_lusso | 0,00 percentuale | base massima minima 0,50% 0,60% 0,00% abitazione principale di lusso
+# abitazione_principale_lusso | 0,10 percentuale | 0,50% 0,60% 0,00% abitazione principale di lusso 0,10% 0,10% 0,00% fabbricati rurali strumentali
+# abitazione_principale_lusso | 0,00 percentuale | 0,50% 0,60% 0,00% abitazione principale di lusso 0,10% 0,10% 0,00% fabbricati rurali strumentali
+# fabbricati_rurali_strumentali | 0,10 percentuale | 0,10% 0,10% 0,00% fabbricati rurali strumentali 0,10% 0,25% 0,00% beni merce
+# fabbricati_rurali_strumentali | 0,25 percentuale | 0,10% 0,10% 0,00% fabbricati rurali strumentali 0,10% 0,25% 0,00% beni merce
+# fabbricati_rurali_strumentali | 0,00 percentuale | 0,10% 0,10% 0,00% fabbricati rurali strumentali 0,10% 0,25% 0,00% beni merce
+# fabbricati_costruiti_merce | 0,86 percentuale | 0,10% 0,25% 0,00% beni merce 0,86% 1,06% 0,76% fabbricati gruppo D
+# fabbricati_costruiti_merce | 1,06 percentuale | 0,10% 0,25% 0,00% beni merce 0,86% 1,06% 0,76% fabbricati gruppo D
+# fabbricati_costruiti_merce | 0,76 percentuale | 0,10% 0,25% 0,00% beni merce 0,86% 1,06% 0,76% fabbricati gruppo D
+# altri_fabbricati | 0,86 percentuale | 0,86% 1,06% 0,76% fabbricati gruppo D 0,86% 1,06% 0,00% altri immobili
+# altri_fabbricati | 1,06 percentuale | 0,86% 1,06% 0,76% fabbricati gruppo D 0,86% 1,06% 0,00% altri immobili
+# altri_fabbricati | 0,00 percentuale | 0,86% 1,06% 0,76% fabbricati gruppo D 0,86% 1,06% 0,00% altri immobili
+# altra_fattispecie | 0,76 percentuale | • Aliquota base 0,86% • Aliquota gruppi catastali “D” 0,76%
+# altra_fattispecie | 0,00 percentuale | • Aliquota gruppi catastali “D” 0,76% • Aliquota fabbricati rurali 0,00%
+# fabbricati_costruiti_merce | 0,00 percentuale | • Aliquota fabbricati rurali 0,00% • Aliquota beni merce 0,00%
+# fabbricati_costruiti_merce | 0,50 percentuale | • Aliquota beni merce 0,00% • Aliquota abitazione principale 0,50%
+# altra_fattispecie | 0,86 percentuale | specifiche 0,86% Si dispone di applicare l’aliquota base
+# altra_fattispecie | 0,76 percentuale | gruppo D 0,76% Si dispone di applicare l’aliquota minima consentita
+# fabbricati_rurali_strumentali | 0,00 percentuale | 0,00% Si riconosce l’esenzione ai fabbricati rurali strumentali. Il gettito è
+# fabbricati_costruiti_merce | 0,00 percentuale | poco significativo in quanto la fattispecie è poco presente. Beni merce 0,00%
+# altra_fattispecie | 0,50 percentuale | 0,50% Si fa riferimento alle abitazioni principali censite nelle categorie A1,
+# altra_fattispecie | 0,86 percentuale | 0,86% Aliquota base applicabile a tutti gli immobili non ricompresi nelle aliquote puntuali
+# fabbricati_rurali_strumentali | 0,00 percentuale | 0,86% Aliquota base applicabile a tutti gli immobili non ricompresi nelle aliquote puntuali 0,00% Fabbricati rurali stru
+# fabbricati_rurali_strumentali | 0,00 percentuale | 0,00% Fabbricati rurali strumentali 0,00% Beni merce
+# altra_fattispecie | 0,50 percentuale | 0,50% Abitazioni principali censite nelle categorie catastali A1, A8 ed A9
+# altra_fattispecie | 0,76 percentuale | 0,50% Abitazioni principali censite nelle categorie catastali A1, A8 ed A9 0,76% Immobili censiti catastalmente nelle ca
+# ===== testo =====
+COMUNE DI RESIUTTA 
+PROVINCIA DI UDINE 
+__________ 
+ 
+VERBALE DI DELIBERAZIONE DEL CONSIGLIO COMUNALE 
+__________ 
+ 
+COPIA  
+ANNO 2020 
+N. 12  del Reg. Delibere  
+ 
+ 
+OGGETTO: APPROVAZIONE ALIQUOTE NUOVA IMU ANNO 2020 
+ 
+ 
+ L'anno 2020 , il giorno 23 del mese di Maggio    alle ore 09:30 nella sala consigliare si è riunito 
+il Consiglio Comunale. Fatto l'appello nominale risultano: 
+ 
+ 
+  Presente/Assente 
+Nesich Francesco Sindaco Presente 
+Varutti Stefano Consigliere Assente 
+Venturini Alexia Consigliere Presente 
+Gasperetti Giorgio Paolo Enzo Consigliere Presente 
+Piu Maurizio Consigliere Presente 
+Linossi Alessandro Consigliere Assente 
+Beltrame Andrea Consigliere Presente 
+Zuzzi Miriam Consigliere Presente 
+Del Gallo Emanuele Consigliere Presente 
+Bruzzo Antonia Consigliere Presente 
+Arrigossi Roberto Consigliere Presente 
+Pugnetti Andrea Consigliere Assente 
+ 
+ 
+Assiste il Segretario comunale dott. Sandro Michelizza. 
+ 
+ 
+ Constatato il numero degli intervenuti, assume la presidenza il Sig. Nesich Francesco nella sua 
+qualità Sindaco ed espone gli oggetti inscritti all'ordine del giorno e su questi il Consiglio 
+Comunale adotta la seguente deliberazione: 
+ 
+  
+
+ 
+OGGETTO: APPROVAZIONE ALIQUOTE NUOVA IMU ANNO 2020. 
+ 
+ 
+IL CONSIGLIO COMUNALE 
+ 
+ 
+VISTA la propria deliberazione n. 43 del 21.12.2019, esecutiva, con la quale sono state determinate le aliquote e 
+le detrazioni IMU per il 2020; 
+VISTA, inoltre, la propria deliberazione n. 45 del 21.12.2019, , esecutiva, con la quale sono state determinate le 
+aliquote Tasi per il 2020; 
+VISTO l'articolo 138 del D.L. 19 maggio 2020 nr. 34 che recita: 
+“Art. 138 Allineamento termini approvazione delle tariffe e delle aliquote TARI e IMU con il termine 
+di approvazione del bilancio di previsione 2020 1. Sono abrogati il comma 4 dell'articolo 107 del 
+decreto-legge 17 marzo 2020, n. 18, convertito, con modificazioni, dalla legge 24 aprile 2020, n. 27, il 
+comma 779 dell'articolo 1 della legge 27 dicembre 2019, n. 160, e il comma 683-bis dell'articolo 1 
+della legge 27 dicembre 2013, n. 147”. 
+ 
+RILEVATO che con l’art. 1, commi da 739 a 783, della Legge 27 dicembre 2019, n. 160 (Legge di Bilancio 
+2020) è stata istituita la “nuova” ’IMU a decorrere dal 1° gennaio 2020; 
+CONSIDERATO che al citato articolo 1, il comma 738 abroga la TASI, le cui disposizioni sono assorbite da 
+quelle introdotte per la disciplina della “nuova” IMU; 
+RILEVATO, quindi, che le due sopra riportate deliberazioni, adottate a dicembre 2019, a seguito della 
+emanazione della Legge 160/2019 sopra citata non esplicato effetti per il 2020; 
+RICHIAMATO l’articolo 1 della Legge 27 dicembre 2019 nr. 160 ai seguenti commi: 
+• il comma 740, che conferma il presupposto oggettivo nel possesso di immobili situati nel territorio 
+comunale, ad esclusione di quelli espressamente esentati dalla normativa  stessa; 
+• il comma 741 che definisce gli oggetti imponibili, ossia i fabbricati, le abitazioni principali, le aree edificabili 
+ed i terreni agricoli; 
+• il comma 742 che indica nel comune il soggetto attivo dell’imposta introdotta e, dunque, ente impositore in 
+relazione  
+• il comma 744 che conferma la riserva allo Stato della quota IMU fino alla misura del 7,6 per mille, con 
+riferimento ai fabbricati accatastati nel gruppo “D”, ad eccezione dei “D/10”, riconoscendo ai Comuni le 
+somme derivanti da attività di accertamento, in replica a quanto applicato con la vecchia IMU; 
+• il comma 748 che fissa l’aliquota di base per l’abitazione principale, inclusa nelle categorie catastali A/1, 
+A/8 e A/9 e per le relative pertinenze nella misura dello 0,5 per cento, con possibilità per il Comune di 
+aumentarla di 0,1 punti percentuali o diminuirla fino all’azzeramento, mediante apposita deliberazione del 
+consiglio comunale; 
+• il comma 750 che stabilisce l’aliquota di base per i fabbricati rurali ad uso strumentale, di cui all’articolo 9, 
+comma 3-bis, del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26 
+febbraio 1994, n. 133, nella misura dello 0,1 per cento, con facoltà per i Comuni di ridurla fino 
+all’azzeramento; 
+• il comma 751 che indica fino al 2021, l’aliquota per i fabbricati costruiti e destinati dall’impresa costruttrice 
+alla vendita, fintanto che permanga tale destinazione e non siano in ogni caso locati, nella misura di base 
+dello 0,10 per cento, prevedendo la facoltà per i Comuni di aumentarla fino all’0,25 per cento o ridurla fino 
+all’azzeramento; 
+• il comma 753 che indica l’aliquota per gli immobili ad uso produttivo classificati nel gruppo catastale D, 
+nella misura di base dello 0,86 per cento, di cui la quota pari allo 0,76 per cento è riservata allo Stato, 
+prevedendo la facoltà per i Comuni, mediante deliberazione del consiglio comunale, di aumentarla fino 
+all’1,06 per cento o diminuirla fino al limite dello 0,76 per cento; 
+• il comma 754 che stabilisce che l’aliquota base per gli immobili diversi dall’abitazione principale e diversi 
+da quelli indicati nei precedenti punti, è pari allo 0,86 per cento, fornendo ai Comuni la possibilità, con 
+deliberazione del Consiglio Comunale, di aumentarla fino all’1,06 per cento o di diminuirla fino 
+all’azzeramento; 
+• il comma 755 che disciplina l’aliquota degli immobili non esentati, ai sensi dei commi da 10 a 26 dell’art. 1, 
+della Legge n. 208/2015, per i quali i Comuni, con espressa deliberazione del consiglio comunale, possono 
+aumentare ulteriormente l’aliquota massima dell’1,06 per cento di cui al comma 754, fino all’1,14 per cento, 
+ 
+in sostituzione della maggiorazione del tributo per i servizi indivisibili (TASI), di cui al comma 677, dell’art. 
+1, della Legge n. 147/2013, nella stessa misura già applicata per l’anno 2015 e confermata fino all’anno 
+2019, alle condizioni di cui al comma 28 dell’art. 1 della Legge n. 208/2015; 
+• il comma 756 che dispone, a decorrere dall’anno 2021, che i comuni, in deroga all’articolo 52 del D.Lgs. n. 
+446/1997, hanno la possibilità di diversificare le aliquote di cui ai precedenti punti, esclusivamente con 
+riferimento alle fattispecie individuate da apposito decreto del Ministro dell’economia e delle finanze; 
+• il comma 757 che stabilisce che anche qualora il Comune non intenda diversificare le aliquote rispetto a 
+quelle indicate dalla Legge n. 160/2019, la delibera di approvazione delle aliquote deve essere redatta 
+accedendo all’applicazione disponibile nel Portale del federalismo fiscale, che consente l’elaborazione di un 
+apposito prospetto delle aliquote; 
+• il comma 767 ove si dispone che le aliquote e i regolamenti hanno efficacia per l’anno di riferimento purché 
+siano pubblicate sul sito internet del Dipartimento delle finanze del Ministero dell’economia e delle finanze, 
+entro il 28 ottobre dello stesso anno; 
+• il comma 777 che ha ripristinato la potestà regolamentare già riconosciuta in vigenza di I.C.I. consentendo, 
+fra le varie casistiche, la possibilità di stabilire l’esenzione dell’immobile dato in comodato gratuito al 
+comune o ad altro ente territoriale, o ad ente non commerciale, esclusivamente per l’esercizio dei rispettivi 
+scopi istituzionali o statutari; 
+ 
+RILEVATO che, ai sensi della sopra citata norma, l’imposta si applica sugli immobili presenti sul territorio 
+comunale, così come definiti dalle disposizioni di cui sopra, con esclusione delle unità immobiliari adibite ad 
+abitazione principale, ad eccezione di quelle incluse nelle categorie catastali A/1, A/8 e A/9 e le loro pertinenze; 
+PRESO ATTO che l’aliquota base è stabilita nella misura dello 0,86%, ad eccezione di quella relativa agli 
+immobili accatastati nel gruppo “D”, che resta pari allo 0,76%; 
+CONSIDERATO che il Comune può modulare le aliquote aumentandole fino all’1,06%, che può raggiungere il 
+valore dell’1,14% per i Comuni che avevano applicato la maggiorazione TASI, con possibilità di ridurle fino 
+all’azzeramento; 
+VISTA la Circolare del 14/06/1993 n. 9 - Min. Finanze - Dip. Entrate Fiscalità Locale Serv. I con cui veniva 
+disposto che i territori agricoli situati sul territorio dei Comuni montani sono esenti dall'ICI; 
+VERIFICATO che il Comune di Resiutta ricade all’interno dei comuni classificati montani dalla citata circolare 
+ministeriale 9/1993, per cui i terreni agricoli sono esenti dal pagamento dell’imposta; 
+CONSIDERATO che per le fattispecie di cui al comma 755 i Comuni, negli anni successivi, possono solo 
+ridurre la maggiorazione, restando esclusa ogni possibilità di variazione in aumento; 
+PRESO ATTO che la Risoluzione n. 1/DF del MEF del 18 febbraio 2020 ha chiarito che l’obbligo di 
+compilazione del predetto prospetto delle aliquote della nuova IMU inizierà a decorrere per l’anno d’imposta 
+2021; 
+RIMARCATO che il prospetto delle aliquote IMU di cui al citato comma 757 formerà, a decorrere dal 2021, 
+parte integrante della delibera con cui vengono approvate le aliquote dell’imposta comunale; 
+RILEVATO che la pubblicazione di cui al comma 767 prevede l’inserimento del prospetto delle aliquote, di cui 
+al citato comma 757 e il testo del regolamento, entro il termine perentorio del 14 ottobre dello stesso anno, 
+nell’apposita sezione del Portale del federalismo fiscale; 
+EVIDENZIATO che in caso di mancata pubblicazione entro il 28 ottobre si applicano le aliquote e i regolamenti 
+vigenti nell’anno precedente, ad eccezione dell’anno 2020, per il quale l’assenza di pubblicazione comporta 
+l’applicazione delle aliquote della nuova IMU nella misura “base”; 
+CONSIDERATO che la potestà regolamentare di cui al comma 777 può essere esercitata entro i limiti posti 
+dall’articolo 52 comma 1 del D.Lgs 446/1997 che recita: “Le province ed i comuni possono disciplinare con 
+regolamento le proprie entrate, anche tributarie, salvo per quanto attiene alla individuazione e definizione delle 
+fattispecie imponibili, dei soggetti passivi e della aliquota massima dei singoli tributi, nel rispetto delle esigenze 
+di semplificazione degli adempimenti dei contribuenti. Per quanto non regolamentato si applicano le 
+disposizioni di legge vigenti”; 
+VERIFICATO che, stante la possibilità di ridurre le aliquote fino all’azzeramento, il Comune può approvare 
+aliquote pari a zero o a misure alquanto contenute, per le fattispecie di cui al comma 777; 
+CONSIDERATO che, in adozione alle previsioni normative illustrate, le aliquote applicabili sono le seguenti: 
+ 
+ALIQUOTE tipo di immobile 
+base massima minima 
+0,50% 0,60% 0,00% abitazione principale di lusso 
+0,10% 0,10% 0,00% fabbricati rurali strumentali 
+0,10% 0,25% 0,00% beni merce 
+0,86% 1,06% 0,76% fabbricati gruppo "D" 
+0,86% 1,06% 0,00% altri immobili 
+ 
+RITENUTO opportuno, in ragione di quanto premesso, di introdurre le seguenti misure di aliquota IMU per 
+l’anno 2020: 
+• Aliquota base  0,86% 
+• Aliquota gruppi catastali “D” 0,76%  
+• Aliquota fabbricati rurali 0,00% 
+• Aliquota beni merce 0,00% 
+• Aliquota abitazione principale 0,50% 
+ 
+ATTESO che l’articolazione delle aliquote per l’anno 2020 sarà la seguente: 
+TIPOLOGIA 
+IMMOBILE 
+ALIQUOTA MOTIVAZIONE 
+ Tutti gli immobili 
+non ricompresi nelle 
+altre tipologie 
+specifiche 
+ 0,86%  Si dispone di applicare l’aliquota base  
+ Fabbricati censiti 
+catastalmente nel 
+gruppo D 
+ 0,76%  Si dispone di applicare l’aliquota minima consentita 
+ Fabbricati Rurali 
+Strumentali 
+0,00% Si riconosce l’esenzione ai fabbricati rurali strumentali. Il gettito è 
+poco significativo in quanto la fattispecie è poco presente. 
+Beni merce 0,00% 
+Si riconosce l’esenzione ai fabbricati costruiti e destinati 
+dall’impresa costruttrice alla vendita, fintanto che permanga tale 
+destinazione e non siano in ogni caso locati 
+  Abitazioni 
+principali  
+ 0,50%  Si fa riferimento alle abitazioni principali censite nelle categorie A1, 
+A8 ed A9 
+ 
+RIMARCATO che, a decorrere dall’anno d’imposta 2020, tutte le deliberazioni regolamentari e tariffarie 
+relative all’IMU devono essere inserite sull’apposito Portale del Ministero dell’Economia e delle Finanze, 
+Dipartimento delle finanze, entro il termine perentorio del 14 ottobre, al fine della loro pubblicazione entro il 
+successivo 28 ottobre; 
+RILEVATO che tale adempimento consente di attribuire pubblicità costitutiva e, dunque, conferisce efficacia 
+alle medesime deliberazioni, le cui previsioni decorreranno dal 1° gennaio dell’anno di riferimento; 
+VISTA la propria deliberazione di data odierna con la quale è stato approvato il regolamento per l’applicazione 
+dell’IMU e che lo stesso decorre dal 01.01.2020; 
+ 
+RICHIAMATO l’art. 42 del D.Lgs. n. 267/2000, che sancisce la competenza del Consiglio Comunale 
+all’approvazione del presente atto; 
+ 
+VISTI i pareri favorevoli in ordine alla regolarità tecnica e contabile ai sensi dell'art. 49 comma 1 del 
+D.Lgs. 267/2000; 
+ 
+IL SINDACO illustra l’argomento: 
+- propone l’azzeramento dell’aliquota dello 0,1% dei fabbricati strumentali rurali; al momento in paese 
+vi è solo un contribuente ricadente in tale fattispecie e ritiene opportuno non penalizzarlo in questo 
+momento di crisi. La perdita di gettito è irrisoria. 
+ 
+Con votazione palese unanime, resa per alzata di mano, 
+ 
+ 
+D E L I B E R A 
+ 
+1) Di dare atto di quanto in premessa esposto; 
+ 
+2) Di revocare, ad ogni effetto, le proprie deliberazioni nr. 43 e 45 del 21.12.2019; 
+ 
+3) Di approvare, per i motivi espressi in premessa, le aliquote della “nuova” IMU, da applicare 
+nell’anno 2020, con decorrenza dal 1° gennaio, indicate nel seguente prospetto: 
+ 
+ALIQUOTA TIPOLOGIA IMMOBILI 
+0,86% Aliquota base applicabile a tutti gli immobili non ricompresi nelle aliquote puntuali 
+0,00% Fabbricati rurali strumentali 
+0,00% Beni merce 
+0,50% Abitazioni principali censite nelle categorie catastali A1, A8 ed A9 
+0,76% Immobili censiti catastalmente nelle categorie D 
+ 
+ 4) Di precisare che, nel caso di immobile ricadente in più di una fattispecie, venga applicata l’aliquota più 
+favorevole al contribuente; 
+ 
+5) Di dare atto che per tutti gli altri aspetti di dettaglio riguardanti la disciplina del tributo si rimanda al 
+Regolamento approvato con propria deliberazione di data odierna;  
+ 
+6) Di dare atto che la presente deliberazione sarà inserita nell’apposito Portale del Federalismo Fiscale, con le 
+modalità indicate in premessa, conferendo efficacia alla medesima; 
+ 
+Con separata votazione palese unanime resa per alzata di mano, 
+ 
+DELIBERA 
+ 
+di dichiarare il presente atto immediatamente eseguibile ai sensi dell’art. 1 c. 19 della L.R. 21 del 
+11.12.2003, così come sostituito dall’art. 17, co. 12, della L.R. 17/2004. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PARERE DI REGOLARITÁ TECNICA 
+ 
+ Con riferimento all'art. 49, comma 1° del D.Lgs.n. 267/2000 del T.U.EE.LL., è stato espresso 
+parere favorevole alla regolarità tecnica sulla proposta di deliberazione in oggetto da ROSALBA 
+MICOSSI in data 20 maggio    2020. 
+ 
+  
+ 
+ 
+ PARERE DI REGOLARITÁ CONTABILE 
+ 
+ Con riferimento all'art. 49, comma 1° del D.Lgs.n. 267/2000 del T.U.EE.LL., è stato espresso 
+parere favorevole alla regolarità contabile sulla proposta di deliberazione in oggetto da PATRIZIA 
+VUERICH in data 20 maggio    2020. 
+ 
+ 
+ 
+ 
+ 
+ 
+Letto, confermato e sottoscritto, 
+ 
+Il Presidente  Il Segretario 
+F.to Nesich  Francesco  F.to dott. Sandro Michelizza 
+ 
+ATTESTAZIONE DI PUBBLICAZIONE 
+ 
+Si attesta che la presente deliberazione viene pubblicata all’Albo pretorio on line dal 26/05/2020 al 
+10/06/2020 per quindici giorni consecutivi, ai sensi della L.R. n.21/2003 e successive modificazioni. 
+ 
+Comune di Resiutta, lì   26/05/2020 
+ 
+Il Responsabile della Pubblicazione 
+F.to Claudia Copetti 
+ 
+ATTESTATO DI ESECUTIVITA` 
+ 
+La presente deliberazione è divenuta esecutiva il giorno 23/05/2020, poiché dichiarata 
+immediatamente esecutiva (art.1, comma 19 della L.R. 11/12/2003 n. 21 come modificato dall’art.17 
+della L.R. 24/05/2004 n. 17). 
+ 
+Lì  23/05/2020 
+ 
+Il Responsabile dell’esecutività 
+F.to Claudia Copetti 
+ 
+ 
+ 
+ATTESTAZIONE DI AVVENUTA PUBBLICAZIONE 
+ 
+Si attesta che la presente deliberazione è stata affissa all’albo pretorio per 15 giorni consecutivi dal 
+26/05/2020 al 10/06/2020 e contro la stessa non sono pervenuti reclami e denunce. 
+ 
+Comune di Resiutta, lì 11/06/2020 
+ 
+ Il Responsabile della Pubblicazione 
+ 
+ _________________________ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+  
+Copia conforme all’originale, in carta libera ad uso amministrativo. 
+ 
+Lì  26/05/2020 
+Il Responsabile del Procedimento 
+ Sandro Michelizza

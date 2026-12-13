@@ -1,0 +1,287 @@
+# TIRANO (SO) 2015 - metodo testo_libero_ocr
+# aliquote lette oggi:
+# gruppo_d_stato | 0,76 percentuale | produttivo classificati nel gruppo catastale D, calcolato ad aliquota standard dello 0,76%, fatta
+# fabbricati_rurali_strumentali | 0,76 percentuale | rurali ad uso strumentale, pari allo 0,76%, in aumento od in diminuzione fino a 0,3 punti percentuali
+# altra_fattispecie | 0,4 percentuale | punti percentuali, l'aliquota dello 0,4% prevista per l'abitazione principale e relative pertinenze
+# abitazione_principale_lusso | 4 per_mille | * ALIQUOTA 4 per mille per abitazione principale nelle categorie catastali A/1, A/8 e A/9, e relative
+# altri_fabbricati | 10,60 per_mille | * ALIQUOTA 10,60 per mille per tutti gli altri immobili comprese aree edificabili
+# abitazione_principale_lusso | 4 per_mille | e ALIQUOTA 4 per mille per abitazione principale nelle categorie catastali A/1, A/8 e A/9, e
+# altri_fabbricati | 10,60 per_mille | e ALIQUOTA 10,60 per mille per tutti gli altri immobili comprese aree edificabili
+# ===== testo =====
+fo &S È TÀ
+Comune di Tirano
+Provincia di Sondrio
+DELIBERAZIONE N. A 4
+DELIBERAZIONE DEL CONSIGLIO COMUNALE
+OGGETTO: IMPOSTA UNICA COMUNALE (IUC) - COMPONENTE IMPOSTA
+MUNICIPALE PROPRIA (IMU) CONFERMA ALIQUOTE E DETRAZIONI
+PER L'ANNO 2015
+
+L'anno duemilaquindici addì = del mese di MU Co alle
+ore TODO. nella sede comunale
+Previa notifica degli inviti personali, avvenuta nei modi e termini di legge, si è riunito il Consiglio Comunale in
+seduta pubblica di prima convocazione.
+Risultano:
+
+__Presente Assente
+SPADA FRANCO Xx
+ZUCCHETTI FRANCESCA I X_ |__|
+POLA DANIELE VALENTINO {_X__ |__|
+BOMBARDIERI SONIA CLAUDIA IX |__|
+POLUZZI ANDREA MARIO LUIGI I__X_ |__|
+BECCARIA SILVANA PAOLA XL |
+MAZZA MAURIZIO IX |__|
+MARCHESI GIOVANNI I X_ LL |
+SOLTOGGIO ELENA ROSA CAMILLA {X-__L____ |
+MASCIONI SERGIO GIACOMO X |
+STOPPANI MARIA LISA X L_ |
+DELLA VEDOVA GIANMARTINO X i |
+FERRI MASSIMO
+12 1
+
+Assiste il Segretario comunale Sig.ra PICCO dr.ssa PAOLA.
+Il Sig. SPADA FRANCO nella sua qualità di SINDACO assunta la presidenza e constatata
+la legalità della adunanza dichiara aperta la seduta e pone in discussione la pratica
+segnata all'ordine del giorno.
+
+IL CONSIGLIO COMUNALE
+
+RICHIAMATI
+
+e l'art. 1, comma 639, della L. 147/2013, istitutivo, a decorrere dal 01/01/2014, dell'Imposta Unica
+Comunale, composta dall’Imposta Municipale Propria (IMU) di cui all'art. 13 del D.L. 06/12/2011, n. 201,
+convertito con modificazioni dalla L. 22/12/2011, n. 214, dalla Tassa sui Rifiuti (TARI) e dal Tributo per i
+servizi indivisibili (TASI);
+
+è l’art. 1, comma 703, della L. 147/2013 il quale stabilisce comunque che “l’entrata in vigore della IUC
+lascia salva la disciplina dell’IMU”;
+
+è l’art. 13 del D.L. 06/12/2011, n. 201, istitutivo, a decorrere dal 01/01/2012, dell'Imposta Municipale
+Propria di cui agli articoli 8 e 9 del D.Lgs 23/2011, come modificato dall'art. 4 del D.L. 16/2012, dall'art.
+1, comma 380, della L. 228/2012 e dall'art. 1, comma 707, della L. 147/2013;
+
+e le disposizioni dell'art. 8 e dell'art. 9 del D.Lgs 23/2011, richiamati dal citato art. 13, nonché le norme
+dell'art. 14, commi 1 e 6, del medesimo Decreto;
+
+e le norme contenute nell'art. 4 del D.L. 16/2012 e nell'articolo 1, commi 707-728, della L. 147/2013;
+
+» le disposizioni del D.Lgs 504/92, dell'art. 1, commi 161-170, della L. 296/2006 direttamente o
+indirettamente richiamate dall'art. 13 del D.L. 201/2011;
+
+è l’art. 9 del D.L. 174/2012, convertito con modificazioni dalla L. 213/2012;
+
+è l’art. 1, comma 380, della L. 228/2012, come modificato dall’art. 1, comma 729, della L. 147/2013, il
+quale stabilisce che a decorrere dall'anno 2013:
+
+- è soppressa la quota di riserva statale di cui all'art. 13, comma 11, del D.L. 201/2011;
+
+- è riservato allo Stato il gettito dell'imposta Municipale Propria derivante dagli immobili ad uso
+produttivo classificati nel gruppo catastale D, calcolato ad aliquota standard dello 0,76%, fatta
+eccezione per gli immobili posseduti dai Comuni e che insistono sul rispettivo territorio;
+
+- i Comuni possono aumentare fino a 0,3 punti percentuali l'aliquota standard dello 0,76% per gli
+immobili ad uso produttivo classificati nella categoria catastale D;
+
+- i Comuni partecipano all’alimentazione del Fondo di Solidarietà Comunale con una quota del proprio
+gettito IMU che viene trattenuta dall'Agenzia delle Entrate che per l'anno 2015 ammonta ad €
+786.003,60;
+
+è il comma 6 dell'art.13 del D.L. 201/2011 il quale consente con deliberazione del Consiglio Comunale,
+adottata ai sensi dell'art. 52 del D.Lgs 446/97, di modificare l'aliquota di base del tributo, applicabile a
+tutti gli immobili soggetti all'imposta diversi dall'abitazione principale e relative pertinenze e dai fabbricati
+rurali ad uso strumentale, pari allo 0,76%, in aumento od in diminuzione fino a 0,3 punti percentuali;
+
+e ilcomma7 dell’art.13 del D.L. 201/2011 il quale permette al comune di aumentare o diminuire, fino a 0,2
+punti percentuali, l'aliquota dello 0,4% prevista per l'abitazione principale e relative pertinenze;
+
+VISTI:
+
+e l'art. 10, comma 4, del D.L. 35/2013, convertito con modificazioni dalla L. 64/2013, il quale ha apportato
+ulteriori modificazioni alla disciplina dell'Imposta Municipale Propria;
+
+e icommi da 707 a 721 della L. 147/2013 che hanno stabilito, con decorrenza dal 01/01/2014:
+
+- l'esclusione dall'Imposta dell'abitazione principale e delle relative pertinenze, purché non classificata
+nelle categorie catastali A/1-A/8 e A/9;
+
+- l'esclusione dal tributo altresì delle unità immobiliari appartenenti alle cooperative edilizie a proprietà
+indivisa, adibite ad abitazione principale e relative pertinenze dei soci assegnatari; dei fabbricati di
+civile abitazione destinati ad alloggi sociali, come definiti dal decreto del Ministero delle Infrastrutture
+del 22/04/2008; della casa coniugale assegnata al coniuge a seguito di provvedimento di
+separazione legale, annullamento, scioglimento o cessazione degli effetti civili del matrimonio;
+dell'immobile di cui alla lettera d) del citato comma 2 del D.L. 06/12/2011, n. 201;
+
+- nuove modalità di versamento e di presentazione della dichiarazione del tributo per gli enti non
+commerciali (commi 719-721);
+
+e l’art.9-bis del D.L. 28.3.2014, n.47 convertito in legge 23.5.2014, n.80 che dispone che con decorrenza
+1.1.2015 è considerata direttamente adibita ad abitazione principale una ed una sola unità immobiliare
+posseduta dai cittadini italiani non residenti nel territorio dello Stato ed iscritti all'anagrafe degli italiani
+residenti all’estero (AIRE), già pensionati nei rispettivi paesi di residenza, a titolo di proprietà o di
+usufrutto in Italia, a condizione che non risulta locata o data in comodato d'uso;
+
+è l'art. 52 del D.Lgs 446/97, disciplinante la potestà regolamentare dell'Ente in materia di entrate,
+applicabile all'imposta Municipale Propria in virtù di quanto disposto dalle norme dell'art. 13 del DL.
+201/2011 e dell'art. 14, comma 6, del D.Lgs 23/2011, nonché dall'art. 1, comma 702, della L. 147/2013;
+
+® la deliberazione del Consiglio Comunale n. 24 del 31.7.2014, con ia quale è stato approvato il
+
+regolamento per la disciplina dell'imposta unica comunale (IUC);I
+
+e la deliberazione del Consiglio Comunale n. 25 del 31.7.2014, con la quale sono state stabilite le aliquote
+
+e la detrazione dell’Imposta Municipale Propria per l’anno 2014;
+* il decreto ministeriale 13.5.2015 che ha ulteriormente differito al 30.7.2015 l'approvazione del bilancio di
+previsione dell'esercizio 2015;
+
+RITENUTO tenuto conto delle stime e delle basi imponibili dell'imposta di confermare per l'anno 2015 le
+
+aliquote e le detrazioni IMU anno 1014, nelle misure di cui appresso
+
+* ALIQUOTA 4 per mille per abitazione principale nelle categorie catastali A/1, A/8 e A/9, e relative
+
+pertinenze;
+
+* ALIQUOTA 10,60 per mille per tutti gli altri immobili comprese aree edificabili;
+
+con le seguenti detrazioni:
+
+a) per l'unità immobiliare appartenente alla categoria catastale A/1-A/8-A/9 adibita ad abitazione principale
+del soggetto passivo e per le relative pertinenze, per la quale continua ad applicarsi l'imposta, si
+detraggono, fino a concorrenza del suo ammontare, euro 200 rapportati al periodo dell'anno durante il
+quale si protrae tale destinazione; se l'unità immobiliare è adibita ad abitazione principale da più soggetti
+passivi, la detrazione spetta a ciascuno di essi proporzionalmente alla quota per la quale la destinazione
+medesima si verifica;
+
+b) ai fini dell'esenzione dell'imposta prevista dal comma 707 dell'art.1 della legge n.147/2013 sono
+
+equiparate all'abitazione principale l'unità immobiliare, posseduta a titolo di proprietà o di usufrutto da
+
+anziani o disabili che acquisiscono la residenza in istituto di ricovero o sanitari a seguito di ricovero
+permanente, a condizione che l'abitazione non risulti locata;
+
+VISTO l'articolo 10 dello Statuto;
+
+DATO ATTO che il revisore contabile ha espresso il parere ai sensi del 1° comma -lettera b)- dell'art. 239 del
+
+Decreto Legislativo 18.08.2000, n. 267 e successive modificazioni ed integrazioni;
+
+ACQUISITI i pareri di cui al 1° comma dell'art. 49 del Decreto Legislativo 18.08.2000, n. 267 e successive
+
+modificazioni ed integrazioni;
+
+Il Sindaco illustra l'argomento ed apre la discussione;
+
+Interviene il capogruppo di minoranza Della Vedova Gianmartino:”Rimane invariata l'aliquota rispetto allo
+
+scorso anno e quindi siamo al massimo della tassazione”.
+
+Di nuovo il Sindaco: “Ricordo che le aliquote sono state così proposte per evitare la doppia imposizione IMU
+
+e TASI viste le caratteristiche delle seconde case a Tirano.
+
+Segue il Capogruppo di minoranza Mascioni Sergio: “Mi auguro come ha detto il Sindaco che la “local tax"
+
+sia più equa rispetto all'IMU attuale”.
+
+Dopo ulteriore breve discussione si passa alle votazioni.
+
+CON 9 voti favorevoli e 3 astenuti (consiglieri Della Vedova, Mascioni e Stoppani) espressi per alzata di
+
+mano dai 12 consiglieri presenti;
+
+DELIBERA
+
+1) di confermare, per l'anno 2015, le aliquote da applicare all'imposta municipale propria (IMU), come di
+seguito:
+
+e ALIQUOTA 4 per mille per abitazione principale nelle categorie catastali A/1, A/8 e A/9, e
+relative pertinenze;
+
+e ALIQUOTA 10,60 per mille per tutti gli altri immobili comprese aree edificabili;
+2) di determinare le seguenti detrazioni per l'applicazione dell'imposta municipale propria (IMU) anno 2015.
+
+a) per l'unità immobiliare appartenente alla categoria catastale A/1-A/8-A/9 adibita ad abitazione
+principale del soggetto passivo e per le relative pertinenze, per la quale continua ad applicarsi
+l'imposta, si detraggono, fino a concorrenza del suo ammontare, euro 200 rapportati al periodo
+dell'anno durante il quale si protrae tale destinazione; se l'unità immobiliare è adibita ad abitazione
+principale da più soggetti passivi, la detrazione spetta a ciascuno di essi proporzionalmente aila quota
+per la quale la destinazione medesima si verifica ;
+
+b) ai fini dell'esenzione dell'imposta prevista dal comma 707 dell’art.1 della legge n.147/2013 sono
+equiparate all'abitazione principale l’unità immobiliare, posseduta a titolo di proprietà o di usufrutto da
+anziani o disabili che acquisiscono la residenza in istituto di ricovero o sanitari a seguito di ricovero
+permanente, a condizione che l’abitazione non risulti locata;
+
+3) di delegare il responsabile del tributo a trasmettere copia della presente deliberazione al Ministero
+dell'Economia e delle Finanze, Dipartimento delle Finanze, nei termini e con i modi di legge
+Indi, con voti UNANIMI, espressi per alzata di mano dai 12 consiglieri presenti;
+DELIBERA
+4) di dichierare la presente deliberazione immediatamente esecutiva, ai sensi del 4° comma dell'art.134
+del Decreto Legislativo 18.08.2000, n. 267.
+
+Provincia di Sondrio
+PROPOSTA DI DELIBERAZIONE i
+DEL CONSIGLIO COMUNALE
+OGGETTO: IMPOSTA UNICA COMUNALE (IUC) - COMPONENTE IMPOSTA MUNICIPALE
+PROPRIA (IMU) - CONFERMA ALIQUOTE E DETRAZIONI PER L’ANNO 2015
+PARERI ART.49 D.LGS. 18.8.2000, N.267 (T.U.E.L.) E S.M.I.
+AREA ECONOMICO-FINANZIARIA
+Si esprime, in ordine alla regolarità contabile/tecnica, parere favorevole / alla proposta
+di deliberazione di cui all'oggetto. 2
+IL CAPO AREA E IMICO=FINANZIARIA
+AREA AMMINISTRATIVA
+Si esprime, in ordine alla regolarità tecnica, parere favorevole / contrario alla proposta di
+deliberazione di cui all'oggetto.
+IL CAPO AREA AMMINISTRATIVA
+AREA TECNICA
+Si esprime, in ordine alla regolarità tecnica, parere favorevole / contrario alla proposta di
+deliberazione di cui all'oggetto.
+IL CAPO AREA TECNICA
+AREA DEI SERVIZI ALLA PERSONA
+Si esprime, in ordine alla regolarità tecnica, parere favorevole / contrario alla proposta di
+deliberazione di cui all'oggetto.
+IL CAPO AREA DEI SERVIZI ALLA PERSONA
+AREA DELLA POLIZIA LOCALE
+Si esprime, in ordine alla regolarità tecnica, parere favorevole / contrario alla proposta di
+deliberazione di cui all'oggetto.
+IL COMANDANTE DELLA POLIZIA LOCALE
+COMUNE DI TIRANO (80)
+COPIA CONFORME ALL'ORIGINALE
+Tirano, i. 3.148, 2019, DI b
+ILSEGRETARIQ COMUNALE {={ Ri |
+(Ri g de ssa Paglia — CL LES 5)
+A G\ ) IV
+
+Letto, approvato e sottoscritto.
+SE DN
+IL PRESIDENTE D A'TRT IL SEGRETARIO COMUNALE
+d/ REL
+
+f.to SPADA FRANCO aL f.to PICCO DR.SSA PAOLA
+
+PIRRO
+Si certifica che questa deliberazione, ai sensi dell'art.124 del De 19000 n.267 è stata
+
+UO, /UI9
+pubblicata all'albo pretorio on-line del Comune il giorno UD e vi rimarrà
+per 15 giorni consecutivi.
+15 LUG. 2015
+LÌ, IL SEGRETARIO COMUNALE
+f.to PICCO DR.SSA PAOLA
+VIROOOIIOIIIRIAIIAIIAI
+
+Copia conforme all'originale, in carta libera per uso amministrativo.
+
+LÌ, 37 FEO) IL SEGRETARIO COMUNALE
+PIONIERI RARI OOO
+CERTIFICATO DI ESECUTIVITA'
+
+santi ; . sua 01 LUB. 2015
+Si certifica che la presente deliberazione è divenuta esecutiva il ai sensi
+del QUARTO comma dell'art.134 del D.lgs. 18.8.2000, n.267
+S- DI N CA
+SANS IL SEGRETARIO COMUNALE
+{D CÒ
+owpni®®
+FIRRIATO

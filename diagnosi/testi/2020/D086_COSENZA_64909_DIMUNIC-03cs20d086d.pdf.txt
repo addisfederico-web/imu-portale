@@ -1,0 +1,406 @@
+# COSENZA (CS) 2020 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 0,2 per_mille | tasse, più debiti e meno servizi. Fa presente che vi sarà un aumento dello 0,2 per mille sull'IMU
+# altra_fattispecie | 0,1 per_mille | sulle case non abitate e si passa dallo 0,1 per mille allo 0,25 per mille per gli immobili invenduti
+# altra_fattispecie | 0,25 per_mille | sulle case non abitate e si passa dallo 0,1 per mille allo 0,25 per mille per gli immobili invenduti
+# altra_fattispecie | 2,5 per_mille | all’aliquota ordinaria, e, inoltre, viene innalzato al 2,5 per mille -in luogo della previsione
+# altra_fattispecie | 1,06 percentuale | di settore. 1,06 %
+# altra_fattispecie | 10,60 per_mille | 1,06 % (10,60 per mille)
+# altra_fattispecie | 0,60 percentuale | legge, fino alla concorrenza del suo ammontare, di euro 200, rapportati 0,60 %
+# altra_fattispecie | 6 per_mille | 0,60 % (6 per mille)
+# altra_fattispecie | 0,1 percentuale | successive modificazioni. 0,1%
+# altra_fattispecie | 1,00 per_mille | 0,1% (1,00 per mille)
+# altra_fattispecie | 0,25 percentuale | fintanto che permanga tale destinazione e non siano in ogni caso locati. 0,25%
+# altra_fattispecie | 2,5 per_mille | 0,25% (2,5 per mille)
+# ===== testo =====
+~ 1 ~ 
+ 
+  
+  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+Deliberazione n. 53 
+ 
+ 
+ 
+COPIA DI DELIBERAZIONE DEL CONSIGLIO COMUNALE 
+dell’adunanza del 25 novembre 2019 
+ 
+  
+OGGETTO:  Deliberazione delle aliquote imposte e tasse locali ai sensi del D.lg.vo 267/2000 - 
+art.251- comma 1. 
+                       ^^^^^^^^^^^^^^^^^^^^ 
+ 
+L’anno duemiladiciannove, il giorno venticinque del mese di novembre (25/11/2019) nella sala consiliare, dietro 
+inviti diramati a norma di legge in data 20 novembre 2019, prot. n. 90518 è stato convocato  il Consiglio comunale in 
+seduta straordinaria pubblica di prima convocazione, per le ore 15:30. 
+  Gli inviti sono stati notificati a tutti i Signori Consiglieri e il relativo ordine del giorno affisso all’albo pretorio on-
+line.  
+  La riunione ha inizio alle ore 16.47 ca., con appello di seduta. Presiede il Presidente del Consiglio ing. Pierluigi 
+CAPUTO e partecipa alla seduta il Segretario Generale, avv. Alfonso RENDE. Al momento dell’appello di seduta il 
+Sindaco, arch. Mario OCCHIUTO  è presente e si registra la presenza degli Assessori: SPADAFORA, DI NARDO, 
+SPATARO, DE CICCO e dei sotto elencati: 
+ 
+ 
+ 
+ 
+ CONSIGLIERI PRESENTI ASSENTI  CONSIGLIERI PRESENTI ASSENTI 
+1 Ambrogio Marco             si 17 Falcone Fabio  si  
+2 Apicella Annalisa    si 18 Gervasi Luca   si  
+3 Bruno Davide  si 19 Granata Vincenzo   si  
+4 Cairo Gaetano si  20 Guccione Carlo    si  
+5 Caputo Pierluigi si  21 Lo Gullo Massimo si   
+6 Cassano Francesca si  22 Malizia Francesca   si  
+7 Chiappetta Piercarlo si  23 Mauro Alessandra     si 
+8 Cipparrone Giovanni  si 24 Morcavallo Enrico    si 
+9 Cito Francesco si  25 Morrone Luca   si 
+10 Covelli Damiano Cosimo si  26 Rende Biancamaria   si   
+11 Del Giudice Sergio  si 27 Ruffolo Antonio si   
+12 De Marco Maria Teresa  si  28 Rugiero Anna   si  
+13 De Rosa Alessandra si  29 Salerno Carmelo   si  
+14 D’Ippolito Giuseppe  si 30 Sconosciuto Pasquale   si  
+15 Fabiano Anna si  31 Spadafora Francesco   si  
+16 Falbo Andrea si  32 Spadafora Gisberto   si  
+Tot. 10 6 Tot. 12 4 
+ 
+Pertanto, all’appello risultano presenti il Sindaco e i suddetti n. 22 Consiglieri. 
+   Al momento dell'appello della seduta, il Segretario Generale comunica che è pervenuta al Segretariato Generale sino 
+alle ore 15.30 odierne, la giustificazione dell'assenza dei consiglieri: Apicella, Bruno, Mauro, Morcavallo.   
+   Nel corso della seduta entrano in aula, in ordine cronologico,  il consigliere Cipparrone e gli assessori: Pastore e 
+Vizza. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ CIT TÀ DI COSE NZA 
+  
+ 
+ 
+~ 2 ~ 
+ 
+OGGETTO:  Deliberazione delle aliquote imposte e tasse locali ai sensi del D.lg.vo 267/2000 - 
+art.251 - comma 1. 
+                               ^^^^^^^^^^^^^^^^^^^^ 
+ 
+....in prosieguo della seduta del 25 novembre 2019 
+ 
+ 
+     Il Presidente del Consiglio, ing. PIERLUIGI CAPUTO, ricorda che al secondo punto è iscritto 
+l'argomento avente per oggetto: «Deliberazione delle aliquote imposte e tasse locali ai sensi del D.lg.vo 
+267/2000 - art.251- comma 1» e propone una discussione congiunta con l'argomento iscritto al terzo 
+punto avente all'oggetto: «Variazione al Bilancio di previsione 2019 - 2021 – annualità 2019 (art. 175 
+del T.U.E.L. - d.lgs. n.  267/2000 e ss.mm)». 
+     Non si registrano interventi in dissenso a tale proposta.  
+     Dà quindi la parola al Sindaco, il quale relaziona in merito. L'intera mole debitoria ha registrato 
+una riduzione. Con il dissesto non ci saranno peggioramenti per i cittadini. Occorrerà migliorare 
+l'azione di riduzione della spesa e la riscossione delle entrate.  
+      Aperto il dibattito intervengono:  
+- il consigliere Covelli il quale dissente dal Sindaco, ritenendo che vi saranno con il dissesto più 
+tasse, più debiti e meno servizi. Fa presente che vi sarà un aumento dello 0,2 per mille sull'IMU 
+sulle case non abitate e si passa dallo 0,1 per mille allo 0,25 per mille per gli immobili invenduti 
+dai costruttori. Ritiene che vi sia stato dal 2012 ad oggi un forte aumento dei debiti. Inoltre, con la 
+delibera sulla proposta variazione di bilancio si allocano le risorse per una maggiore anticipazione 
+di liquidità oggi inesistente. Rivendica il significato politico dell'assenza della minoranza nella 
+scorsa seduta, in sede di discussione di dissesto, dovuta alla volontà di far cadere 
+l'amministrazione. Chiede garanzie acchè la maggiore anticipazione di tesoreria venga distribuita 
+esclusivamente agli stipendi dei dipendenti, cooperative e maestranze varie; 
+- il consigliere Chiappetta il quale si compiace che oggi la minoranza sia presente nell'Assise, 
+perché è questo il luogo istituzionale deputato al dialogo. Invece la minoranza si è limitata a delle 
+conferenze stampa senza contraddittorio. Sulla variazione di bilancio auspica il voto favorevole 
+della minoranza, anche se la stessa ha votato in senso contrario in Commissione; 
+- la consigliera Rende, è la prima volta che Cosenza è in dissesto. Sottolinea i gravi rilievi mossi  
+dalla Sezione Regionale di Controllo della Corte dei Conti in sede di monitoraggio del piano di 
+riequilibrio finanziario pluriennale. Lamenta inadeguatezza dei supporti esterni per la vendita 
+degli immobili e la riscossione dei tributi. Contesta la qualità delle spese sostenute in questi anni. 
+    Replica il Sindaco il quale fa presente che in tutti i principali Comuni della Calabria l'IMU  è 
+già al massimo. Sull'invenduto dei costruttori ritiene che l'aumento dell'IMU potrà stimolarli a 
+prezzi inferiori. Difende gli interventi dell'Amministrazione per le cooperative, il welfare, la 
+ristrutturazione degli immobili.                     
+ 
+Al termine degli interventi il Presidente invita i consiglieri a rendere le dichiarazioni di voto ed 
+intervengono i consiglieri: 
+  - CIPPARRONE (Gruppo PSE per Cosenza) (ore 17.48 ca.)il quale annuncia voto favorevole, condizionato 
+alla destinazione della maggiore anticipazione alle ditte e maestranze tutte. 
+- GUCCIONE (ore 17.51 ca.), il quale chiede l'impegno formale a destinare esclusivamente la maggiore 
+anticipazione a stipendi e cooperative. Il Sindaco conferma che la maggiore anticipazione servirà 
+esclusivamente a stipendi, cooperative ed Ecologia Oggi Spa (impresa che gestisce l'appalto del 
+Servizio di igiene ambientale). 
+- SPADAFORA GISBERTO (Mario Occhiuto Sindaco) (ore 17.56 ca.), il quale difende quanto argomentato 
+dal Sindaco. Annuncia voto favorevole.   
+I testi di tutti gli interventi e delle dichiarazioni di voto sono integralmente riportati nel verbale 
+di seduta. 
+ 
+ 
+ 
+~ 3 ~ 
+ 
+   Il Presidente del Consiglio verificato che nessun Consigliere chiede di intervenire, pone in 
+votazione l’argomento. Ed 
+   
+IL CONSIGLIO COMUNALE 
+ 
+Richiamata la deliberazione consiliare n°51/2019 dell’adunanza del Consiglio Comunale del 11 
+novembre 2019 ai sensi dell’art.246 del D.lvo 267/2000, con la quale è stato dichiarato, ai sensi 
+dell’art. 246 del D.lgs. 267/2000 e successive modificazioni, lo stato di dissesto finanziario del 
+Comune di Cosenza, conseguente all’accertamento della sussistenza delle condizioni previste 
+dall’art. 244 del medesimo Testo Unico sull’Ordinamento degli Enti Locali;  
+Considerato, che, a seguito della predetta dichiarazione di dissesto finanziario, discendono le 
+conseguenze di cui agli articoli 248 e seguenti del predetto D.lvo n. 267/2000 e successive 
+modificazioni.  
+Visto che, ai sensi del comma 4 del predetto art. 246, essendo già stato deliberato il bilancio di 
+previsione per il corrente anno 2019, gli ulteriori adempimenti e relativi termini iniziali propri 
+dell’Organo straordinario di liquidazione - da nominarsi con Decreto del Presidente della 
+Repubblica - e del Consiglio comunale sono differiti al 1° gennaio 2020, come da delibera sopra 
+citata; 
+Preso atto che, ai sensi dell’art. 251 del D.lg.vo 267/2000,nella prima riunione successiva alla 
+dichiarazione di dissesto e comunque entro trenta giorni dalla data di esecutività della delibera, il 
+consiglio dell'ente, o il commissario nominato ai sensi dell’art.247 comma 3, è tenuto a deliberare 
+per le imposte e tasse locali di spettanza dell'ente dissestato, diverse dalla tassa per lo smaltimento 
+dei rifiuti solidi urbani, le aliquote e le tariffe di base nella misura massima consentita, nonché i 
+limiti reddituali, agli effetti dell'applicazione dell'imposta comunale per l'esercizio di imprese, arti 
+e professioni, che determinano gli importi massimi del tributo dovuto; 
+Richiamata la deliberazione di Giunta Municipale n°25 del 25 marzo 2019 e la deliberazione di 
+Consiglio Comunale n°8 del 15 aprile 2019 con le quali sono state confermate e, comunque, 
+determinate per l’anno 2019 le aliquote Imu e Tasi; 
+Precisato che la tassazione dell’ente risulta già aumentata a causa del già dichiarato predissesto 
+dell’ente e, dunque, residua una percentuale di aumento dello 0,2 (per mille)  con riguardo 
+all’aliquota ordinaria, e, inoltre, viene  innalzato al 2,5 per mille -in luogo della previsione 
+dell’uno per mille -la aliquota prevista per i fabbricati costruiti e destinati dall’impresa costruttrice 
+alla vendita, fintanto che permanga tale destinazione e non siano in ogni caso locati;  
+Richiamati, con riferimento all’imposta ICP/DPA, il D.Lgs 15/11/1993 n°507, la deliberazione di 
+Consiglio Comunale n°14 del 10 marzo 2000, nonché il regolamento comunale sulla pubblicità e 
+diritti sulle pubbliche affissioni, approvato con deliberazione di consiglio comunale n°10 del 30 
+Marzo 2004; 
+Considerato che, in forza dei suddetti atti, le tariffe risultano già deliberate al massimo e 
+comunque si intende, ad ogni buon fine, con la presente procedere a confermare la fissazione alle 
+tariffe massime; 
+Visto comunque l’art.1 comma 917 della L. 30/12/2018, n. 145 del Bilancio di previsione dello 
+Stato per l'anno finanziario 2019 e bilancio pluriennale per il triennio 2019-2021, pubblicato nella 
+Gazz. Uff. 31 dicembre 2018, n. 302, S.O.; 
+Visto che la l'aliquota di compartecipazione dell'addizionale comunale all'imposta sul reddito delle 
+persone fisiche da applicare, a decorrere già dall'anno 2007, per il Comune di Cosenza è stabilita 
+nel massimo ovvero in 0,8 punti percentuali; 
+Considerato che, con riguardo l’imposta di soggiorno la cui istituzione ed il relativo regolamento 
+sono stati approvati dal Consiglio Comunale il 31 luglio 2018 con deliberazione n. 32, le cui 
+tariffe sono state confermate nell’anno 2019, trattandosi di c.d. imposta di scopo, poichè l’ entrata 
+ha una precisa destinazione vincolata di spesa in quanto destinata a finanziare alcune tipologie di 
+ 
+~ 4 ~ 
+ 
+attività (turismo, sostegno alle strutture recettive, ecc..),  si ritiene di non procedere, allo stato, ad 
+alcun aumento,  non ritenendosi presente un obbligo automatico in tal senso (cfr. Parere Consiglio 
+di Stato, Sez.I parere 15 novembre 2016, n° 2383) e, comunque, riservandosi ogni ulteriore 
+provvedimento e/o approfondimento in merito; 
+Preso atto che la proposta della presente deliberazione è stata sottoposta al preventivo esame della 
+Commissione consiliare “Bilancio” che la ha approvata a maggioranza, giusta verbale n. 92 del 
+22/11/2019.  
+VISTO lo Statuto comunale; 
+VISTO il regolamento di contabilità, approvato dal Consiglio Comunale con deliberazione n°17 
+del 27 marzo 2017 per come integrato con deliberazione n°6 del Consiglio Comunale del 
+29/03/2018; 
+VISTO il Regolamento comunale sull’ordinamento degli uffici e dei servizi del Comune di 
+Cosenza nel testo vigente; 
+VISTO l’art. 42 del decreto legislativo 18 agosto 2000, n. 267, recante il testo unico delle leggi 
+sull’ordinamento degli enti locali, e successive modificazioni; 
+VISTI i pareri favorevoli espressi, ai sensi dell’art. 49 del Decreto Legislativo n. 267/2000, in 
+ordine alla regolarità tecnica e contabile del presente provvedimento; 
+VISTA la deliberazione di Giunta comunale n.138 del 18 novembre 2019 con la quale è stata 
+adottata la presente proposta di deliberazione;  
+ 
+VISTO l’esito della votazione palese, per alzata di mano, proclamato dal Presidente, che è il 
+seguente: 
+- componenti dell’assemblea presenti: n. 23 (Sindaco, Cairo, Caputo, Cassano, Cipparrone, Cito, Covelli, De 
+Marco, De Rosa, Fabiano, Falbo, Falcone, Gervasi, Granata, Guccione, Lo Gullo, Rende, Ruffolo, Rugiero, Salerno, 
+Sconosciuto,  Spadafora  F., Spadafora G.); 
+- voti favorevoli: n. 17 (Sindaco, Cairo, Caputo, Cito, De Marco, De Rosa, Falbo, Falcone, Gervasi, Granata, , Lo 
+Gullo, , Ruffolo, Rugiero, Salerno, Sconosciuto, Spadafora  F., Spadafora G.); 
+- voti contrari: n. 6 (Cassano, Cipparrone, Covelli, Fabiano, Guccione, Rende) 
+- astenuti: nessuno  
+ 
+DELIBERA 
+per quanto esposto in narrativa, che qui si intende integralmente riportato, 
+ 
+1. Di deliberare e determinare in aumento le aliquote I.M.U. e TA.S.I., già stabilite per l’anno 
+d’imposta 2019 con deliberazione di Giunta Municipale n°25 del 25 marzo 2019 e Consiglio 
+Comunale n°8/2019 del 15 aprile 2019,per come di seguito meglio specificato, a decorrere dal 1 
+gennaio 2020, con riferimento specificatamente ed esclusivamente all’aliquota ordinaria ed ai 
+fabbricati costruiti e destinati dall’impresa costruttrice alla vendita, fintanto che permanga tale 
+destinazione e non siano in ogni caso locati: 
+ 
+I.M.U. 
+ALIQUOTA ORDINARIA  
+di cui all’art. 13, comma 6, del D.L. 201/2011, da applicare su tutti gli 
+immobili, salve restando le riduzioni ed esenzioni stabilite dalle norme 
+di settore. 
+ 
+ 
+1,06 % 
+(10,60 per mille) 
+ABITAZIONE PRINCIPALE  
+e relative pertinenze, limitatamente agli immobili classificati nelle 
+categorie catastali A/1, A/8 e A/9, di cui all’art. 13, comma 7, del D.L. 
+201/2011, convertito in legge, con modificazioni, dall’art. 1, comma 1, 
+della legge 22.12.2011, n. 214, fermo restante la detrazione stabilita per 
+legge, fino alla concorrenza del suo ammontare, di euro 200, rapportati 
+ 
+ 
+0,60 % 
+(6 per mille) 
+ 
+~ 5 ~ 
+ 
+al periodo dell’anno durante il quale si protrae la destinazione. 
+ 
+TA.S.I. 
+Fabbricati rurali ad uso strumentale  
+di cui all’art. 13, comma 8, del decreto legge 6 dicembre 2011, n.  201, 
+convertito, con modificazioni, dalla legge 22 dicembre 2011, n. 214 e 
+successive modificazioni. 
+ 
+0,1% 
+(1,00 per mille) 
+ 
+Fabbricati costruiti e destinati dall’impresa costruttrice alla vendita, 
+fintanto che permanga tale destinazione e non siano in ogni caso locati. 
+ 
+0,25% 
+(2,5 per mille) 
+ 
+2. di precisare che rimangono ferme le aliquote previste con la deliberazione di Giunta 
+Municipale n°25 del 25 marzo 2019 e con deliberazione di Consiglio Comunale n°8 del 15 
+aprile 2019 fino al 31 dicembre 2019;  
+3. di confermare le tariffe delle imposte ICP/DPA, e comunque, ad ogni buon fine, di 
+deliberarle e determinarle in misura massima; 
+4. di confermare l'aliquota di compartecipazione dell'addizionale comunale all'imposta sul 
+reddito delle persone fisiche, già prevista in misura massima pari ovvero 0,8 percentuali e, 
+comunque, ad ogni buon fine, di deliberarla e determinarla in misura massima; 
+5. di confermare allo stato, riservandosi ogni ulteriore approfondimento in merito, le tariffe 
+previste relativamente all’imposta di soggiorno; 
+6. di precisare che la decorrenza delle imposizioni suddette è dal 1 gennaio 2020; 
+7. di riservarsi ogni ulteriore provvedimento ai sensi delle norme di settore; 
+8. di indicare che i proventi dell’Imposta TASI per l’anno 2020 siano destinati alla copertura 
+del servizio di Illuminazione Pubblica determinandone anche la percentuale di copertura 
+come di seguito indicato: 
+ 
+SERVIZIO PREVISIONE DI SPESA 
+Servizi di Illuminazione Pubblica 1.300.000,00 
+  
+Previsione di entrata  
+Gettito stimato TASI 110.000 
+  
+Grado copertura costi 8,46% 
+  
+ 
+9. di trasmettere la presente deliberazione alla Commissione per la stabilità finanziaria degli 
+enti locali entro trenta giorni dalla data della sua adozione, ai sensi dell'art. 251 - comma 6 
+del TUOEL n. 267/2000;   
+10. di demandare al Direttore del 13° Settore Tributi ed al Direttore del III Dipartimento 
+Economico Finanziario e del 12° Settore Programmazione Risorse finanziarie - Bilancio, 
+per quanto di rispettiva competenza, ogni conseguente e consequenziale adempimento. 
+ 
+Copia del presente atto sarà trasmessa,a cura dell’Ufficio Archivio, anche mediante procedura 
+informatica, per quanto di competenza e/o per opportuna conoscenza, a: Sindaco/Gab., Assessore ai 
+Tributi e Innovazione, ai signori dirigenti. 
+ 
+― Di disporre che il presente atto venga pubblicato nell’Albo pretorio on-line di questo Comune ai 
+sensi dell’art. 32 della legge 18 giugno 2009, n. 69 e successive modificazioni. 
+ 
+–––––o––––– 
+ 
+Successivamente, con separata votazione palese, per alzata di mano, 
+ 
+ 
+IL CONSIGLIO COMUNALE  
+ 
+ 
+~ 6 ~ 
+ 
+ 
+- componenti dell’assemblea presenti: n. 23 (Sindaco, Cairo, Caputo, Cassano, Cipparrone, Cito, Covelli, De 
+Marco, De Rosa, Fabiano, Falbo, Falcone, Gervasi, Granata, Guccione, Lo Gullo, Rende, Ruffolo, Rugiero, Salerno, 
+Sconosciuto, Spadafora F., Spadafora G.); voti favorevoli: n. 23 - voti contrari: nessuno - astenuti: nessuno 
+  Ad unanimità 
+DELIBERA: 
+ 
+ 
+di dichiarare il presente atto immediatamente eseguibile, ai sensi del quarto comma dell’articolo 134 del 
+testo unico delle leggi sull’ordinamento degli enti locali, emanato con decreto legislativo 18 agosto 2000, n. 
+267. 
+–––––o––––– 
+   La presente deliberazione assume il n. 53 del 2019 
+ 
+–––––o––––– 
+(OMISSIS) 
+ 
+ 
+  
+ 
+~ 7 ~ 
+ 
+  
+ 
+~ 8 ~ 
+ 
+Il presente verbale viene letto, approvato e sottoscritto. 
+ 
+   Seguono le firme sull’originale del Presidente del Consiglio e del Segretario Generale. 
+ 
+ATTESTATO DI PUBBLICAZIONE 
+(Art. 124, comma 1, d.lgs. n. 267/2000) 
+ 
+Si attesta che la presente deliberazione viene pubblicata all’Albo Pretorio on-line di questo 
+Comune per 15 (quindici) giorni consecutivi a partire dal 27 novembre 2019. 
+Cosenza, 27 novembre 2019 
+ 
+       LA DIRIGENTE DEL SETTORE AFFARI GENERALI 
+   f.to (avv. Matilde FITTANTE) 
+ 
+ 
+   
+ESECUTIVITÀ 
+(ex art. 134, comma 3, del T.u.o.e.l. n. 267/2000) 
+ 
+La presente deliberazione è divenuta esecutiva in data ……….…………….. (dopo il decimo giorno dalla 
+sua pubblicazione). 
+IL SEGRETARIO GENERALE  
+ 
+ 
+Cosenza, lì ………………………..     F.to ………………………………. 
+ESECUTIVITÀ IMMEDIATA 
+(ex art. 134, comma 4, del T.u.o.e.l. n. 267/2000) 
+ 
+La presente deliberazione è dichiarata immediatamente eseguibile. 
+    
+IL SEGRETARIO GENERALE  
+                                                        f.to (avv. Alfonso Rende) 
+ 
+ 
+ 
+ 
+ 
+È copia conforme all’originale per uso amministrativo. 
+ 
+ 
+IL SEGRETARIO GENERALE  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Cosenza, 27 novembre  2019

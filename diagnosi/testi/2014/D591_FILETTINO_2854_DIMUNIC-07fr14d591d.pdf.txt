@@ -1,0 +1,286 @@
+# FILETTINO (FR) 2014 - metodo testo_libero_ocr
+# aliquote lette oggi:
+# altra_fattispecie | 1,4 per_mille | abitazione princiapale e relative pertinenze mentre per tutte le altre categorie di immobili l’aliquota viene fissata al
+# altra_fattispecie | 10,6 per_mille | massima consentita dalla legge statale per l'IMU al 31 dicembre 2013, fissata al 10,6 per mille e ad altre minori aliquo
+# altra_fattispecie | 0,8 per_mille | per l’anno 2014, della facoltà di incrementare l’aliguota dello 0,8 per mille, ai sensi dell'articolo 1, comma 677, dell
+# ===== testo =====
+SSIS a . . .
+LU,
+ty C di Filett
+{sy Comune
+gp mune di FUHETno
+DELIBERAZIONE DEL CONSIGLIO COMUNALE
+ORIGINALE
+N°- 009
+OGGETTO: IMPOSTA UNICA COMUNALE (IUC).
+DETERMINAZIONE DELLE ALIQUOTE PER L’ANNO 2014.
+COMPONENTE IUC - IMU
+COMPONENTE IUC - TARI
+COMPONENTE IUC - TASI
+L’anno Duemilaquattordici (2014), addi PRIMO del mese di LU-
+GLIO, alle Ore 18,00 nella CASA COMUNALE.
+Previa l’osservanza di tutte le formalità prescritte dal D.Lgs.267/2000 E DEL VIGENTE REGOLAMENTO DEL Consi-
+glio Comunale, vennero per oggi convocati i componenti del Consiglio stesso. SEDUTA ORDINARIA e PUBBLICA di
+PRIMA _CONVOCAZIONE.
+All’Appello risultano:
+Presente Assente
+| ALESSIA POMPONI | CONSIGLIERE | SI |
+I
+FRANCO PESCI | CONSIGLIERE
+| | I |
+[SALVATORE NARDECCHIA [consu | S | |
+| BENASSI SILVERIO CONSIGLIERE sti |
+| LUCA SELLARI | CONSIGLIERE INN
+Assiste alla seduta il SEGRETARIO COMUNALE Dott. FRANCO LOI in servizio a scavalco.
+Il presidente passa all’ultimo punto posto all’O.d.G.
+Porta a conoscenza del Consiglio Comunale che occorre determinare le tariffe per le seguenti componenti relati-
+ve all’esercizio finanziario 2014 onde permettere all’ufficio finanziario di elaborare il Bilancio preventivo 2014
+di prossima scadenza all’approvazione - 31 Luiglio p.v.
+
+Dichiara che per quanto riguarda la TARI - Tassa Rifiuti, questa non ha subito aumenti rispetto
+all'esercizio precedente come pure la IMU che è restata invariate nelle tariffe approvate nell’esercizio 2013.
+Occorre poi determinare le aliquote della nuota tassi denominata TASI - Tassa servizi indivisibili - di nuo-
+va istituzione. Eseguiti i numerosi calcoli e proiezioni con simulazioni del gettito da parte dell’ufficio tributi, si è
+arrivati alla determinazione di applicare l'imposta minima dell’1 per mille per le unità immobiliari adibite ad
+abitazione princiapale e relative pertinenze mentre per tutte le altre categorie di immobili l’aliquota viene fissata
+all1,4 per mille.
+Tali aliquote vanno a finanziare quei servizi indivisibili elencati in delibera.
+Infine porta a conoscenza dei consiglieri presenti che nel regolamento appena approvato della IUC è stato
+inserito un’articolo che permette ad un genitore, per un solo immobile, di permettere ad un parente in linea retta
+di usufruire della detrazione per l’abitazione principale a patto che vi risieda effettivamente.
+IL CONSIGLIO COMUNALE
+Considerato che l'art. 1, comma 639, della legge 27 dicembre 2013 n. 147 (legge di stabilità 2014) istituisce l'impo-
+sta unica comunale (IUC) precisando che:
+«Essa si basa su due presupposti impositivi, uno costituito dal possesso di immobili e collegato alla loro natura e valore e l'altro colle-
+gato all'erogazione e alla fruizione di servizi comunali. La IUC si compone dell'imposta municipale propria (IMU), di natura patrimoniale, do-
+vuta dal possessore di immobili, escluse le abitazioni principali, e di una componente riferita ai servizi, che si articola nel tributo per i servizi
+indivisibili (TASI), a carico sia del possessore che dell'utilizzatore dell'immobile, e nella tassa sui rifiuti (TARI), destinata a finanziare i costi
+del servizio di raccolta e smaltimento dei rifiuti, a carico dell'utilizzatore»;
+Vista la disciplina inerente la disciplina della suddetta imposta (commi da 639 a 714 del succitato art. 1, legge
+147/2013);
+Visto l'art. 13, commi da 6 a 10, del decreto legge n. 201 del 6 dicembre 2011, convertito con modificazioni, dalla
+legge 22 dicembre 2011, n. 214, che, in ordine all'IMU, testualmente recitano:
+«6. L'aliquota di base dell'imposta è pari allo 0,76 per cento. | comuni con deliberazione del consiglio comunale, adottata ai
+sensi dell'articolo 52 del decreto legislativo 15 dicembre 1997, n. 446, possono modificare, in aumento o in diminuzione, l'aliquota di
+base sino a 0,3 punti percentuali.
+7. L'aliquota è ridotta allo 0,4 per cento per l'abitazione principale e per le relative pertinenze. ! comuni possono modificare, in
+aumento o in diminuzione, la suddetta aliquota sino a 0,2 punti percentuali.
+8. L'aliquota è ridotta allo 0,2 per cento per i fabbricati rurali ad uso strumentale di cui all'articolo 9, comma 3-bis, del decreto-
+legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26 febbraio 1994, n. 133. | comuni possono ridurre la
+suddetta aliquota fino allo 0,1 per cento. Per l'anno 2012, la prima rata è versata nella misura del 30 per cento dell'imposta dovuta
+applicando l'aliquota di base e la seconda rata è versata a saldo dell'imposta complessivamente dovuta per l'intero anno con con-
+guaglio sulla prima rata. Per l'anno 2012, il versamento dell'imposta complessivamente dovuta per i fabbricati rurali di cui al comma
+14-ter è effettuato in un'unica soluzione entro il 16 dicembre. Con decreto del Presidente del Consiglio dei Ministri, da emanare en-
+tro il 10 dicembre 2012, si provvede, sulla base dell'andamento del gettito derivante dal pagamento della prima rata dell'imposta di
+cui al presente comma, alla modifica dell'aliquota da applicare ai medesimi fabbricati e ai terreni in modo da garantire che il gettito
+complessivo non superi per l'anno 2012 gli ammontari previsti dal Ministero dell'economia e delle finanze rispettivamente per i fab-
+bricati rurali ad uso strumentale e per i terreni.
+8-bis. | terreni agricoli posseduti da coltivatori diretti o da imprenditori agricoli professionali di cui all'articolo 1 del decreto legislativo
+29 marzo 2004, n. 99, e successive modificazioni, iscritti nella previdenza agricola, purché dai medesimi condotti, sono soggetti all'im-
+posta limitatamente alla parte di valore eccedente euro 6.000 e con le seguenti riduzioni:
+a) del 70 per cento dell'imposta gravante sulla parte di valore eccedente i predetti euro 6.000 e fino a euro 15.500;
+b) del 50 per cento dell'imposta gravante sulla parte di valore eccedente euro 15.500 e fino a euro 25.500;
+©) del 25 per cento dell'imposta gravante sulla parte di valore eccedente euro 25.500 e fino a euro 32.000. (75)
+9. | comuni possono ridurre l'aliquota di base fino allo 0,4 per cento nel caso di immobilli non produttivi di reddito fondiario ai sensi
+dell'articolo 43 del testo unico di cui al decreto del Presidente della Repubblica n. 917 del 1986, ovvero nel caso di immobili posseduti
+dai soggetti passivi dell'imposta sul reddito delle società, ovvero nel caso di immobili locati.
+9-bis. A decorrere dal 1° gennaio 2014 sono esenti dall'imposta municipale propria i fabbricati costruiti e destinati dall'impresa
+costruttrice alla vendita, fintanto che permanga tale destinazione e non siano in ogni caso locati.
+10. Dall'imposta dovuta per l'unità immobiliare adibita ad abitazione principale del soggetto passivo e classificata nelle categorie
+catastali A/1, A/8 e A/9 nonché per le relative pertinenze, si detraggono, fino a concorrenza del suo ammontare, euro 200 rapportati
+al periodo dell'anno durante il quale si protrae tale destinazione; se l'unità immobiliare è adibita ad abitazione principale da più sog-
+getti passivi, la detrazione spetta a ciascuno di essi proporzionalmente alla quota per la quale la destinazione medesima si verifica. |
+‘comuni possono disporre l'elevazione dell'importo della detrazione, fino a concorrenza dell'imposta dovuta, nel rispetto dell'equilibrio
+di bilancio. La suddetta detrazione si applica agli alloggi regolarmente assegnati dagli Istituti autonomi per le case popolari (IACP) o
+dagli enti di edilizia residenziale pubblica, comunque denominati, aventi le stesse finalità degli IACP., istituiti in attuazione dell'arti-
+colo 93 del decreto del Presidente della Repubblica 24 luglio 1977, n. 616.».
+
+Visto l'art. 1, commi 676-678, della legge di stabilità 2014 (legge 147/2013), come modificati dal decreto legge 6
+marzo 2014 n. 16, che, in ordine alla TASI, testualmente dispongono:
+
+«676. L'aliquota di base della TASI è pari all'1 per mille. Il comune, con deliberazione del consiglio comunale, adottata ai sensi
+dell'articolo 52 del decreto legislativo n. 446 del 1997, può ridurre l'aliquota fino all'azzeramento.
+
+677. Il comune, con la medesima deliberazione di cui al comma 676, può determinare l'aliquota rispettando in ogni caso il vinco-
+lo in base al quale la somma delle aliquote della TASI e dell'IMU per ciascuna tipologia di immobile non sia superiore all'aliquota
+massima consentita dalla legge statale per l'IMU al 31 dicembre 2013, fissata al 10,6 per mille e ad altre minori aliquote, in relazione
+alle diverse tipologie di immobile. Per il 2014, l'aliquota massima non può eccedere il 2,5 per mille. Per lo stesso anno 2014, nella
+determinazione delle aliquote TASI possono essere superati i limiti stabiliti nel primo e nel secondo periodo, per un ammontare
+complessivamente non superiore allo 0,8 per mille a condizione che siano finanziate, relativamente alle abitazioni principali e alle
+unità immobiliari ad esse equiparate di cui all'articolo 13, comma 2, del decreto-legge 6 dicembre 2011, n. 201, convertito, con modi-
+ficazioni, dalla legge 22 dicembre 2011, n. 214, detrazioni d'imposta o altre misure, tali da generare effetti sul carico di imposta TASI
+equivalenti a quelli determinatisi con riferimento all'IMU relativamente alla stessa tipologia di immobili, anche tenendo conto di quan-
+to previsto dall'articolo 13 del citato decreto-legge n. 201, del 2011
+
+678. Per i fabbricati rurali ad uso strumentale di cui all'articolo 13, comma 8, del decreto-legge 6 dicembre 2011, n. 201, conver-
+tito, con modificazioni, dalla legge 22 dicembre 2011, n. 214, e successive modificazioni, l'aliquota massima della TASI non può co-
+munque eccedere il limite di cui al comma 676 del presente articolo.»;
+
+Atteso che, in relazione al disposto delle soprariportate norme, l'approvazione delle aliquote IMU rientra nelle com-
+
+petenze del Consiglio Comunale;
+Visti gli artt. 9 e 14, commi I e 6, del decreto legislativo 14 marzo 2011, n. 23;
+Visto il D.Lgs. 15 dicembre 1997, n. 446;
+Visto l’art. I, comma 169, della legge 27 dicembre 2006, n. 296, che testualmente recita:
+
+«169. Gli enti locali deliberano le tariffe e le aliquote relative ai tributi di loro competenza entro la data fissata da norme statali per la deli-
+berazione del bilancio di previsione. Dette deliberazioni, anche se approvate successivamente all'inizio dell'esercizio purché entro il termine in-
+nanzi indicato, hanno effetto dal 1° gennaio dell'anno di riferimento. In caso di mancata approvazione entro il suddetto termine, le tariffe e le
+aliquote si intendono prorogate di anno in anno.»;
+
+Visti:
+
+e Vart. 151, comma I, del D.Lgs. n. 267/2000 il quale stabilisce che gli enti locali, deliberano entro il 31 dicembre il bilancio
+di previsione per l'anno successivo. Il termine può essere differito con decreto del Ministro dell'interno, d'intesa con il Mini-
+stro del tesoro, del bilancio e della programmazione economica, sentita la Conferenza Stato-città ed autonomie locali, in
+presenza di motivate esigenze;
+
+* l’articolo unico del Decreto del Ministero dell'interno 19 dicembre 2013 che proroga al 28 febbraio 2014 il termine per l'a-
+dozione del bilancio di previsione;
+
+® l’articolo unico del Decreto del Ministero dell'interno del 13 febbraio 2014, pubblicato sulla GU del 21 febbraio 2014, che dif-
+ferisce al 30 aprile 2014 il termine di approvazione del bilancio di previsione 2014;
+
+Visto l'articolo 13, comma 15, del decreto legge n. 201 del 6 dicembre 2011 che testualmente dispone:
+
+«15. A decorrere dall'anno d'imposta 2012, tutte le deliberazioni regolamentari e tariffarie relative alle entrate tributarie degli enti
+localì devono essere inviate al Ministero dell'economia e delle finanze, Dipartimento delle finanze, entro il termine di cui all'articolo
+52, comma 2, del decreto legislativo n. 446 del 1997, e comunque entro trenta giorni dalla data di scadenza del termine previsto per
+l'approvazione del bilancio di previsione. Il mancato invio delle predette deliberazioni nei termini previsti dal primo periodo è sanzio-
+nato, previa diffida da parte del Ministero dell'interno, con il blocco, sino all'adempimento dell'obbligo dell'invio, delle risorse a qual-
+siasi titolo dovute agli enti inadempienti. Con decreto del Ministero dell'economia e delle finanze, di concerto con il Ministero dell'in-
+terno, di natura non regolamentare sono stabilite le modalità di attuazione, anche graduale, delle disposizioni di cui ai primi due pe-
+riodi del presente comma. Il Ministero dell'economia e delle finanze pubblica, sul proprio sito informatico, le deliberazioni inviate dai
+comuni. Tale pubblicazione sostituisce l'avviso in Gazzetta Ufficiale previsto dall'articolo 52, comma 2, terzo periodo, del decreto le-
+gislativo n. 446 del 1997.»;
+
+Visto il regolamento Comunale per l'applicazione dell'imposta unica comunale (IUC), adottata ai sensi dell’art. 52 del
+
+D.Lgs. 15 dicembre 1997, n. 446, approvato con deliberazione consiliare n. 008, in data 01/07/2014;
+
+Visto il D.Lgs. 18 agosto 2000, n. 267, recante: «Testo unico delle leggi sull'ordinamento degli enti locali»;
+
+Visto anche l'art. 12 della legge 7 agosto 1990, n. 241;
+
+Con il seguente risultato della votazione, accertato e proclamato dal sig. presidente:
+presenti n. 05, votanti n. 05, astenuti n. 00, voti favorevoli n. 05, voti contrari n. 00;
+DELIBERA
+1) di fissare per l’anno 2014, nelle misure di cui al prospetto che segue, le aliquote per l’applicazione dell’imposta muni-
+cipale propria (IMU), disciplinata dagli artt. 9 e 14, commi 1 e 6, del decreto legislativo 14 marzo 2011, n. 23 e
+dall’art. 13 del decreto legge n. 201 del 6 dicembre 2011, convertito con modificazioni, dalla legge 22 dicembre 2011,
+n. 214;
+[no TIPOLOGIA DEGLI IMMOBILI atque»
+{ REGIME ORDINARIO DELL'IMPOSTA per tutte le categorie di immobili oggetto di imposi- 8.60
+__|Zione non incluse nelle sottostanti classificazioni ......... pic i
+2 {Unità immobiliare adibita ad abitazione principale e relative pertinenze ......................... peo
+Unità immobiliare posseduta a titolo di proprietà o di usufrutto da anziani o disabili che Î
+3 |acquisiscono la residenza in istituti di ricovero o sanitari a seguito di ricovero permanente, ‘4,40
+a condizione che la stessa non risulti locata (art.27 del Regolamento Comunale) ............ |
+Unità immobiliare posseduta dai cittadini italiani non residenti nel territorio dello Stato a titolo
+4 |di proprietà o di usufrutto in Italia, a condizione che non risulti locata. (art. 27 del Regolamento /4,40
+Comunale) ............. piene |
+5 |Immobil loCati .................. i B,60
+2) di determinare per l'anno 2014 le detrazioni d'imposta IMU, queste ultime espresse in euro, come dal pro-
+spetto che segue:
+Detrazione
+TIPOLOGIA DEGLI IMMOBILI d'imposta - (Euro
+in ragione annua)
+|
+1. | Unità immobiliare adibita ad abitazione principale del soggetto passivo 200,00
+Unità immobiliare posseduta a titolo di proprietà o di usufrutto da
+2 anziani o disabili che acquisiscono la residenza in istituti di ricovero o
+sanitari a seguito di ricovero permanente, a condizione che la stessa
+non risulti locata (art. 27 del Regolamento Comunale) .............| 200,00
+Unità immobiliare posseduta dai cittadini italiani non residenti nel
+3 | territorio dello Stato a titolo di proprietà o di usufrutto in Italia, a Ì
+| condizione che non risulti locata. (art. 27 del Regolamento Comunale) | 200,00
+3) di fissare per l’anno 2014, nelle misure di cui al prospetto che segue, le aliquote per l'applicazione del tributo per i
+servizi indivisibili (ASI), disciplinato dall'art. 1, commi 639 e ss della legge 27 dicembre 2013 n. 147:
+IND. TIPOLOGIA DEGLI IMMOBILI Asuoo
+1 REGIME ORDINARIO DELL’IMPOSTA per tutte le categorie di immobili oggetto di imposi- M 40
+cn non incluse nelle sottostanti classificazioni .............. ci QI
+2 | Unità immobiliare adibita ad abitazione principale e relative pertinenze .......................... [1,00
+3. |Fabbricati rurali ad uso strumentale ................. 1,00
+
+4) di determinare per l'anno 2014 le detrazioni d'imposta TASI, queste ultime espresse in euro, come dal pro-
+spetto che segue (/a previsione di detrazioni per l'abitazione principale è d'obbligo nel caso in cui il comune si avvalga,
+per l’anno 2014, della facoltà di incrementare l’aliguota dello 0,8 per mille, ai sensi dell'articolo 1, comma 677, della
+legge n. 147/2013, come modificato dall'articolo 1, comma 1, del decreto legge 6 marzo 2014, n. 16):
+
+A. A favore dei possessori a qualsiasi titolo di fabbricati adibiti ad abitazione principale, come definita ai fini
+dell'imposta municipale propria dagli articoli 26 e 27 del presente regolamento, è riconosciuta una detra-
+zione pari a:
+
+e Euro 0,00;
+
+B. Nel caso in cui l'unità immobiliare adibita abitazione principale, come definita ai fini dell'imposta municipale
+propria, è occupata da un soggetto diverso dal titolare del diritto reale sull'unità immobiliare, all'occupante,
+tenuto a versare una quota della TASI, è riconosciuta una detrazione paria:
+
+* Euro 0,00;
+5) di dare atto dell'avvenuto rispetto dell'art. 1, comma 677, della legge 147/2013, come da prospetti che
+seguono:
+Ino. TIPOLOGIA DEGLI IMMOBILI Peo PORRI. ong [Manzi
+REGIME ORDINARIO DELL'IMPOSTA per tutte le
+1 |categorie di immobili oggetto di imposi-zione non in- | 8,60 140 10,00 11,40
+|-__|cluse nelle sottostanti classificazioni................\...l LO |
+Unità immobiliare adibita ad abitazione principale e rela- | |
+
+2 tive ertinenze. ............ ii 440 | 1,00 5,40 6,80.
+Unità immobiliare posseduta a titolo di proprietà o di |
+usufrutto da anziani o disabili che acquisiscono la re-
+
+3 |sidenza in istituti di ricovero o sanitari a seguito di ri- 4,40 0,00 4,40 6,80
+covero permanente, a condizione che la stessa non ri-
+| sulti locata (art.27 del Regolamento Comunale) ......... L | | _-—
+Unità immobiliare posseduta dai cittadini italiani non re- I i
+sidenti nel territorio dello Stato a titolo di proprietà o di I
+
+4 can in Italia, a condizione che non risulti locata. (art. | 4,40 | 0,00 4,40 6,80
+
+_ o del Regolamento Comunale) ............................ _ Lo __ I
+
+5. |Fabbricati rurali ad uso strumentale ....................... I 1,00 1,00 1,00
+
+6) Di prendere atto che con deliberazione del Sindaco, n. 027 del 12/05/2014 è stato affidato in proroga il
+servizio di riscossione della TARI ad Equitalia Sud in n. 04 rate bimestrali con scadenza 31 Luglio - 30 Settembre -
+30 Novembre 2014 e 31 Gennaio 2015 con le stesse tariffe in essere per la ex TARES come approvate con delibe-
+razione del Consiglio Comunale n. 021 del 23/10/2013 di “ presa d’atto del Piano Finanziario del Servizio Rifiuti e
+fissazione delle relative tariffe “ non essendo cambiata la situazione di fatto dell’anno 2013.
+
+7) copia della presente deliberazione sarà inviata al Ministero dell'Economia e delle Finanze, Dipartimento delle
+Finanze, entro il termine di cui all'articolo 52, comma 2, del decreto legislativo n. 446 del 1997, e comunque entro trenta
+giorni dalla data di scadenza del termine previsto per l'approvazione del bilancio di previsione 2014.
+
+8) copia della presente deliberazione sarà altresì pubblicata sul sito istituzionale del Comune di FILETTINO ai
+sensi e per gli effetti dell'art. 8, comma 2, del decreto legge n. 102 del 31 agosto 2013 come convertito in Legge.
+
+9) Con separata votazione unanime espressa per alzata di mano dichiara il presente atto immediatamente
+eseguibile ai sensi dell'art. 134, comma 4) del D.Lgs. 267/2000.
+
+Parere Tecnico - Contabile
+Favorevole
+abi SER
+
+IL RESPONSABILE AREA EE
+ECONOMI: A FINANZIARIA SA 6) \6
+
+n O NE / «
+Cav. Femn I Ofinf NIE,
+
+\ n Cairo
+VI
+
+IL SINDACO PRESIDENTE SFR IL SEGRETARIO COMUNALE
+, Dott, Paolo De Meis PERI Dott! Franco Loi.
+CERTIFICATO DI PUBBLICAZIONE
+PUBBLICATA nell’ALBO OnLine del Sito Ufficiale dell’Ente www.comunefilettino.it ,
+per 15 giorni consecutivi, successivi alla data odierna.
+pe
+Albo N°Î35
+È o)
+| SI ATTESTA ALTRESI”
+Che la presente deliberazione:
+, il
+E” divenuta esecutiva il giorno ce 1 LUG 2014
+Perché dichiarata immediatamente eseguibile (art. 134, c. 4

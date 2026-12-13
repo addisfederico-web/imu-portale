@@ -1,0 +1,371 @@
+# VANZAGO (MI) 2024 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# abitazione_principale_lusso | 6,00 per_mille | a. abitazione principale classificata nelle categorie catastali A/1, A/8 e A/9 e relative pertinenze: aliquota pari al 6
+# fabbricati_rurali_strumentali | 0,00 per_mille | a. fabbricati rurali ad uso strumentale: aliquota pari al 0,00 per mille
+# fabbricati_rurali_strumentali | 10,60 per_mille | c. fabbricati classificati nel gruppo catastale D, ad eccezione della categoria D/10: aliquota pari al 10,60 per mille
+# terreni_agricoli | 10,60 per_mille | mille e. terreni agricoli: aliquota pari al 10,60 per mille
+# aree_fabbricabili | 10,60 per_mille | e. terreni agricoli: aliquota pari al 10,60 per mille f. aree fabbricabili: aliquota pari al 10,60 per mille.
+# altra_fattispecie | 1,06 percentuale | seguenti punti ed ogni altra fattispecie non 1,06%
+# altra_fattispecie | 0,60 percentuale | 160/2019 € 200,00 0,60%
+# altra_fattispecie | 0,00 percentuale | all’unità ad uso abitativo. 0,00%
+# altra_fattispecie | 0,00 percentuale | condizione che la stessa non risulti locata. In caso 0,00%
+# altra_fattispecie | 1,06 percentuale | Fabbricati di interesse storico o artistico di cui all’art. 10 del codice di cui al D. Lgs. 42/2004 50% 1,06%
+# altra_fattispecie | 1,06 percentuale | da un tecnico abilitato 50% 1,06%
+# altra_fattispecie | 0,76 percentuale | coniuge di quest’ultimo in presenza di figli minori. 50% 0,76%
+# canone_concordato | 0,80 percentuale | Abitazioni locate a canone concordato di cui alla Legge n. 431/1998. 25% 0,80%
+# fabbricati_rurali_strumentali | 0,00 percentuale | Legge n. 431/1998. 25% 0,80% Fabbricati rurali strumentali 0,00%
+# altra_fattispecie | 0,00 percentuale | destinazione e non siano in ogni caso locati 0,00%
+# altra_fattispecie | 0,00 percentuale | inusucapibile 0,00%
+# terreni_agricoli | 1,06 percentuale | 0,00% Terreni agricoli non rientranti nella precedente 1,06%
+# altra_fattispecie | 1,06 percentuale | fattispecie Aree edificabili 1,06%
+# ===== testo =====
+Comune di VANZAGO 
+Numero Data Prot. 
+ Città Metropolitana di Milano    
+  6 11/01/2024  
+ Codice Ente 11119    
+ 
+ 
+ 
+ Deliberazione di Consiglio Comunale 
+ 
+ 
+Oggetto: 
+CONFERMA ALIQUOTE IMU PER L'ANNO 2024 
+ 
+ 
+          Copia Conforme 
+ 
+ 
+  L’anno 2024 addì 11 del mese di Gennaio alle ore 21.00 nella sede comunale, in 
+seguito ad avvisi scritti, consegnati nei termini e nei modi prescritti dalla legge, si è riunito il 
+Consiglio Comunale in seduta pubblica di prima convocazione. 
+ 
+All’appello risultano : 
+Cognome e Nome       Presente   Cognome e Nome        Presente     
+SANGIOVANNI Guido        SI    MUSANTE Lorenzo          SI  
+ 
+PRAVETTONI Ivano         SI    PALEARI Laura            SI  
+ 
+DONGHI Laura             SI    BERRA Lauretta A.        SI  
+ 
+WA KALOMBO M'Buyi        SI    SUARDI Lorenzo           SI  
+  
+FUSE' Tabata             AG    PASTORI Clara Paola      AG  
+ 
+GRASSI Mattia            SI    MARTELLA Damiano         AG  
+ 
+DI CARLO Ylenia          AG    
+ 
+Partecipa il Segretario Generale Dott.  LA SCALA Teresa il quale provvede alla redazione del 
+presente verbale. 
+ 
+Essendo legale il numero degli intervenuti il Sig. SANGIOVANNI Guido assume la Presidenza e 
+dichiara aperta la seduta per la trattazione dell’oggetto sopra indicato. 
+ 
+ 
+CONFERMA ALIQUOTE IMU PER L'ANNO 2024 
+ 
+IL CONSIGLIO COMUNALE 
+VISTO l’articolo 1, comma 738 della legge 160/2019 che dispone che l’imposta 
+municipale propria (IMU) è disciplinata dalle disposizioni di cui ai commi da 739 a 783 
+della medesima legge n. 160; 
+VISTO l’articolo 1, comma 780 della legge 160/2019 che dispone l’abrogazione a 
+decorrere dall’anno 2020, delle disposizioni concernenti l’istituzione e la disciplina 
+dell’imposta comunale unica (IUC), limitatamente alle disposizioni riguardanti la 
+disciplina dell’IMU e della TASI, fermo restando quelle riguardanti la TARI; 
+VISTA la deliberazione di Consiglio Comunale n. 27 del 18/04/2023 di approvazione 
+delle aliquote IMU per l’anno 2023; 
+CONSIDERATO che l’articolo 1 della legge 160/2019 dispone: 
+a. al comma 748, che l'aliquota di base per l'abitazione principale classificata nelle 
+categorie catastali A/1, A/8 e A/9 e per le relative pertinenze è pari allo 0,5 per 
+cento e il Comune, con deliberazione del consiglio comunale, può aumentarla di 
+0,1 punti percentuali o diminuirla fino all'azzeramento; 
+a. al comma 750, che l'aliquota di base per i fabbricati rurali ad uso strumentale di 
+cui all'articolo 9, comma 3-bis, del decreto legge n. 557 del 1993, n. 557, è pari 
+allo 0,1 per cento e i comuni possono solo ridurla fino all'azzeramento;  
+b. al comma 751, che fino all'anno 2021, l'aliquota di base per i fabbricati costruiti e 
+destinati dall'impresa costruttrice alla vendita, fintanto che permanga tale 
+destinazione e non siano in ogni caso locati, è pari allo 0,1 per cento; i comuni 
+possono aumentarla fino allo 0,25 per cento o diminuirla fino all'azzeramento; 
+c. al comma 752, che l’'aliquota di base per i terreni agricoli è pari allo 0,76 per 
+cento e i comuni, con deliberazione del consiglio comunale, possono aumentarla 
+sino all'1,06 per cento o diminuirla fino all'azzeramento; 
+d. al comma 753, che per gli immobili ad uso produttivo classificati nel gruppo 
+catastale D l'aliquota di base è pari allo 0,86 per cento, di cui la quota pari allo 
+0,76 per cento è riservata allo Stato, e i comuni, con deliberazione del consiglio 
+comunale, possono aumentarla sino all'1,06 per cento o diminuirla fino al 0,76 
+per cento; 
+e. al comma 754, che per gli immobili diversi dall'abitazione principale e diversi da 
+quelli di cui ai commi da 750 a 753, l'aliquota di base è pari allo 0,86 per cento e 
+i comuni, con deliberazione del consiglio comunale, possono aumentarla sino 
+all'1,06 per cento o diminuirla fino all'azzeramento; 
+f. al comma 757 l’obbligo di elaborazione del prospetto delle aliquote attraverso 
+un’applicazione disponibile nel portale del federalismo fiscale; 
+VISTO l’articolo 6-ter del decreto-legge 29 settembre 2023, n. 132 (Disposizioni urgenti 
+in materia di proroga di termini normativi e versamenti fiscali) che stabilisce la 
+decorrenza dell’obbligo di cui all’articolo 1, commi 756 e 757 della legge 160/2019 
+all’anno d’imposta 2025; 
+VISTA la deliberazione di Consiglio Comunale n. 45 del 31/07/2020 (Regolamento per 
+l’applicazione della nuova IMU di cui alla L. 160/2019); 
+CONSIDERATO che ai fini dell’equilibrio di bilancio, all’invarianza del gettito rispetto 
+agli anni precedenti e alle necessità di copertura dei servizi erogati dall’ente, il 
+fabbisogno finanziario dell’Ente può essere soddisfatto con l’adozione delle seguenti 
+aliquote: 
+a. abitazione principale classificata nelle categorie catastali A/1, A/8 e A/9 e 
+relative pertinenze: aliquota pari al 6,00 per mille; 
+a. fabbricati rurali ad uso strumentale: aliquota pari al 0,00 per mille; 
+b. fabbricati costruiti e destinati dall'impresa costruttrice alla vendita, fintanto che 
+permanga tale destinazione e non siano in ogni caso locati: aliquota pari al 0,00 
+per mille; 
+c. fabbricati classificati nel gruppo catastale D, ad eccezione della categoria D/10: 
+aliquota pari al 10,60 per mille; 
+d. fabbricati diversi da quelli di cui ai punti precedenti: aliquota pari al 10,60 per 
+mille; 
+e. terreni agricoli: aliquota pari al 10,60 per mille; 
+f. aree fabbricabili: aliquota pari al 10,60 per mille. 
+VISTO l’articolo 1, comma 169 della legge 296/2006 che dispone che: 
+a. gli enti locali deliberano le tariffe e le aliquote relative ai tributi di loro 
+competenza entro la data fissata da norme statali per la deliberazione del 
+bilancio di previsione; 
+a. dette deliberazioni, anche se approvate successivamente all'inizio 
+dell'esercizio purché entro il termine innanzi indicato, hanno effetto dal 1° 
+gennaio dell'anno di riferimento. In caso di mancata approvazione entro il 
+suddetto termine, le tariffe e le aliquote si intendono prorogate di anno in anno; 
+VISTA la circolare 27/DF del 22 novembre 2019 del Ministero dell’Economia e delle 
+Finanze che, al paragrafo 3.1 riporta: 
+Nel delineare i confini dell’obbligo di invio degli atti, occorre infine soffermarsi 
+sulle deliberazioni recanti la conferma, per un determinato anno d’imposta, 
+delle aliquote o delle tariffe vigenti nell’anno precedente. La mancata 
+pubblicazione di tali atti sul sito internet ministeriale, invero, non incide 
+sull’applicabilità delle aliquote o delle tariffe oggetto di conferma e ciò in 
+considerazione dell’operare del meccanismo di cui al menzionato art. 1, 
+comma 169, della legge n. 296 del 2006, in virtù del quale in caso di 
+mancata approvazione entro il termine di bilancio le tariffe e le aliquote si 
+intendono prorogate di anno in anno 
+VISTO il parere in ordine alla regolarità tecnica reso ai sensi dell’articolo 49 del TUEL; 
+VISTO il parere in ordine alla regolarità contabile reso ai sensi dell’articolo 49 del 
+TUEL; 
+Interviene Musante 
+con 8 voti favorevoli, 1 voto contrario (Grassi) e 0 astenuti su 9 consiglieri presenti e 
+votanti 
+DELIBERA 
+1. DI CONFERMARE le seguenti aliquote IMU per l’anno 2024: 
+TIPOLOGIA DETRAZIONI RIDUZIONI ALIQUOTA 
+Aliquota ordinaria – unità immobiliari ad uso 
+abitativo e relative pertinenze non comprese nei 
+seguenti punti ed ogni altra fattispecie non 
+ 1,06% 
+riconducibile in quelle espressamente sotto 
+elencate 
+Abitazioni principali di cat. A1, A8 e A/9 (c.d. “di 
+lusso”) e relative pertinenze* 
+*come definite dal comma 741, lettera b) della L. 
+160/2019 
+€ 200,00 0,60% 
+Abitazioni principali, ad eccezione di quelle iscritte 
+nelle categorie catastali A/1, A/8 e A/9 e relative 
+pertinenze classificate nelle categorie catastali C/2, 
+C/6 e C/7, nella misura massima di un’unità 
+pertinenziale per ciascuna delle categorie catastali 
+indicate, anche se iscritte in catasto unitamente 
+all’unità ad uso abitativo. 
+ 0,00% 
+Assimilazioni alle abitazioni principali di cui alla 
+precedente fattispecie esente: 
+a) unità immobiliari appartenenti alle 
+cooperative edilizie a proprietà indivisa adibite ad 
+abitazione principale e relative pertinenze dei soci 
+assegnatari;  
+b) unità immobiliari appartenenti alle 
+cooperative edilizie a proprietà indivisa destinate a 
+studenti universitari soci assegnatari, anche in 
+assenza di residenza anagrafica;  
+c) fabbricati di civile abitazione destinati ad 
+alloggi sociali come definiti dal decreto del Ministro 
+delle infrastrutture 22 aprile 2008, pubblicato nella 
+Gazzetta Ufficiale n. 146, del 24 giugno 2008, 
+adibiti ad abitazione principale;  
+d) casa familiare assegnata al genitore 
+affidatario dei figli, a seguito di provvedimento del 
+giudice che costituisce altresì, ai soli fini 
+dell’applicazione dell’imposta, il diritto di abitazione 
+in capo al genitore affidatario stesso;  
+e) un solo immobile, iscritto o iscrivibile nel 
+catasto edilizio urbano come unica unità 
+immobiliare, posseduto e non concesso in 
+locazione dal personale in servizio permanente 
+appartenente alle Forze armate e alle Forze di 
+polizia ad ordinamento militare e da quello 
+dipendente delle Forze di polizia ad ordinamento 
+civile, nonché dal personale del Corpo nazionale 
+dei vigili del fuoco e, fatto salvo quanto previsto 
+dall’articolo 28, comma 1, del decreto legislativo 19 
+maggio 2000, n. 139, dal personale appartenente 
+alla carriera prefettizia, per il quale non sono 
+richieste le condizioni della dimora abituale e della 
+residenza anagrafica;  
+f) unità immobiliare posseduta da anziani o disabili 
+che acquisiscono la residenza in istituti di ricovero 
+o sanitari a seguito di ricovero permanente, a 
+condizione che la stessa non risulti locata. In caso 
+ 0,00% 
+di più unità immobiliari, la predetta agevolazione 
+può essere applicata ad una sola unità immobiliare 
+Fabbricati di interesse storico o artistico di cui 
+all’art. 10 del codice di cui al D. Lgs. 42/2004; 50% 1,06% 
+Fabbricati dichiarati inagibili o inabitabili e di fatto 
+non utilizzati, la cui inagibilità o inabitabilità risulta 
+sopravvenuta e l’agevolazione spetta per il periodo 
+dell’anno durante il quale sussistono le predette 
+condizioni; l’inagibilità o inabitabilità è accertata 
+dall’ufficio tecnico comunale con perizia a carico 
+del proprietario, da allegare alla dichiarazione; in 
+alternativa, il contribuente può presentare una 
+dichiarazione sostitutiva ai sensi del D.P.R. n. 
+445/2000 con cui attesta di essere in possesso 
+della dichiarazione di inagibilità o inabitabilità, 
+come indicato, del fabbricato, redatta e sottoscritta 
+da un tecnico abilitato; 
+50% 1,06% 
+Unità immobiliari, fatta eccezione per quelle 
+classificate nelle categorie catastali A/1, A/8 e A/9, 
+concesse in comodato dal soggetto passivo ai 
+parenti in linea retta entro il primo grado che le 
+utilizzano come abitazione principale, a condizione 
+che il contratto sia registrato e che il comodante 
+possieda una sola abitazione in Italia e risieda 
+anagraficamente nonché dimori abitualmente nello 
+stesso comune in cui è situato l’immobile concesso 
+in comodato; il beneficio si applica anche nel caso 
+in cui il comodante, oltre all’immobile concesso in 
+comodato, possieda nello stesso comune un altro 
+immobile adibito a propria abitazione principale, ad 
+eccezione delle unità abitative classificate nelle 
+categorie catastali A/1, A/8 e A/9; il beneficio si 
+estende, in caso di morte del comodatario, al 
+coniuge di quest’ultimo in presenza di figli minori. 
+50% 0,76% 
+Abitazioni locate a canone concordato di cui alla 
+Legge n. 431/1998. 25% 0,80% 
+Fabbricati rurali strumentali  0,00% 
+Fabbricati costruiti e destinati dall'impresa 
+costruttrice alla vendita, fintanto che permanga tale 
+destinazione e non siano in ogni caso locati 
+ 0,00% 
+Terreni agricoli come di seguito qualificati:  
+• posseduti e condotti dai coltivatori diretti e 
+dagli imprenditori agricoli professionali di cui all’art. 
+1 del D.Lgs. n. 99/2004, iscritti alla previdenza 
+agricola, comprese le società agricole di cui all’art. 
+1, c. 3, del richiamato decreto, indipendentemente 
+dalla loro ubicazione;  
+• a immutabile destinazione agrosilvo-
+pastorale a proprietà collettiva indivisibile e 
+inusucapibile; 
+ 0,00% 
+Terreni agricoli non rientranti nella precedente  1,06% 
+fattispecie 
+Aree edificabili  1,06% 
+ 
+2. DI DARE ATTO che la presente deliberazione ha effetto, ai sensi dell'articolo 1, 
+comma 169 della legge 296/2006, il primo gennaio 2024. 
+ 
+Successivamente, considerata l’urgenza di provvedere in merito, con 8 voti favorevoli, 1 
+voto contrario (Grassi) e 0 astenuti su 9 consiglieri presenti e votanti, il Consiglio 
+dichiara la presente deliberazione immediatamente eseguibile ai sensi dell’articolo 134 
+del TUEL. 
+ 
+COMUNE DI VANZAGO
+Pareri
+2
+CONFERMA ALIQUOTE IMU PER L'ANNO 2024
+2024
+TRIBUTI
+Proposta Nr. /
+Oggetto:
+Ufficio Proponente:
+Estremi della Proposta
+08/01/2024
+Ufficio Proponente (TRIBUTI)
+Data
+Parere Favorevole
+dott. Alberto Groppo
+Parere Tecnico
+In ordine alla regolarità tecnica della presente proposta, ai sensi dell'articolo 49 del TUEL si esprime parere
+FAVOREVOLE.
+Il Responsabile di Settore
+Sintesi parere:
+08/01/2024
+RAGIONERIA
+Data
+Parere Favorevole
+dott. Alberto Groppo
+Parere Contabile
+In ordine alla regolarità contabile della presente proposta, ai sensi dell'articolo 49 del TUEL si esprime parere
+FAVOREVOLE.
+Responsabile del Servizio Finanziario
+Sintesi parere:
+CONFERMA ALIQUOTE IMU PER L'ANNO 2024 
+ 
+ 
+Copia Conforme 
+ 
+Letto, approvato e sottoscritto.  
+ 
+ 
+ 
+     
+                   
+ 
+ 
+ 
+ 
+ 
+CERTIFICATO DI PUBBLICAZIONE 
+ 
+ 
+Su conforme relazione del Messo Comunale, si certifica che il presente verbale è stato affisso 
+all’Albo Pretorio del Comune il giorno _____________  per la prescritta pubblicazione di quindici 
+giorni consecutivi, ai sensi e per gli effetti di cui all’art. 124 - comma 1° del D.Lgs. n. 267 del 
+18.8.2000.  
+ 
+LA RESPONSABILE  
+SETTORE AFFARI GENERALI 
+BARBIERI Paola 
+              F.to 
+__________, ____________          
+ 
+ 
+ 
+ESTREMI DI ESECUTIVITA’ 
+ 
+La presente deliberazione  è divenuta esecutiva: ...................................... 
+ 
+ in quanto  dichiarata immediatamente eseguibile ai sensi del 4° comma dell’art. 134 D.Lgs. 
+n. 267 del 18.8.2000 
+ 
+ per decorrenza dei termini di cui al 3° comma dell’art. 134 D.Lgs. n. 267 del 18.8.2000 
+ 
+ 
+IL SEGRETARIO GENERALE 
+LA SCALA Teresa 
+              F.to 
+ 
+ 
+ 
+ 
+Copia conforme all’originale per uso amministrativo, depositato presso questi uffici, a norma 
+dell’art. 18 del D.P.R. 445/2000, composto da n. ………. fogli 
+ 
+IL SEGRETARIO GENERALE 
+LA SCALA Teresa 
+ 
+Vanzago, ___________  
+ 
+Il Presidente 
+SANGIOVANNI Guido 
+F.to 
+Il Segretario Generale 
+LA SCALA Teresa 
+F.to

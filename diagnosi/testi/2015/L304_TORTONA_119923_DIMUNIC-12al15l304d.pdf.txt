@@ -1,0 +1,271 @@
+# TORTONA (AL) 2015 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 1 per_mille | • comma 676 dell’art. 1 della legge 27/12/2013, N. 147, stabilisce nella misura del 1 per mille l’aliquota
+# altra_fattispecie | 10,6 per_mille | legge statale per l’IMU al 31/12/2013, fissata al 10,6 per mille ed altre minori aliquote
+# altra_fattispecie | 1 per_mille | 06/12/2011, n. 201, ai sensi del comma 678 dell’art. 1 della legge 27/12/2013, N. 147, non può eccedere il limite del 1 
+# altri_fabbricati | 1,06 percentuale | dall'art. 13, comma 2 D.L. 201/2011 convertito in legge 214/2011 0,60% Altri fabbricati 1,06%
+# altra_fattispecie | 1,06 percentuale | Immobili classificati nella categoria catastale D 1,06% (di cui 0,76% riservato allo Stato)
+# aree_fabbricabili | 1,06 percentuale | Immobili classificati nella categoria catastale D 1,06% (di cui 0,76% riservato allo Stato) Aree fabbricabili 1,06%
+# terreni_agricoli | 1,06 percentuale | Aree fabbricabili 1,06% Terreni agricoli 1,06%
+# altra_fattispecie | 0,25 percentuale | Abitazioni principali e relative pertinenze (ad esclusione di quelle classificate nelle 0,25%
+# altra_fattispecie | 0,25 percentuale | Unità immobiliari appartenenti alle cooperative edilizie a proprietà indivisa, adibite ad 0,25%
+# altra_fattispecie | 0,25 percentuale | Fabbricati di civile abitazione destinati ad alloggi sociali, come definiti dal decreto del 0,25%
+# altra_fattispecie | 0,25 percentuale | Casa coniugale assegnata al coniuge a seguito di provvedimento di separazione legale, 0,25%
+# fabbricati_costruiti_merce | 0,25 percentuale | Fabbricati costruiti e destinati dall'impresa costruttrice alla vendita, fintantochè permanga tale destinazione e non si
+# ===== testo =====
+Città di Tortona
+Provincia di Alessandria
+DELIBERAZIONE DEL CONSIGLIO COMUNALE N. 52
+Oggetto:  TRIBUTO  PER  I  SERVIZI  INDIVISIBILI  (TASI)  -  ALIQUOTE  E  DETRAZIONE 
+D'IMPOSTA PER L'ANNO 2015
+SEDUTA PUBBLICA
+L'anno 2015 addì 30 del mese di LUGLIO alle ore 17:30, convocato regolarmente mediante inviti 
+scritti, notificati con le formalità di legge, si è riunito nella sala delle adunanze del Palazzo Comunale, 
+in sessione ordinaria di prima convocazione, il Consiglio Comunale.
+Della  disposta  riunione  è  stata  data  comunicazione  al Prefetto  della  Provincia  con  nota  in  data 
+24/07/2015, Prot. N. 17553 e l'ordine del giorno è stato pubblicato all'Albo Pretorio nei giorni dal 
+24/07/2015 al 31/07/2015.
+Dei Signori Consiglieri assegnati a questo Comune, risultano all'appello:
+BARDONE GIANLUCA Sindaco Presente
+SCAGLIA CLAUDIO UMBERTO Presidente Presente
+BONETTI LUIGI Consigliere Assente
+BOTTAZZI GIUSEPPE Consigliere Presente
+BOTTIROLI DANILO GIACINTO CARLO Consigliere Presente
+CARABETTA FRANCO Consigliere Presente
+CASTAGNELLO GIOVANNI Consigliere Presente
+CHIANDOTTO ANDREA Consigliere Presente
+CINIGLIO CARMELO Consigliere Presente
+DELLACHA' FABRIZIO Consigliere Presente
+FERRARI CUNIOLO GIOVANNI Consigliere Presente
+MARINO ROSA Consigliere Presente
+MORREALE FABIO Consigliere Presente
+PICCHI MARCO Consigliere Presente
+SANTOMAURO ALBERTO Consigliere Presente
+SANTORO ANTONELLO Consigliere Assente
+TRANQUILLI MICHELE EUGENIO MARIA Consigliere Presente
+Sono assenti ingiustificati i Signori: ==
+Per cui sono presenti N. 15 Consiglieri.
+Sono presenti ad inizio seduta e partecipano senza diritto di voto, gli Assessori extraconsigliari: COLACINO 
+VITTORIA, FARA DAVIDE, GRAZIANO MARCELLA, SEMINO GIAN FRANCESCO, SILVESTRI GIANLUCA.
+Assume le funzioni di Presidente il Sig. SCAGLIA CLAUDIO UMBERTO.
+Assiste all'adunanza il Segretario Generale Dott.ssa RONCHI SIMONA ENRICA.
+Il Presidente, constatata la legalità dell'adunanza, dichiara aperta la seduta ed invita il Consiglio a deliberare 
+intorno all'argomento in oggetto.
+****
+Si dà atto che nessuno dei Consiglieri presenti ha dichiarato la propria incompatibilità con l'oggetto 
+della presente deliberazione, ai sensi dell'art. 47 del vigente Statuto Comunale.
+L'Assessore  al  Bilancio,  Tributi,  Forniture  ed  Economato,  Attuazione  del  Programma,  Enti 
+Partecipati, Avv. Semino Gian Francesco, relatore illustra e propone di approvare la seguente deliberazione.
+IL CONSIGLIO COMUNALE
+Esaminata  la  proposta  di  deliberazione  formulata  in  data  08/07/2015  dal  Dirigente  del  Settore 
+Finanziario e Programmazione, di seguito trascritta:
+Visto l’art. 1, comma 639, della legge 27/12/2013, N. 147, istitutivo, a decorrere dal 01/01/2014, 
+dell’Imposta Unica Comunale (IUC), composta dall’Imposta Municipale Propria (IMU), dalla Tassa sui rifiuti 
+(TARI) e dal Tributo per i servizi indivisibili (TASI);
+Viste le disposizioni dei commi 669 e seguenti del citato art. 1 della legge 27/12/2013, N. 147, i quali 
+disciplinano il tributo per i servizi indivisibili (TASI);
+Visti il D.L. 06/03/2014, N. 16, convertito con modificazioni dalla legge 02/05/2014, N. 68 e il D.L. 
+24/04/2014, N. 66, convertito con modificazioni dalla legge 23/06/2014, N. 89 i quali hanno modificato la 
+disciplina della TASI;
+Richiamato inoltre l’art. 1, comma 169, della legge 27/12/2006, N. 296 dove si prevede che gli Enti 
+Locali deliberano le tariffe e le aliquote relative ai tributi di loro competenza entro la data fissata da norme 
+statali  per  la  deliberazione  del  bilancio  di  previsione.  Dette  deliberazioni,  anche  se  approvate 
+successivamente all’inizio dell’esercizio purchè entro il termine innanzi indicato, hanno effetto dal 1° gennaio 
+dell’anno di riferimento;
+Richiamato il Decreto del Ministero Interno del 13 maggio 2015 (pubblicato sulla G.U. N. 115 del 
+20/05/2015) con il quale il termine per la deliberazione del bilancio di previsione per l'anno 2015 da parte 
+degli enti locali è ulteriormente differito dal 31 maggio 2015 al 30 luglio 2015;
+Rilevato che:
+• il  tributo  è  dovuto  a  seguito  del  possesso  o  della  detenzione  di fabbricati,  inclusa  l’abitazione 
+principale e di aree fabbricabili, come definiti dalla normativa IMU, con esclusione comunque dei 
+terreni agricoli, con le esenzioni previste dall’art. 1, comma 3, del D.L. 06/03/2014, N. 16, convertito 
+con modificazioni dalla legge 02/05/2014, N. 68;
+• nell’ipotesi  di  pluralità  di  possessori  o  di  detentori  essi  sono  tenuti  in  solido  all’adempimento 
+dell’unica obbligazione tributaria;
+Visti in particolare i seguenti commi dell’art. 1 della legge N. 147/2013 in materia di TASI:
+• comma 675 ove si stabilisce che la base imponibile della TASI è quella prevista per l’applicazione 
+dell’IMU;
+• comma 676 dell’art. 1 della legge 27/12/2013, N. 147, stabilisce nella misura del 1 per mille l’aliquota 
+di base della TASI, attribuendo al Comune, con deliberazione da adottarsi ai sensi dell’art. 52 del 
+D.Lgs .15/12/1997, N. 446, la facoltà di ridurre l’aliquota del tributo fino all’azzeramento;
+• comma 677 del medesimo articolo, attribuisce al Comune la facoltà di determinare le aliquote del 
+tributo rispettando il vincolo in base al quale la somma delle aliquote della TASI e dell’IMU per 
+ciascuna tipologia di immobile  non deve essere superiore all’aliquota massima consentita dalla 
+legge statale per l’IMU al 31/12/2013, fissata al 10,6 per mille ed altre minori aliquote;
+• in base al comma di cui sopra, per gli anni 2014 e 2015, l’aliquota massima non può eccedere il 2,5 
+per mille;
+• il  Comune  può,  per  gli  anni  2014  e  2015,  superare  i  limiti  di  cui  sopra  per  un  ammontare 
+complessivamente non superiore allo 0,8 per mille a condizione che siano finanziate, relativamente 
+alle abitazioni principali e alle unità immobiliari ad esse equiparate, detrazioni d’imposta o altre 
+misure tali da generare effetti sul carico di imposta TASI equivalenti o inferiori a quelli determinatisi 
+con riferimento all’IMU relativamente alla stessa tipologia di immobili, anche tenendo conto di quanto 
+previsto dall’art. 13 del D.L. 06/12/2011, N. 201;
+• comma 678 che fissa per i fabbricati rurali strumentali, di cui all’articolo 13, comma 8, del D.L. 
+06/12/2011, n. 201, ai sensi del comma 678 dell’art. 1 della legge 27/12/2013, N. 147, non può 
+eccedere il limite del 1 per mille;
+• comma 681 ove si stabilisce che nel caso in cui l'unità immobiliare è occupata da un soggetto 
+diverso  del  titolare  del  diritto  reale  sull'immobile,  quest'ultimo  e  l'occupante  sono  titolari  di 
+un'autonoma obbligazione tributaria. L'occupante versa la TASI nella misura stabilita dal comune nel 
+regolamento, compresa tra il 10 e il 30 per cento dell'ammontare complessivo dell'imposta, calcolata 
+applicando l'aliquota stabilita. La restante parte è corrisposta dal titolare del diritto reale sull'unità 
+immobiliare;
+• comma  683 dell'art. 1 citato,  il Consiglio Comunale  può differenziare le  aliquote  della  TASI, in 
+ragione dei settori di attività, nonché della tipologia e della destinazione degli immobili;
+• comma 702 che salvaguarda la disciplina dell'art. 52 del D.Lgs. 446/1997, relativo alla potestà 
+regolamentare dei comuni in materia di entrate;
+Richiamato il Regolamento Comunale per la disciplina del Tributo per i Servizi Indivisibili, approvato 
+con deliberazione del Consiglio Comunale N. 50 del 08/09/2014, ai sensi dell’art. 52 del D.Lgs .15/12/1997, 
+N. 446 e dell’art. 1, comma 682, della legge 27/12/2013, N. 147;
+Richiamata la deliberazione del Consiglio Comunale N. 52 in data 08/09/2014 avente ad oggetto 
+“Tributo per i servizi indivisibili (TASI) - Approvazione delle aliquote e della detrazione di imposta per l'anno 
+2014”;
+Dato atto che la definizione delle aliquote della TASI per ciascuna tipologia di immobile deve quindi 
+necessariamente essere correlata alla determinazione delle corrispondenti aliquote IMU per il corrente anno;
+Dato atto che con la presente deliberazione vengono confermate per l'anno 2015 le aliquote vigenti 
+e pertanto nella misura seguente:
+Tipologia immobile    Aliquota
+Abitazione principale (A/1-A/8-A/9) e pertinenze, così come definite
+dall'art. 13, comma 2 D.L. 201/2011 convertito in legge 214/2011      0,60%
+Altri fabbricati      1,06%
+Immobili classificati nella categoria catastale D   1,06% (di cui 0,76% riservato allo Stato)
+Aree fabbricabili      1,06%
+Terreni agricoli      1,06%
+• a decorrere dal 01/01/2014, ai sensi dell’art. 13, comma 2, del D.L. 06/12/2011, N. 201, convertito 
+con modificazioni dalla legge 22/12/2011, N. 124, come modificato dall’art. 1, comma 707, della 
+legge 147/2013, l’Imposta Municipale Propria non si applica al possesso dell’abitazione principale e 
+delle pertinenze della stessa, ad eccezione di quelle classificate nelle categorie catastali A/1-A/8-
+A/9;  alle  unità  immobiliari  appartenenti  alle  cooperative  edilizie  a  proprietà  indivisa,  adibite  ad 
+abitazione  principale e relative  pertinenze dei soci assegnatari; ai fabbricati di civile  abitazione 
+destinati ad alloggi sociali, come definiti dal decreto del Ministero delle Infrastrutture del 22/04/2008; 
+alla  casa  coniugale  assegnata  al  coniuge  a  seguito  di  provvedimento  di  separazione  legale, 
+annullamento, scioglimento o cessazione degli effetti civili del matrimonio; all’immobile di cui alla 
+lettera d) del citato comma 2 dell’art. 13 D.L. 06/12/2011, N. 201;
+• a decorrere dal 01/01/2014 sono esenti dall’Imposta Municipale Propria, ai sensi del comma 9-bis, 
+dell’art. 13, del D.L. 06/12/2011, n. 201, come modificato dall’art. 2, comma 2, let. a) del D.L. 
+31/08/2013, N. 102, i fabbricati costruiti e destinati dall’impresa costruttrice alla vendita, fintantoché 
+permanga tale destinazione e non siano in ogni caso locali;
+• tutte le fattispecie appena richiamate non sono invece esenti dalla TASI;
+Rilevato  che  in  base  all’art.  10  del  Regolamento  Comunale  TASI  il  tributo  è  destinato  al 
+finanziamento  dei  seguenti  servizi  indivisibili  comunali,  i  cui  costi  previsti  per  l’anno  2015,  determinati 
+secondo quanto indicato dall’articolo del citato regolamento, sono dettagliatamente di seguito riportati:
+                                   Servizio Indivisibile                                                     Importo previsto 2015 (€) 
+Servizio di Polizia Locale 1.364.800,00
+Servizio correlati alla viabilità ed alla circolazione stradale 1.034.000,00
+Servizio Illuminazione Pubblica 1.048.900,00
+Servizi demografici    318.300,00
+Servizi connessi alla manutenzione del patrimonio 2.793.000,00
+Servizi relativi ai parchi ed alla tutela ambientale del verde, altri servizi
+relativi al territorio ed all’ambiente    427.400,00
+TOTALE 6.986.400,00
+Ritenuto per quanto sopra, allo scopo di finanziare, seppure non in misura integrale, i costi dei 
+servizi indivisibili in precedenza richiamati, al fine di garantire la loro corretta gestione ed il mantenimento 
+dell’erogazione degli stessi, nonchè la conservazione degli equilibri di bilancio, di confermare per l'anno 
+2015 le aliquote vigenti relative al tributo per i servizi indivisibili di cui alla citata delibera di Consiglio 
+Comunale N. 52 del 08/09/2014, nella misura seguente:
+                                            TIPOLOGIA DEGLI IMMOBILI                                                  ALIQUOTA   
+Abitazioni principali e relative pertinenze (ad esclusione di quelle classificate nelle                0,25%
+categorie catastali A/1, A/8 e A/9) ivi comprese le unità immobiliari ad esse equiparate,
+ai sensi dell'art. 13, comma 2, del D.L. 06/12/2011, N. 201 e del Regolamento Comu-
+nale IMU, escluse dal pagamento dell'IMU
+Unità immobiliari appartenenti alle cooperative edilizie a proprietà indivisa, adibite ad       0,25%
+abitazione principale e relative pertinenze dei soci assegnatari
+Fabbricati di civile abitazione destinati ad alloggi sociali, come definiti dal decreto del       0,25%
+Ministero delle Infrastrutture del 22/04/2008
+Casa coniugale assegnata al coniuge a seguito di provvedimento di separazione legale,       0,25%
+annullamento, scioglimento o cessazione degli effetti civili del matrimonio
+Unico immobile iscritto o iscrivibile nel catasto edilizio urbano come unica unità immobi-        0,25%
+liare, posseduto, e non concesso in locazione, dal personale in servizio permanente ap-
+partenente alle Forze Armate e alle Forze di Polizia ad ordinamento civile e militare, non-
+chè al personale del Corpo Nazionale dei Vigili del Fuoco e, fatto salvo quanto previsto 
+dall'art. 28, comma 1, del D.Lgs. 19/05/2000, N. 139, dal personale appartenente alla car-
+riera prefettizia, per il quale non sono richieste le cndizioni della dimora abituale e della re-
+sidenza anagrafica
+Fabbricati costruiti e destinati dall'impresa costruttrice alla vendita, fintantochè permanga
+tale destinazione e non siano in ogni calo locati        0,25%
+Fabbricati rurali strumentali, di cui all'articolo 13, comma 8, del D.L. 06/12/2011, N. 201         0,1%
+Tutti gli altri immobili 0 (zero) %
+Ritenuto, altresì, opportuno confermare a favore dell'assegnatario di civile abitazione destinati ad 
+alloggi sociali, come definiti dal decreto del Ministero delle Infrastrutture del 22/04/2008, la detrazione sino a 
+concorrenza dell'imposta dovuta;
+Tenuto conto che le aliquote anzidette rispettano tutti i limiti previsti dalle norme sopra richiamate, ed 
+in particolare dai commi 677 e 678 dell’art. 1 della legge 27/12/2013, N. 147;
+Considerato inoltre che il gettito complessivo del tributo stimato per l’anno 2015 ammonta ad Euro 
+2.170.000,00 con una copertura prevista dei costi dei servizi indivisibili finanziati del 31,06%;
+Dato atto che il combinato disposto dell'art. 52, comma 2, del D.Lgs. 446 del 1997 e dell'art. 13, 
+commi  13  bis  e  15  del Decreto  Legge  2011,  N.  201,  a  decorrere  dall'anno  di  imposta  2012,  tutte  le 
+deliberazioni regolamentari e tariffarie relative alle entrate tributarie degli enti locali devono essere inviate al 
+Ministero dell'Economia e delle Finanze, Dipartimento delle Finanze, entro il termine di cui all'art. 52, comma 
+2 del D.Lgs. N. 446/1997, e comunque entro trenta giorni dalla data di scadenza del termine previsto per 
+l'approvazione del bilancio di previsione e che a decorrere dall'anno d'imposta 2013 tutte le deliberazioni di 
+approvazione delle aliquote e delle detrazioni o delle tariffe e dei regolamenti relative alle entrate tributarie 
+degli enti locali devono essere inviati esclusivamente per via telematica, mediante inserimento del testo degli 
+stessi nell'apposita sezione del Portale del federalismo fiscale, per la pubblicazione nel sito informatico di cui 
+all'art.1 comma 3, del D.Lgs. 1198, N. 360 e successive modificazioni;
+Visto il comma 688 dell'art. 1 della legge 147/2013 ove si stabilisce che l'efficacia delle deliberazioni 
+di  approvazione  delle  aliquote  e  delle  detrazioni,  nonchè  dei  regolamenti  TASI  decorre  dalla  data 
+pubblicazione degli stessi nel sito informatico di cui all'art. 1, comma 3, del D.Lgs. 360/1998;
+Vista la nota del Ministero dell’Economia e delle Finanze, Dipartimento delle Finanze, Direzione 
+Federalismo Fiscale Prot. N. 4033/2014 del 28/02/2014, la quale stabilisce le modalità per la trasmissione 
+telematica, mediante inserimento nel Portale del Federalismo Fiscale, delle delibere di approvazione delle 
+aliquote o delle tariffe e dei regolamenti dell’Imposta Unica Comunale;
+Appurato  che  la  gestione  della  TASI,  con  conseguente  attribuzione  di  tutte  le  attività  inerenti 
+all’applicazione, all’accertamento e alla riscossione del tributo medesimo, competono al Comune, ai sensi 
+della normativa vigente;
+Dato  atto  che  la  deliberazione  in  oggetto  è  stata  discussa  nella  seduta  del  27/07/2015  dalla 
+Commissione Consiliare “Bilancio-Finanze-Forniture-Economato-Pianificazione-Controllo di Gestione”;
+Visto il parere favorevole espresso dal Dirigente del Settore Finanziario e Programmazione in ordine 
+alla regolarità contabile della proposta di deliberazione di che trattasi, rilasciato ai sensi dell'art. 49 del D.Lgs. 
+N. 267/2000, apposto sulla proposta medesima;
+Visto il parere favorevole espresso dal Dirigente del Settore Finanziario e Programmazione sulla 
+regolarità tecnica relativo alla proposta di deliberazione di che trattasi, rilasciato ai sensi dell'art. 49 del 
+D.Lgs. N. 267/2000, apposto sulla proposta medesima,
+DELIBERA
+1) di confermare per l’anno 2015 le aliquote vigenti del tributo per i servizi indivisibili (TASI) di cui alla 
+deliberazione di Consiglio Comunale N. 52 del 08/09/2014 e, pertanto, nella misura seguente:
+                                            TIPOLOGIA DEGLI IMMOBILI                                                 ALIQUOTA
+Abitazioni principali e relative pertinenze (ad esclusione di quelle classificate nelle                0,25%
+categorie catastali A/1, A/8 e A/9) ivi comprese le unità immobiliari ad esse equiparate,
+ai sensi dell'art. 13, comma 2, del D.L. 06/12/2011, N. 201 e del Regolamento Comu-
+nale IMU, escluse dal pagamento dell'IMU
+Unità immobiliari appartenenti alle cooperative edilizie a proprietà indivisa, adibite ad       0,25%
+abitazione principale e relative pertinenze dei soci assegnatari
+Fabbricati di civile abitazione destinati ad alloggi sociali, come definiti dal decreto del       0,25%
+Ministero delle Infrastrutture del 22/04/2008
+Casa coniugale assegnata al coniuge a seguito di provvedimento di separazione legale,       0,25%
+annullamento, scioglimento o cessazione degli effetti civili del matrimonio
+Unico immobile iscritto o iscrivibile nel catasto edilizio urbano come unica unità immobi-        0,25%
+liare, posseduto, e non concesso in locazione, dal personale in servizio permanente ap-
+partenente alle Forze Armate e alle Forze di Polizia ad ordinamento civile e militare, non-
+chè al personale del Corpo Nazionale dei Vigili del Fuoco e, fatto salvo quanto previsto 
+dall'art. 28, comma 1, del D.Lgs. 19/05/2000, N. 139, dal personale appartenente alla car-
+riera prefettizia, per il quale non sono richieste le cndizioni della dimora abituale e della re-
+sidenza anagrafica
+Fabbricati costruiti e destinati dall'impresa costruttrice alla vendita, fintantochè permanga
+tale destinazione e non siano in ogni calo locati        0,25%
+Fabbricati rurali strumentali, di cui all'articolo 13, comma 8, del D.L. 06/12/2011, N. 201         0,1%
+Tutti gli altri immobili 0 (zero) %
+2) di confermare a favore dell'assegnatario di civile abitazione destinati ad alloggi sociali, come definiti 
+dal Decreto  del Ministero  delle  Infrastrutture  del 22/04/2008,  la  detrazione  sino  a  concorrenza 
+dell'imposta dovuta;
+3) di inviare la presente deliberazione mediante inserimento del testo nell'apposita sezione del Portale 
+del Federalismo Fiscale, per la pubblicazione nel sito informatico di cui all'art. 1, comma 3, del 
+D.Lgs. 360/1998 e successive modificazioni.
+----------
+Ed infine,
+IL CONSIGLIO COMUNALE
+Dopo la discussione riportata nel separato processo verbale della seduta;
+Con il seguente esito della votazione espressa nelle forme di legge: presenti N. 15 Consiglieri, 
+votanti N.  15,  favorevoli N. 11, contrari N.  4: Ferrari Cuniolo Giovanni, Bottiroli Danilo Giacinto Carlo, 
+Dellachà Fabrizio, Morreale Fabio,
+DELIBERA
+di approvare la presente proposta di deliberazione;
+e successivamente,
+con il seguente esito della votazione espressa nelle forme di legge: presenti N. 15 Consiglieri, votanti N. 15, 
+favorevoli N. 11, contrari N. 4: Ferrari Cuniolo Giovanni, Bottiroli Danilo Giacinto Carlo, Dellachà Fabrizio, 
+Morreale Fabio, delibera di dichiarare la presente deliberazione immediatamente eseguibile, ai sensi dell’art. 
+134, comma 4, del T.U. 18 Agosto 2000, N. 267. 
+IL PRESIDENTE
+accerta e proclama l’esito delle votazioni.
+****
+Letto, approvato e sottoscritto:
+                            IL PRESIDENTE

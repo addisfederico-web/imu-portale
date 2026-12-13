@@ -1,0 +1,308 @@
+# PIEVE D'OLMI (CR) 2022 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 9,6 per_mille | professionali o coltivatori diretti già determinata, per lo scorso anno 2021, nella misura del 9,6‰
+# terreni_agricoli | 9,6 per_mille | terreni agricoli, non posseduti e condotti da imprenditori agricoli professionali o coltivatori diretti, fissata nella m
+# altra_fattispecie | 6 per_mille | C02, C06, C07 6 ‰
+# altri_fabbricati | 10,6 per_mille | detrazione € 200,00 Altri immobili (cat. A, C02, C06, C07) 10,6 ‰
+# altri_fabbricati | 10,6 per_mille | Altri immobili (cat. A, C02, C06, C07) 10,6 ‰ Fabbricati generici (cat. B, C03, C04, C05) 10,6 ‰
+# altra_fattispecie | 10,6 per_mille | Fabbricati generici (cat. B, C03, C04, C05) 10,6 ‰ Uffici e studi privati (cat. A10) 10,6 ‰
+# altra_fattispecie | 9,6 per_mille | Immobili industriali e commerciali (cat. D, tranne D05 e D10) 9,6 ‰
+# altra_fattispecie | 10,6 per_mille | Immobili industriali e commerciali (cat. D, tranne D05 e D10) 9,6 ‰ Negozi e botteghe (cat. C01) 10,6 ‰
+# aree_fabbricabili | 9,6 per_mille | Esenti Aree fabbricabili 9,6 ‰
+# aree_fabbricabili | 9,6 per_mille | Aree fabbricabili 9,6 ‰ Istituti di credito e assicurazioni (cat. D05) 9,6 ‰
+# fabbricati_rurali_strumentali | 1 per_mille | Istituti di credito e assicurazioni (cat. D05) 9,6 ‰ Fabbricati rurali strumentali all'attività agricola 1 ‰
+# terreni_agricoli | 9,6 per_mille | Aliquota per i terreni agricoli, non posseduti e condotti da imprenditori agricoli professionali o coltivatori diretti 9
+# ===== testo =====
+COMUNE DI PIEVE D’OLMI 
+PROVINCIA DI CREMONA 
+Sede Municipale 
+Piazza Venticinque Aprile n° 8 - 26040 Pieve d’Olmi (CR) 
+PEC - UFFICIO PROTOCOLLO: comune.pievedolmi@pec.regione.lombardia.it  
+E-mail uff. relazioni con il pubblico: info@comune.pievedolmi.cr.it 
+Sito web: www.comune.pievedolmi.cr.it 
+  T e l .    0 3 7 2 . 6 2 61 3 1    C o d .  F i s c . 8 0 0 0 3 2 9 0 1 9 6 
+   F a x .  0 3 7 2 . 6 2 6 3 4 9     P a r t i t a  I V A 0 0 3 0 2 8 5 0 1 9 3  
+ 
+ 
+ 
+ 
+VERBALE DI DELIBERAZIONE DEL CONSIGLIO COMUNALE 22 
+ADUNANZA IN DATA 28 GIUGNO 2022 2022 
+SEDUTA ORDINARIA 
+ 
+OGGETTO 
+IMPOSTA MUNICIPALE PROPRIA (IMU) 
+INTEGRAZIONE DETERMINAZIONE DELLE ALIQUOTE IMU PER L'ANNO 2022 
+ 
+COPIA CONFORME ALL’ORIGINALE PER USO AMMINISTRATIVO 
+ 
+ 
+L’anno DUEMILAVENTIDUE, addi VENTOTTO del mese di GIUGNO alle ore 20:30 nella sala delle adunanze Consiliari. 
+ 
+Previa l’osservanza di tutte le modalità e nei termini prescritti, sono stati convocati a seduta per oggi i Sigg. 
+Consiglieri Comunali. 
+ 
+All’appello risultano: CONSIGLIO COMUNALE Presenti Assenti 
+     
+ 1) ZABERT Attilio Paolo  SI == 
+ 2) FIORINI Adriano SI == 
+ 3) VIOLA Maria Cristina SI == 
+ 4) SOLDI Francesca NO SI 
+ 5) PAGLIARINI Marco SI == 
+ 6) TORTINI Claudio  SI == 
+ 7) GENNARI Massimo  SI == 
+ 8) GALIMBERTI Laura  SI == 
+ 9) GUERRESCHI Oreste  SI == 
+ 10) BOTTURI Marta SI == 
+ 11) PINARDI Claudio   SI == 
+     
+  Totale: 10 1 
+ 
+Partecipa all’adunanza il Segretario Comunale dott. Raffaele Pio Grassi, il quale provvede alla redazione del 
+presente verbale. 
+ 
+Accertata la validità dell’adunanza, il dott. Attilio Paolo Zabert, in qualità di Sindaco pro-tempore del Comune di Pieve 
+d’Olmi, ne assume la presidenza, dichiarando aperta la seduta ed invitando il Consiglio a deliberare in merito 
+all’oggetto sopra indicato. 
+IMPOSTA MUNICIPALE PROPRIA (IMU) - INTEGRAZIONE DETERMINAZIONE DELLE ALIQUOTE IMU PER L'ANNO 2022 
+ 
+Il sindaco introduce il secondo punto all’ordine del giorno che riguarda l’integrazione della deliberazione consiliare n. 
+4 del 26/04/2022, avente per oggetto “Determinazione delle tariffe per l’applicazione dell’Imposta Municipale Unica 
+(IMU) – anno 2022, mediante riconferma dell’aliquota per i terreni agricoli, non posseduti e condotti da imprenditori agricoli 
+professionali o coltivatori diretti già determinata, per lo scorso anno 2021, nella misura del 9,6‰; 
+ 
+Interviene il consigliere di minoranza Sig. Pinardi Claudio che ricorda come il gruppo di minoranza abbia già votato 
+contro la precedente deliberazione relativa all’IMU e che conferma la propria contrarietà anche nei confronti 
+dell’integrazione prevista dalla presente proposta di deliberazione; 
+ 
+Il Sindaco invita il Consiglio Comunale ad esprimere il proprio voto.  
+ 
+IL CONSIGLIO COMUNALE 
+  
+RICHIAMATA la delibera del Consiglio Comunale n.  04 del 26 aprile 2022, avente per oggetto “Determinazione delle 
+tariffe per l’applicazione dell’Imposta Municipale Unica (IMU) – anno 2022; 
+ 
+VISTI i commi da 748 a 757 dell’art. 1 della legge 27 dicembre 2019, n. 160, che recano la disciplina delle aliquote 
+della nuova imposta, ed in particolare il comma 752: 
+«L'aliquota di base per i terreni agricoli è pari allo 0,76 per cento e i comuni, con deliberazione del consiglio 
+comunale, possono aumentarla sino all'1,06 per cento o diminuirla fino all'azzeramento»; 
+ 
+CONSIDERATO che in sede di approvazione delle tariffe, rispetto al 2021, non è stata riproposta l’aliquota per i 
+terreni agricoli, non posseduti e condotti da imprenditori agricoli professionali o coltivatori diretti, fissata nella misura 
+del 9,6‰; 
+ 
+DATO ATTO che sulla G.U. n. 127 del 1° giugno 2022 è stato pubblicato il Decreto 31 maggio 2022 del Ministero 
+dell’Interno, in cui si dispone la proroga al 30 giugno 2022 per la deliberazione del bilancio di previsione riferito al 
+triennio 2022/2024 da parte degli Enti Locali; 
+ 
+VISTO l’art. 1/comma 169 della legge 27 dicembre 2006, n. 296, che testualmente recita: 
+«169. Gli enti locali deliberano le tariffe e le aliquote relative ai tributi di loro competenza entro la data fissata da 
+norme statali per la deliberazione del bilancio di previsione. Dette deliberazioni, anche se approvate 
+successivamente all'inizio dell'esercizio purché entro il termine innanzi indicato, hanno effetto dal 1° gennaio 
+dell'anno di riferimento. In caso di mancata approvazione entro il suddetto termine, le tariffe e le aliquote si intendono 
+prorogate di anno in anno.»; 
+ 
+RICHIAMATO l'art. 1, comma 767, della legge 27 dicembre 2019, n. 160 il quale disciplina l’efficacia delle delibere 
+concernenti le aliquote e il regolamento della nuova IMU e che più precisamente prevede: 
+«Le aliquote e i regolamenti hanno effetto per l'anno di riferimento a condizione che siano pubblicati sul sito internet 
+del Dipartimento delle finanze del Ministero dell'economia e delle finanze, entro il 28 ottobre dello stesso anno. Ai fini 
+della pubblicazione, il comune è tenuto a inserire il prospetto delle aliquote di cui al comma 757 e il testo del 
+regolamento, entro il termine perentorio del 14 ottobre dello stesso anno, nell'apposita sezione del Portale del 
+federalismo fiscale. In caso di mancata pubblicazione entro il 28 ottobre, si applicano le aliquote e i regolamenti 
+vigenti nell'anno precedente.»; 
+ 
+VISTA la Risoluzione del Dipartimento delle Finanze del MEF n. 1/DF del 18 febbraio 2020 relativa al prospetto delle 
+aliquote di cui ai commi 756, 757 e 767, art. 1 della legge 160/2019 da cui emerge che, sino all’adozione del decreto 
+di cui al comma 756, la trasmissione ad opera dei comuni della delibera di approvazione delle aliquote dell’IMU deve 
+avvenire mediante semplice inserimento del testo della stessa, come stabilito, in via generale, dall’art. 13, comma 
+15, del D. L. 6 dicembre 2011, n. 201, convertito dalla legge 22 dicembre 2011, n. 214; 
+ 
+PRESO ATTO dei sopra riportati interventi effettuati dal Sindaco e dai consiglieri comunali; 
+ 
+VISTA la deliberazione del Consiglio Comunale n. 20 del 28/09/2020, con la quale è stato approvato il Regolamento 
+per l’applicazione della nuova IMU - Imposta Municipale; 
+ 
+ATTESO che, in relazione al disposto delle norme sopra richiamate, l’approvazione delle aliquote della nuova IMU 
+rientra nelle competenze del Consiglio Comunale; 
+ 
+VISTO il D.Lgs. 18 agosto 2000, n. 267, recante: «Testo unico delle leggi sull’ordinamento degli enti locali»; 
+ 
+VISTI:  
+– il vigente Statuto del Comune;  
+– il Regolamento comunale per il funzionamento degli organi collegiali;  
+– Il Regolamento di contabilità;  
+– il vigente Regolamento comunale per l’applicazione dell’imposta municipale propria;  
+ 
+ACQUISITI i pareri favorevoli in ordine alla regolarità tecnica e contabile del presente provvedimento, ai sensi 
+dell’art. 49 del D.Lgs 267/2000, facenti parte integrale e sostanziale della presente deliberazione; 
+ 
+Preso atto della effettuata registrazione integrale della presente seduta consigliare e della conservazione agli atti del 
+Comune del relativo File audio; 
+ 
+TUTTO ciò premesso e VISTO il seguente esito della votazione:  
+– Consiglieri presenti n. 10 (DIECI);  
+– voti favorevoli n. 07 (SETTE - maggioranza consigliare);  
+– voti contrari n. 03 (TRE - Consiglieri di minoranza Sigg. Pinardi Claudio, Guerreschi Oreste e Botturi Marta);  
+– astenuti n. 00 (ZERO);  
+espressi in forma palese dagli aventi diritto ed accertati, 
+ 
+DELIBERA 
+  
+1) Di considerare ed approvare la premessa narrativa quale parte integrante, formale e sostanziale della presente 
+deliberazione dando atto che la stessa si intende recepita e riportata al presente punto del dispositivo;  
+ 
+2) Di approvare, integrando la deliberazione richiamata in premessa, per l’anno 2022, nelle misure di cui al 
+prospetto che segue, le aliquote per l’applicazione dell’Imposta Municipale Propria (IMU), disciplinata dai commi 
+da 739 a 783 dell’art. 1 della legge 27 dicembre 2019, n. 160: 
+ 
+PROSPETTO RIEPILOGATIVO DELLE ALIQUOTE 
+ 
+TIPOLOGIA IMMOBILE ALIQUOTA IMU ‰ 
+Abitazione principale (escluse cat.A01, A08, A09, e relative pertinenze: C02, 
+C06, C07) esente 
+Abitazione principale di soci assegnatari di Coop. Edilizie 
+(cat.A, pertinenze: C02, C06, C07) esente 
+Abitazione principale cat.A01, A08, A09, e relative pertinenze: 
+C02, C06, C07 
+6 ‰ 
+detrazione € 200,00 
+Altri immobili (cat. A, C02, C06, C07) 10,6 ‰ 
+Fabbricati generici (cat. B, C03, C04, C05) 10,6 ‰ 
+Uffici e studi privati (cat. A10) 10,6 ‰ 
+Immobili industriali e commerciali (cat. D, tranne D05 e D10) 9,6 ‰ 
+Negozi e botteghe (cat. C01) 10,6 ‰ 
+fabbricati costruiti e destinati dall’impresa costruttrice alla vendita, finché 
+permanga tale destinazione e non siano in ogni caso locati, sono esenti 
+dall'IMU 
+Esenti 
+Aree fabbricabili 9,6 ‰ 
+Istituti di credito e assicurazioni (cat. D05) 9,6 ‰ 
+Fabbricati rurali strumentali all'attività agricola 1 ‰ 
+Aliquota per i terreni agricoli, non posseduti e condotti da imprenditori agricoli 
+professionali o coltivatori diretti 9,6 ‰ 
+ 
+3) Di dare atto che copia della presente deliberazione, ai sensi dell'art. 1, comma 767, della legge 27 dicembre 
+2019, n. 160, dovrà essere inserita nell'apposita sezione del Portale del federalismo fiscale, per la pubblicazione 
+sul sito internet del Dipartimento delle finanze del Ministero dell'economia e delle finanze; 
+ 
+4) di trasmettere copia del presente atto, per opportuna conoscenza e per i profili di rispettiva competenza, ai 
+Responsabili dei Servizi Tecnico e Finanziario affinché adottino tutti gli atti necessari e consequenziali alla 
+presente deliberazione.  
+  
+5) di dare atto che la presente deliberazione sarà pubblicata, con effetto di pubblicità legale, per quindici giorni 
+consecutivi all’Albo pretorio on line e nel sito web istituzionale del Comune di Pieve d’Olmi, accessibile al 
+pubblico;  
+  
+Successivamente,  
+  
+IL CONSIGLIO COMUNALE 
+  
+VERIFICATA la necessità e l’urgenza di dare immediata attuazione al provvedimento deliberato;  
+  
+Con votazione riportante il seguente esito:  
+– Consiglieri presenti n. 10 (DIECI);  
+– voti favorevoli n. 07 (SETTE - maggioranza consigliare);  
+– voti contrari n. 03 (TRE - Consiglieri di minoranza Sigg. Pinardi Claudio, Guerreschi Oreste e Botturi Marta);  
+– astenuti n. 00 (ZERO);  
+espressi in forma palese dagli aventi diritto ed accertati, 
+ 
+DELIBERA 
+  
+di dichiarare il presente atto immediatamente eseguibile ai sensi dell'art. 134, comma 4°, del D. Lgs. 18/08/2000, n. 
+267 e successive modifiche ed integrazioni.  
+  
+Il presente verbale viene così sottoscritto:  
+  
+ 
+ 
+ 
+Il Presidente 
+F.to dott. Attilio Paolo Zabert 
+ 
+ 
+  
+ 
+Il Segretario Comunale 
+F.to dott. Raffaele Pio Grassi  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+COMUNE DI PIEVE D’OLMI 
+Provincia di Cremona 
+  
+CONSIGLIO COMUNALE - SEDUTA DEL 28/06/2022 
+DELIBERAZIONE N. 22 
+ 
+IMPOSTA MUNICIPALE PROPRIA (IMU) - INTEGRAZIONE DETERMINAZIONE DELLE ALIQUOTE IMU PER L'ANNO 2022 
+ 
+PARERE DI REGOLARITÀ TECNICA (art. 49 del D. Lgs. 267 del 18/08/2000 e successive modifiche ed integrazioni) 
+ 
+  FAVOREVOLE Note 
+  SFAVOREVOLE Note 
+ 
+Pieve d’Olmi, lì 28/06/2022 
+ 
+ IL RESPONSABILE DEL SERVIZIO 
+F.to dott. Attilio Paolo Zabert 
+ 
+ 
+ 
+ 
+ 
+ 
+PARERE DI REGOLARITÀ CONTABILE (art. 49 del D. Lgs. 267 del 18/08/2000 e successive modifiche ed integrazioni) 
+ 
+  FAVOREVOLE Note 
+  SFAVOREVOLE Note 
+ 
+Pieve d’Olmi, lì 28/06/2022  IL RESPONSABILE DEL SERVIZIO 
+F.to dott. Attilio Paolo Zabert 
+Paolo Zabert 
+ 
+ 
+Prot. n. 2835/2022 RELAZIONE DI PUBBLICAZIONE  Reg. n. 290 
+ 
+La su estesa Deliberazione viene oggi pubblicata all’Albo Pretorio on-line sul il sito web istituzionale del Comune (Legge 
+18/06/2009, n. 69 e successive modificazioni ed integrazioni) per 15 giorni consecutivi ai sensi dell’art. 124, coma 1, del D.Lgs. 
+18 agosto 2000, n. 267 e successive modifiche ed integrazioni. 
+ 
+ 
+ 
+Pieve d’Olmi, lì 22.08.2022 
+ IL SEGRETARIO COMUNALE 
+F.to dott. Raffaele Pio Grassi 
+ 
+ 
+LA PRESENTE È COPIA CONFORME ALL’ORIGINALE CONSERVATO AGLI ATTI 
+ 
+Pieve d’Olmi, lì 22.08.2022 
+ 
+PER USO AMMINISTRATIVO 
+  
+SEGRETARIO COMUNALE 
+f.to dott. Raffaele Pio Grassi 
+ 
+ 
+ 
+CERTIFICATO DI ESECUTIVITÀ 
+ 
+Si certifica che, la presente Deliberazione Consiliare, 
+ 
+ 
+è stata dichiarata immediatamente eseguibile ai sensi dell’art. 134, comma 4, del D.Lgs. 18 agosto 2000, n. 267 e 
+successive modifiche ed integrazioni. 
+è divenuta esecutiva, ai sensi di Legge, decorsi 10 giorni dalla data di pubblicazione, ai sensi dell’art. 134, comma 3, del D.Lgs. 
+18 agosto 2000, n. 267 e successive modifiche ed integrazioni. 
+ 
+Pieve d’Olmi, lì _____/_____/_________ 
+ IL SEGRETARIO COMUNALE 
+dott. Raffaele Pio Grassi

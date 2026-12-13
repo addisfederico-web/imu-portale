@@ -1,0 +1,266 @@
+# FALOPPIO (CO) 2021 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# abitazione_principale_lusso | 6 per_mille | 1) abitazione principale classificata nelle categorie catastali A/1, A/8 e A/9 e relative pertinenze: aliquota pari al 6
+# fabbricati_rurali_strumentali | 1 per_mille | 2) fabbricati rurali ad uso strumentale tra cui i fabbricati classificati nel gruppo D10: aliquota pari al 1 per mille
+# altra_fattispecie | 2 per_mille | tale destinazione e non siano in ogni caso locati: aliquota pari al 2 per mille
+# altra_fattispecie | 7,6 per_mille | 5) fabbricati classificati nel gruppo catastale C/1 e C/3 : aliquota pari al 7,6 per mille
+# aree_fabbricabili | 8,6 per_mille | 5) fabbricati classificati nel gruppo catastale C/1 e C/3 : aliquota pari al 7,6 per mille 6) aree fabbricabili: aliquot
+# altra_fattispecie | 9,6 per_mille | 7) unità abitative, diverse dall’abitazione principale del contribuente, sfitte o comunque tenute a disposizione : aliqu
+# fabbricati_rurali_strumentali | 10,1 per_mille | 8) fabbricati classificati nel gruppo catastale D, ad eccezione della categoria D/10 e D/5: aliquota pari al 10,1 per mi
+# gruppo_d_stato | 10,6 per_mille | 9) fabbricati classificati nel gruppo catastale D/5 : aliquota pari al 10,6 per mille
+# altra_fattispecie | 9,1 per_mille | 10) fabbricati diversi da quelli di cui ai punti precedenti: aliquota pari al 9,1 per mille
+# fabbricati_rurali_strumentali | 1 per_mille | 2) fabbricati rurali ad uso strumentale tra cui i fabbricati classificati nel gruppo D/10: aliquota pari al 1 per mille
+# altra_fattispecie | 2 per_mille | destinazione e non siano in ogni caso locati: aliquota pari al 2 per mille
+# ===== testo =====
+COMUNE  DI  FALOPPIO 
+Provincia di Como 
+        COPIA 
+DELIBERAZIONE DEL CONSIGLIO COMUNALE 
+N. 14 del 30.04.2021 
+ 
+OGGETTO: CONFERMA ALIQUOTE IMU ANNO 2021           
+  
+Il 30.04.2021, alle ore 18.30 , presso il COMUNE DI FALOPPIO. 
+Previa l’osservanza delle disposizioni di legge in materia si è riunito il Consiglio Comunale 
+convocato a norma di legge in sessione ordinaria in prima convocazione  
+Risultano: 
+Componente Presente/
+Assente 
+Componente Presente/
+Assente 
+PRESTINARI GIUSEPPE P CIRILLO GIUSEPPE 
+RENATO 
+P 
+FAGETTI ROCCO P CORDA VALENTINA P 
+MAFFIA RENZO P GENTILE FRANCESCO P 
+AIANI EUGENIO A PESENTI SANDRO P 
+MARTINELLI MARIO P ENDRIZZI ANTONIO P 
+MAZZOLENI STEFANO P BLANCHEBURY 
+GRAZIANO 
+P 
+LAMPREDA PAOLO P   
+ 
+ 
+PRESENTI    12 ASSENTI     1 
+ 
+Ai sensi dell’art. 23, comma 3, dello Statuto Comunale gli Assessori Comunali esterni, BIZZANELLI IRIS e 
+SPIRIDIGLIOZZI LILIANA, partecipano alle adunanze del Consiglio Comunale, senza diritto di voto e 
+partecipano alle discussioni riguardanti il proprio assessorato. 
+Partecipa il Segretario Comunale Dr. NESSI MASSIMO, il quale provvede alla redazione del 
+presente verbale. 
+Essendo legale il numero degli intervenuti, PRESTINARI GIUSEPPE assume la presidenza e 
+dichiara aperta la seduta per la trattazione dell’oggetto sopra indicato. 
+ 
+ 2 
+Deliberazione del Consiglio Comunale n. 14 del 30.04.2021 
+OGGETTO:  CONFERMA ALIQUOTE IMU ANNO 2021           
+  
+IL CONSIGLIO COMUNALE 
+                        
+PREMESSO CHE:  
+ l’art. 1, comma 738 della legge n. 160 del 2019 dispone che l’imposta municipale 
+propria (IMU) è disciplinata dalle disposizioni di cui ai commi da 739 a 783 della 
+medesima legge; 
+ l’art. 1, comma 780 della legge n. 160 del 2019 dispone l’abrogazione a decorrere 
+dall’anno 2020, delle disposizioni concernenti l’istituzione e la disciplina dell’imposta 
+comunale unica (IUC), limitatamente alle disposizioni riguardanti la disciplina dell’IMU 
+e della TASI, fermo restando quelle riguardanti la TARI; 
+ 
+VISTI: 
+ l’art. 1 comma 169 della Legge n. 296/2006 che ha stabilito che gli Enti locali deliberano le 
+aliquote e le tariffe relative ai tributi di loro competenza entro la data fissata per 
+l’approvazione del Bilancio di Previsione e che dette deliberazioni se approvate 
+successivamente al 1° gennaio hanno comunque effetto dal 1° dell’anno di riferimento; 
+ l’art. 29 del Decreto del Consiglio dei Ministri n. 8 del 19.03.2021 che ha differito il termine 
+per la deliberazione del bilancio di previsione 2021/2023 da parte degli enti locali al 
+30.04.2021; 
+ 
+DATO ATTO che con deliberazione del Consiglio Comunale n. 7 del 20.07.2020 è stato approvato 
+il Regolamento per l’applicazione della nuova IMU; 
+ 
+CONSIDERATO CHE la legge n. 160 del 2019 dispone, all’articolo 1: 
+ al comma 748, che l'aliquota di base per l'abitazione principale classificata nelle 
+categorie catastali A/1, A/8 e A/9 e per le relative pertinenze è pari allo 0,5 per cento e 
+il Comune, con deliberazione del consiglio comunale, può aumentarla di 0,1 punti 
+percentuali o diminuirla fino all'azzeramento; 
+ al comma 749, che all’unità immobiliare adibita ad abitazione principale classificata 
+nelle categorie catastali A/1, A/8 e A/9 e alle relative pertinenze, si detraggono, fino a 
+concorrenza del suo ammontare, Euro 200,00 rapportati al periodo dell’anno durante il 
+quale si protrae tale destinazione; 
+ al comma 750, che l'aliquota di base per i fabbricati rurali ad uso strumentale di cui 
+all'articolo 9, comma 3-bis, del decreto legge n. 557 del 1993, è pari allo 0,1 per cento 
+e i comuni possono solo ridurla fino all'azzeramento;  
+ al comma 751, che fino all'anno 2021, l'aliquota di base per i fabbricati costruiti e 
+destinati dall'impresa costruttrice alla vendita, fintanto che permanga tale destinazione 
+e non siano in ogni caso locati, è pari allo 0,1 per cento; i comuni possono aumentarla 
+fino allo 0,25 per cento o diminuirla fino all'azzeramento; 
+ al comma 752, che l’'aliquota di base per i terreni agricoli è pari allo 0,76 per cento e i 
+comuni, con deliberazione del consiglio comunale, possono aumentarla sino all'1,06 
+per cento o diminuirla fino all'azzeramento; 
+ al comma 753, che per gli immobili ad uso produttivo classificati nel gruppo catastale D 
+l'aliquota di base è pari allo 0,86 per cento, di cui la quota pari allo 0,76 per cento è 
+riservata allo Stato, e i comuni, con deliberazione del consiglio comunale, possono 
+aumentarla sino all'1,06 per cento o diminuirla fino al 0,76 per cento; 
+ 
+ 3 
+ al comma 754, che per gli immobili diversi dall'abitazione principale e diversi da quelli 
+di cui ai commi da 750 a 753, l'aliquota di base è pari allo 0,86 per cento e i comuni, 
+con deliberazione del consiglio comunale, possono aumentarla sino all'1,06 per cento 
+o diminuirla fino all'azzeramento. 
+ 
+VISTO: 
+ il comma 756 della legge n. 160 del 2019 che prevede a decorrere dall’anno 2021 la 
+possibilità per il Comune di diversificare le aliquote esclusivamente con riferimento alle 
+fattispecie individuate con decreto del Ministro dell'economia e delle finanze, che dovrà 
+essere adottato entro il 29 giugno 2020; 
+ il comma 757 della legge n. 160 del 2019 che prevede che la delibera di approvazione 
+delle aliquote deve essere redatta accedendo all'applicazione disponibile nel Portale 
+del federalismo fiscale che consente, previa selezione delle fattispecie di interesse del 
+Comune tra quelle individuate con il decreto di cui al comma 756, di elaborare il 
+prospetto delle aliquote che forma parte integrante della delibera stessa e in assenza 
+del quale la delibera è priva di efficacia; 
+ che il Dipartimento delle finanze, con risoluzione n. 1/DF del 18 febbraio 2020, ha 
+precisato che la limitazione della potestà di diversificazione delle aliquote alle sole 
+fattispecie che saranno individuate dal decreto ministeriale di cui al citato comma 756 
+decorre solo dall’anno 2021 e in ogni caso solo in seguito all’adozione del decreto 
+stesso vigerà l’obbligo di redigere la delibera di approvazione delle aliquote dell’IMU 
+previa elaborazione, tramite un’apposita applicazione del Portale del federalismo 
+fiscale, del prospetto che ne formerà parte integrante; pertanto, ad avviso del 
+Dipartimento delle finanze, la disposizione che sancisce l’inidoneità della delibera priva 
+del prospetto a produrre effetti non si può che riferire al momento in cui il modello di 
+prospetto verrà reso disponibile in esito all’approvazione del decreto di cui al citato 
+comma 756. 
+ 
+DATO ATTO che il decreto di cui al comma 756, dell’art.1, della L. 160/2019 non risulta 
+ancora adottato; 
+ 
+RICHIAMATA la delibera di Consiglio Comunale n. 8 del 20/07/2020 con la quale sono state 
+approvate le aliquote IMU per l’anno 2020, e più precisamente: 
+1) abitazione principale classificata nelle categorie catastali A/1, A/8 e A/9 e relative 
+pertinenze: aliquota pari al 6 per mille; 
+2) fabbricati rurali ad uso strumentale tra cui i fabbricati classificati nel gruppo D10: aliquota 
+pari al 1 per mille; 
+3) fabbricati costruiti e destinati dall'impresa costruttrice alla vendita, fintanto che permanga 
+tale destinazione e non siano in ogni caso locati: aliquota pari al 2 per mille; 
+4) unità abitative locate ai Servizi Sociali a favore di utenti dei servizi stessi ai sensi dell’art. 
+5, comma 1, della legge 431/98 : aliquota pari al 6,6 per mille; 
+5) fabbricati classificati nel gruppo catastale C/1 e C/3 : aliquota pari al 7,6 per mille; 
+6) aree fabbricabili: aliquota pari al 8,6 per mille; 
+7) unità abitative, diverse dall’abitazione principale del contribuente, sfitte o comunque 
+tenute a disposizione : aliquota pari al 9,6 per mille; 
+8) fabbricati classificati nel gruppo catastale D, ad eccezione della categoria D/10 e D/5: 
+aliquota pari al 10,1 per mille; 
+9) fabbricati classificati nel gruppo catastale D/5 : aliquota pari al 10,6 per mille; 
+ 
+ 4 
+10) fabbricati diversi da quelli di cui ai punti precedenti: aliquota pari al 9,1 per mille; 
+ 
+DATO ATTO CHE il Comune di Faloppio è considerato comune montano ai sensi dell’Allegato 
+alla Circolare n.9 del 14 giugno 1993 e pertanto i terreni agricoli sono esenti IMU; 
+ 
+RITENUTO di confermare per l’anno 2021 le medesime aliquote deliberate per l’anno 2020; 
+ 
+RITENUTO altresì di confermare le detrazioni da applicare all’IMU anno 2021 come stabilite 
+dall’art. 1, comma 749 della L. 160/2019; 
+ 
+VISTO l’allegato parere di regolarità tecnica espresso dal Responsabile del Servizio Tributi, ai 
+sensi dell’art. 49, comma 1, del D.lgs. n. 267 del 2000; 
+ 
+VISTO l'allegato parere di regolarità contabile espresso dal Segretario dell’Unione dei Comuni 
+Lombarda Terre di Frontiera, in veste di Responsabile del Servizio Finanziario facente 
+funzioni, ai sensi dell’art. 49, comma 1, del D.lgs. n. 267 del 2000; 
+ 
+Con n. 8 voti favorevoli e nessuno contrario, essendo 12 i presenti dei quali 8 votanti e 4 astenuti 
+(Pesenti, Gentile, Endrizzi, Blanchebury) 
+ 
+D E L I B E R A 
+ 
+A) di richiamare la premessa narrativa;  
+ 
+B) di approvare le seguenti aliquote IMU per l’anno 2021: 
+ 
+1) abitazione principale classificata nelle categorie catastali A/1, A/8 e A/9 e relative pertinenze: 
+aliquota pari al 6 per mille; 
+2) fabbricati rurali ad uso strumentale tra cui i fabbricati classificati nel gruppo D/10: aliquota 
+pari al 1 per mille; 
+3) fabbricati costruiti e destinati dall'impresa costruttrice alla vendita, fintanto che permanga tale 
+destinazione e non siano in ogni caso locati: aliquota pari al 2 per mille; 
+4) unità abitative locate ai Servizi Sociali a favore di utenti dei servizi stessi ai sensi dell’art. 5, 
+comma 1, della legge 431/98 : aliquota pari al 6,6 per mille; 
+5) fabbricati classificati nel gruppo catastale C/1 e C/3 : aliquota pari al 7,6 per mille; 
+6) aree fabbricabili: aliquota pari al 8,6 per mille; 
+7) unità abitative, diverse dall’abitazione principale del contribuente, sfitte o comunque tenute a 
+disposizione : aliquota pari al 9,6 per mille; 
+8) fabbricati classificati nel gruppo catastale D, ad eccezione della categoria D/10 e D/5: aliquota 
+pari al 10,1 per mille; 
+9) fabbricati classificati nel gruppo catastale D/5 : aliquota pari al 10,6 per mille; 
+10) fabbricati diversi da quelli di cui ai punti precedenti: aliquota pari al 9,1 per mille; 
+ 
+C) di confermare per l’anno 2021 le detrazioni da applicare all’IMU come stabilite dall’art. 1, 
+comma 749 della L. 160/2019; 
+ 
+D) di dare atto che la presente deliberazione entra in vigore, ai sensi dell'art. 1, comma 169, 
+della legge n. 296 del 2006, il 1° gennaio 2021;  
+ 
+E) di dare atto che ai sensi dell’art. 1, comma 767 della legge n. 160 del 2019, la presente 
+deliberazione sarà efficace a seguito dell’avvenuta pubblicazione sul sito internet del 
+ 
+ 5 
+Dipartimento delle Finanze del Ministero dell'Economia e delle Finanze e che ai fini della 
+pubblicazione il Comune è tenuto a inserire la delibera entro il termine perentorio del 14 
+ottobre 2021, nell'apposita sezione del Portale del federalismo fiscale e che in caso di 
+mancata pubblicazione entro il 28 ottobre 2021, si applicano le aliquote e i regolamenti vigenti 
+nell'anno precedente;  
+ 
+F) di dichiarare, a seguito di votazione separata avente il seguente esito: 8 voti favorevoli e 
+nessuno contrario, essendo 12 i presenti dei quali 8 votanti e 4 astenuti (Pensenti, Gentile, 
+Endrizzi, Blanchebury) la presente deliberazione immediatamente eseguibile ai sensi dell’art. 134, 
+comma 4, del D.Lgs. 18 agosto 2000, n. 267, per la seguente motivazione. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 6 
+    Letto, approvato e sottoscritto. 
+ 
+ 
+IL PRESIDENTE IL CONSIGLIERE ANZIANO IL SEGRETARIO COMUNALE 
+F.to PRESTINARI GIUSEPPE F.to FAGETTI ROCCO F.to NESSI MASSIMO 
+ 
+ 
+CERTIFICATO DI PUBBLICAZIONE 
+  
+             Il sottoscritto Segretario certifica che la presente deliberazione viene pubblicata all'Albo Pretorio di questo 
+Comune dal 11.05.2021 e vi rimarrà affissa fino al giorno  26.05.2021. 
+ 
+ 
+Lì, 11.05.2021   IL SEGRETARIO COMUNALE 
+    F.to NESSI MASSIMO 
+ 
+ 
+  
+  
+Copia conforme all'originale, in carta libera, ad uso amministrativo. 
+  
+Addì 06.05.2021   IL SEGRETARIO COMUNALE 
+    DOTT. MASSIMO NESSI 
+  
+  
+  
+ 
+ 
+CERTIFICATO DI ESECUTIVITA' 
+ 
+La presente deliberazione è divenuta esecutiva il  30.04.2021 
+ 
+ [ X]   perchè dichiarata immediatamente esecutiva ex art. 134  c. 4 D. L.vo 267/2000; 
+[  ]     decorso il termine di cui all’art.134, comma 3, del D. L.vo  267/2000 senza che siano stati sollevati rilievi. 
+ 
+ 
+Lì,  
+  IL SEGRETARIO COMUNALE 
+    F.to NESSI MASSIMO

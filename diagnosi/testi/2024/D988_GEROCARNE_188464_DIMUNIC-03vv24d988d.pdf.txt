@@ -1,0 +1,353 @@
+# GEROCARNE (VV) 2024 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# abitazione_principale_lusso | 0,6 percentuale | Abitazione principale e relative pertinenze (solo categorie A/1, A/8 e AA/9) 0,6%
+# aree_fabbricabili | 1,06 percentuale | Terreni agricoli ESENTI Aree fabbricabili 1,06%
+# aree_fabbricabili | 1,06 percentuale | Aree fabbricabili 1,06% Abitazioni tenute a disposizione 1,06%
+# altri_fabbricati | 1,06 percentuale | Abitazioni tenute a disposizione 1,06% Altri immobili 1,06%
+# fabbricati_rurali_strumentali | 0,1 percentuale | Altri immobili 1,06% Fabbricati rurali ad uso strumentale 0,1%
+# altra_fattispecie | 0,1 percentuale | fintanto che permanga tale destinazione e siano stati locati 0,1%
+# altri_fabbricati | 1,06 percentuale | Per gli immobili diversi dall’abitazione principale e diversi da quelli sopra indicati 1,06%
+# ===== testo =====
+Pag. 1 a 7 
+ 
+ 
+COMUNE DI GEROCARNE  
+89831 (Provincia di Vibo Valentia) 
+  
+Piazza Papa Giovanni Paolo II n.3 - Tel. n 0963/356100 Fax n. 0963/356487 
+__________________________________________ 
+ 
+DELIBERAZIONE DEL CONSIGLIO COMUNALE 
+COPIA 
+   
+N.ro 7 
+del 05/04/2024 
+Oggetto: Approvazione aliquote e detrazione I.M.U. per l’anno 2024 – (L.27 dicembre 2019 
+n.160). 
+                         
+L’anno 2024, il giorno cinque del mese di aprile, alle ore 18:03 nella sala Consiliare si è riunito il Consiglio 
+Comunale, convocato con avvisi scritti spediti nei modi e termini di legge, in sessione ordinaria di seconda 
+convocazione ed in pubblica adunanza. 
+ 
+   Risultano presenti e assenti i seguenti Consiglieri: 
+ 
+N° Cognome e Nome Qualifica Presente Assente 
+1 Pasquale Vivona Sindaco X  
+2 Matteo D’Elia Consigliere X  
+3 Marco D’Elia Consigliere X  
+4 Antonio Caglioti Consigliere X  
+5 Alessio Macrì Consigliere X  
+6 Giuseppe Valensise Consigliere  X 
+7 Antonio La Rocca Consigliere X  
+8 Alessandro Catania Consigliere X  
+9 Luigi Crispo Consigliere X  
+10 Paolo Fatiga Consigliere X  
+11 Giglio Guida Consigliere  X 
+TOTALE 9 2 
+ 
+Partecipa alla seduta in video conferenza con funzioni di verbalizzante il Segretario Comunale Dott. Luciano 
+Pittelli.  
+Assume la Presidenza il Consigliere Comunale Marco D’Elia il quale, constato il numero legale degli 
+intervenuti, dichiara aperta la seduta.  
+IL CONSIGLIO COMUNALE 
+ 
+VISTA la legge 27 dicembre 2019, n. 160, che all’articolo 1, per quanto di specifico interesse, dispone: 
+ al comma 748 che “… L'aliquota di base per l'abitazione principale classificata nelle categorie 
+catastali A/1, A/8 e A/9 e per le relative pertinenze è pari allo 0,5 per cento e il comune, con 
+deliberazione del consiglio comunale, può aumentarla di 0,1 punti percentuali o diminuirla fino 
+all'azzeramento ...”; 
+ al comma 749 che “… Dall'imposta dovuta per l'unità immobiliare adibita ad abitazione principale 
+del soggetto passivo e classificata nelle categorie catastali A/1, A/8 e A/9 nonché per le relative 
+pertinenze si detraggono, fino a concorrenza del suo ammontare, euro 200,00 rapportati al periodo 
+dell'anno durante il quale si protrae tale destinazione;  
+se l'unità immobiliare è adibita ad abitazione principale da più soggetti passivi, la detrazione spetta 
+a ciascuno di essi proporzionalmente alla quota per la quale la destinazione medesima si verifica. La  
+Pag. 2 a 7 
+ 
+ 
+suddetta detrazione si applica agli alloggi regolarmente assegnati dagli istituti autonomi per le case 
+popolari (IACP) o dagli enti di edilizia residenziale pubblica, comunque denominati, aventi le stesse 
+finalità degli IACP, istituiti in attuazione dell'articolo 93 del decreto del Presidente della Repubblica 
+24 luglio 1977, n. 616 …” 
+ al comma 750, che “… L'aliquota di base per i fabbricati rurali ad uso strumentale di cui all'articolo 
+9, comma 3-bis, del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla 
+legge 26 febbraio 1994, n. 133, è pari allo 0,1 per cento e i comuni possono solo ridurla fino 
+all'azzeramento …”; 
+ al comma 751, che “… Fino all'anno 2021, l'aliquota di base per i fabbricati costruiti e destinati 
+dall'impresa costruttrice alla vendita, fintanto che permanga tale destinazione e non siano in ogni 
+caso locati, è pari allo 0,1 per cento. I comuni possono aumentarla fino allo 0,25 per cento o 
+diminuirla fino all'azzeramento. A decorrere dal 1° gennaio 2022, i fabbricati costruiti e destinati 
+dall'impresa costruttrice alla vendita, finché permanga tale destinazione e non siano in ogni caso 
+locati, sono esenti dall'IMU …”.; 
+ al comma 752, che “… L'aliquota di base per i terreni agricoli è pari allo 0,76 per cento e i comuni, 
+con deliberazione del consiglio comunale, possono aumentarla sino all'1,06 per cento o diminuirla 
+fino all'azzeramento ...”; 
+ al comma 753, che “… Per gli immobili ad uso produttivo classificati nel gruppo catastale D 
+l'aliquota di base è pari allo 0,86 per cento, di cui la quota pari allo 0,76 per cento è riservata allo 
+Stato, e i comuni, con deliberazione del consiglio comunale, possono aumentarla sino all'1,06 per 
+cento o diminuirla fino al limite dello 0,76 per cento ...”; 
+ al comma 754, che “… Per gli immobili diversi dall'abitazione principale e diversi da quelli di cui ai 
+commi da 750 a 753, l'aliquota di base è pari allo 0,86 per cento e i comuni, con deliberazione del 
+consiglio comunale, possono aumentarla sino all'1,06 per cento o diminuirla fino 
+all'azzeramento…”; 
+ al comma 759, lett. g bis) che sono esenti, dal 1° gennaio 2023, per il periodo dell'anno durante il 
+quale sussistono le condizioni prescritte, tra gli altri, “… gli immobili non utilizzabili né disponibili, 
+per i quali sia stata presentata denuncia all'autorità giudiziaria in relazione ai reati di cui agli 
+articoli 614, secondo comma, o 633 del Codice penale o per la cui occupazione abusiva sia stata 
+presentata denuncia o iniziata azione giudiziaria penale. Il soggetto passivo comunica al comune 
+interessato, secondo modalità telematiche stabilite con decreto del Ministro dell'economia e delle 
+finanze, da emanare entro sessanta giorni dalla data di entrata in vigore della presente disposizione, 
+sentita la Conferenza Stato-città ed autonomie locali, il possesso dei requisiti che danno diritto 
+all'esenzione. Analoga comunicazione deve essere trasmessa allorché cessa il diritto all'esenzione 
+…”; 
+ 
+ 
+Pag. 3 a 7 
+ 
+ 
+VISTO altresì l’art. 1, comma 744, della L. n. 160/2019 a mente del quale “… È riservato allo Stato il 
+gettito dell'IMU derivante dagli immobili ad uso produttivo classificati nel gruppo catastale D, calcolato ad 
+aliquota dello 0,76 per cento; tale riserva non si applica agli immobili ad uso produttivo classificati nel 
+gruppo catastale D posseduti dai comuni e che insistono sul rispettivo territorio.  
+Le attività di accertamento e riscossione relative agli immobili ad uso produttivo classificati nel gruppo 
+catastale D sono svolte dai comuni, ai quali spettano le maggiori somme derivanti dallo svolgimento delle 
+suddette attività a titolo di imposta, interessi e sanzioni …”; 
+VISTI, inoltre: 
+ l’art. 1, comma 169, della Legge n. 296/2006 (Finanziaria 2007) per cui “… Gli enti locali 
+deliberano le tariffe e le aliquote relative ai tributi di loro competenza entro la data fissata da norme 
+statali per la deliberazione del bilancio di previsione. Dette deliberazioni, anche se approvate 
+successivamente all'inizio dell'esercizio purché entro il termine innanzi indicato, hanno effetto dal 1° 
+gennaio dell'anno di riferimento. In caso di mancata approvazione entro il suddetto termine, le 
+tariffe e le aliquote si intendono prorogate di anno in anno …”; 
+ l’art. 53, comma 16 della Legge 23 dicembre 2000, n. 388 a mente del quale “…Il termine per 
+deliberare le aliquote e le tariffe dei tributi locali, compresa l'aliquota dell'addizionale comunale 
+all'IRPEF di cui all'articolo 1, comma 3, del decreto legislativo 28 settembre 1998, n. 360, recante 
+istituzione di una addizionale comunale all'IRPEF, e successive modificazioni, e le tariffe dei servizi 
+pubblici locali, nonché per approvare i regolamenti relativi alle entrate degli enti locali, è stabilito 
+entro la data fissata da norme statali per la deliberazione del bilancio di previsione. I regolamenti 
+sulle entrate, anche se approvati successivamente all'inizio dell'esercizio purché entro il termine di 
+cui sopra, hanno effetto dal 1° gennaio dell'anno di riferimento del bilancio di previsione…”; 
+ l’art. 172, comma 1, lett. C) del D.Lgs. n. 267 del 18 agosto 2000, il quale prevede che al bilancio di 
+previsione sono allegati tra i differenti documenti, anche “… le deliberazioni con le quali sono 
+determinati, per l'esercizio successivo, le tariffe, le aliquote d'imposta e le eventuali maggiori 
+detrazioni, le variazioni dei limiti di reddito per i tributi locali (…) …”; 
+Considerati, 
+ l’art. 52 del D.Lgs. 15 dicembre 1997, n. 446; 
+ l’art. 1, dal comma 161 al comma 169, compresi, della Legge 27 dicembre 2006, n. 296 (Finanziaria 
+2007); 
+VISTO il regolamento comunale per la disciplina della nuova IMU; 
+Richiamata la Delibera di Giunta Comunale n°39 del 20/03/2024 ad oggetto: Aliquote e detrazione I.M.U. 
+per l’anno 2024 – (L.27 dicembre 2019 n.160); 
+ 
+ 
+ 
+ 
+Pag. 4 a 7 
+ 
+ 
+ 
+Ritenuto che si ritiene opportuno modificare le aliquote per come di seguito indicate: 
+TIPOLOGIA Aliquota/detrazione 
+Abitazione principale e relative pertinenze (solo categorie A/1, A/8 e AA/9) 0,6% 
+Unità immobiliari ad uso produttivo appartenenti al gruppo catastale D (di 
+cui la quota pari allo 0,76% è riservata allo Stato) 1,06% 
+Terreni agricoli ESENTI 
+Aree fabbricabili 1,06% 
+Abitazioni tenute a disposizione 1,06% 
+Altri immobili 1,06% 
+Fabbricati rurali ad uso strumentale 0,1% 
+Fabbricati costruiti e destinati dall’impresa costruttrice alla vendita, 
+fintanto che permanga tale destinazione e non siano in ogni caso locati ESENTI 
+Fabbricati costruiti e destinati dall’impresa costruttrice alla vendita, 
+fintanto che permanga tale destinazione e siano stati locati 0,1% 
+Per gli immobili diversi dall’abitazione principale e diversi da quelli sopra 
+indicati 1,06% 
+Detrazione per abitazione principale € 200,00 
+ 
+VISTI i pareri favorevoli di regolarità tecnica e contabile espressi ai sensi dell’art. 49 del D.lgs. 
+267/18.8.2000; 
+Vista la nota del Ministero dell’economia e delle finanze Prot. n. 4033 in data 28 febbraio 2014 che fornisce 
+le indicazioni operative circa la procedura di trasmissione telematica mediante il Portale del federalismo 
+fiscale www.portalefederalismofiscale.gov.it; 
+ 
+IL CONSIGLIO COMUNALE 
+Con N° 9 voti favorevoli, N° 0 voti contrari, espressi nelle forme previste dallo Statuto dai N° 9 Consiglieri 
+presenti e votanti. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Pag. 5 a 7 
+ 
+ 
+DELIBERA 
+1. di modificare, per l’anno 2024, le seguenti aliquote e le detrazioni ai fini IMU: 
+TIPOLOGIA Aliquota/detrazione 
+Abitazione principale e relative pertinenze (solo categorie A/1, A/8 e 
+AA/9) 0,6% 
+Unità immobiliari ad uso produttivo appartenenti al gruppo catastale 
+D (di cui la quota pari allo 0,76% è riservata allo Stato) 1,06% 
+Terreni agricoli ESENTI 
+Aree fabbricabili 1,06% 
+Abitazioni tenute a disposizione 1,06% 
+Altri immobili 1,06% 
+Fabbricati rurali ad uso strumentale 0,1% 
+Fabbricati costruiti e destinati dall’impresa costruttrice alla vendita, 
+fintanto che permanga tale destinazione e non siano in ogni caso locati ESENTI 
+Fabbricati costruiti e destinati dall’impresa costruttrice alla vendita, 
+fintanto che permanga tale destinazione e siano stati locati 0,1% 
+Per gli immobili diversi dall’abitazione principale e diversi da quelli 
+sopra indicati 1,06% 
+Detrazione per abitazione principale € 200,00 
+ 
+2. di stabilire, nella misura di € 200,00 la detrazione per l’abitazione principale classificata nelle 
+categorie catastali A/1, A/8 e A/9 e relative pertinenze nei limiti di legge, dando atto che la stessa si 
+applica altresì agli alloggi regolarmente assegnati dagli Istituti Autonomi per le Case Popolari o dagli 
+enti di edilizia residenziale pubblica, comunque denominati, aventi le stesse finalità degli IACP 
+(istituiti in attuazione dell’art. 93 del D.P.R. 24 luglio 1977, n. 616); 
+3. di trasmettere il presente provvedimento al Responsabile dell’Ufficio Finanziario affinché  provveda 
+alla trasmissione per via telematica, mediante inserimento della presente deliberazione nell'apposita 
+sezione del Portale del federalismo fiscale, per la successiva pubblicazione sul sito internet del 
+Dipartimento delle finanze del Ministero dell'economia, come previsto dall’art. 1, comma 767, della 
+Legge 27 dicembre 2019, n. 160 nelle forme di cui al Decreto 20 luglio 2021 del Ministero 
+dell’Economia e delle Finanze rubricato “Approvazione delle specifiche tecniche del formato 
+elettronico per l’invio telematico delle delibere regolamentari e tariffarie relative alle entrate dei 
+comuni, delle province e delle città metropolitane” (GU Serie Generale n. 195 del 16-08-2021); 
+Successivamente,  
+- IL CONSIGLIO COMUNALE 
+ 
+CON voti favorevoli 9 Contrari 0 Astenuti 0 espressi in forma palese; 
+- D E L I B E R A 
+ 
+di dichiarare il presente atto immediatamente eseguibile ai sensi e per gli effetti dell'art. 134, 4° comma, del 
+TUEL approvato con D. Lgs. 18 agosto 2000, N. 267. 
+Pag. 6 a 7 
+ 
+ 
+ 
+ 
+ 
+ 
+COMUNE DI GEROCARNE 
+89831 ( Provincia di Vibo Valentia ) 
+   Piazza Papa Giovanni Paolo II n. 3 - Tel. N. 0963/356100 Fax n. 0963/356487- 
+________________________ 
+ 
+ 
+ 
+ 
+ 
+ 
+PARERI 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DELIBERAZIONE DEL CONSIGLIO COMUNALE 
+N.ro 7 
+Del 05/04/2024 
+Oggetto:   Approvazione aliquote e detrazione I.M.U. per l’anno 2024 – (L.27 dicembre 
+2019 n.160). 
+ 
+ 
+Art.49 del Decreto Legislativo 18/08/2000, n°267 
+ 
+ 
+ 
+In ordine alla regolarità tecnica, si esprime voto favorevole sulla proposta di Deliberazione di cui all’oggetto 
+ 
+Il Responsabile di Servizio 
+ Ing. Fausto Contartese 
+Firma autografa sostituita a mezzo stampa 
+ai sensi dell'art. 3 comma 2 del D.L. 39/93 
+ 
+ 
+ 
+In ordine di regolarità tecnica contabile, si esprime parere favorevole sulla proposta di Deliberazione di cui 
+all’oggetto. 
+ 
+Il Responsabile di Servizio 
+Dott.ssa Valeria Battaglia 
+Firma autografa sostituita a mezzo stampa 
+ai sensi dell'art. 3 comma 2 del D.L. 39/93 
+ 
+Pag. 7 a 7 
+ 
+ 
+ 
+Il presente verbale viene così sottoscritto: 
+ 
+ 
+ 
+Il Presidente del Consiglio Comunale                                        Il Segretario Comunale 
+ 
+F.to Dott. Marco D’Elia                                                              F.to Dott. Luciano Pittelli 
+Firma autografa sostituita a mezzo stampa                                                                  Firma autografa sostituita a mezzo stampa 
+ai sensi dell'art. 3 comma 2 del D.L. 39/93                                                                    ai sensi dell'art. 3 comma 2 del D.L. 39/93 
+ 
+ 
+ 
+Pubblicazione 
+ 
+Si certifica che questa Deliberazione, ai sensi dell’art. 124, 1° comma del D.Lgs.vo n°267/2000, è stata 
+pubblicata all’albo pretorio on line il giorno ___________________ al n°______________ registro delle 
+pubblicazioni e vi rimarrà pubblicata per 15 giorni consecutivi. 
+ 
+                                                                                                                    L’Addetto All’albo 
+                                                                                                                     F.to   Lopresti Maria Domenica  
+Firma autografa sostituita a mezzo stampa 
+ai sensi dell'art. 3 comma 2 del D.L. 39/93                                                                     
+     
+ 
+ 
+Certificato di esecutività 
+ 
+Si attesta che la presente Deliberazione è divenuta esecutiva il giorno 
+ 
+Decorsi 10 giorni dalla pubblicazione. 
+ 
+ 
+Perché dichiarata immediatamente eseguibile, ai sensi dell’art. 134, 4° comma del D.Lgs.N° 267/2000. 
+ 
+Addì_______________________ 
+ 
+Il Segretario Comunale 
+F.to Dott. Luciano Pittelli  
+Firma autografa sostituita a mezzo stampa 
+ai sensi dell'art. 3 comma 2 del D.L. 39/93                                                                     
+     
+ 
+ 
+E’ copia conforme all’originale da servire per uso Amministrativo. 
+ 
+Dalla Residenza Comunale, lì _____________________________ 
+Il Segretario Comunale 
+F.to Dott. Luciano Pittelli  
+Firma autografa sostituita a mezzo stampa 
+ai sensi dell'art. 3 comma 2 del D.L. 39/93                               
+ 
+                                                                   
+ 
+X

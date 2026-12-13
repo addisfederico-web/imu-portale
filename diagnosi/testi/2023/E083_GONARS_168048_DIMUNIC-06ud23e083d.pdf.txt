@@ -1,0 +1,339 @@
+# GONARS (UD) 2023 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 0,53 percentuale | pertinenze Aliquota 0,53%
+# altra_fattispecie | 0,89 percentuale | all’art. 4 della L.R. 17/2022 Aliquota 0,89%
+# altra_fattispecie | 0,89 percentuale | comma 2 della L.R. 17/2022 Aliquota 0,89%
+# altra_fattispecie | 0,10 percentuale | n. 557 Aliquota 0,10%
+# terreni_agricoli | 0,76 percentuale | Aliquota 0,10% L.R. 17/2022 art. 9 c. 5 Terreni agricoli Aliquota 0,76%
+# terreni_agricoli | 0,89 percentuale | L.R. 17/2022 art. 9 c. 5 Terreni agricoli Aliquota 0,76% L.R. 17/2022 art. 9 c. 6 Aree edificabili Aliquota 0,89%
+# altra_fattispecie | 0,89 percentuale | L.R. 17/2022 art. 9 c. 7 Fabbricati strumentali all’attività economica Aliquota 0,89%
+# altra_fattispecie | 0,89 percentuale | L.R. 17/2022 art. 9 c. 8 Immobili diversi da quelli di cui ai commi da 1 a 7 Aliquota 0,89%
+# ===== testo =====
+Comune di Gonars – Deliberazione n. 7   del  14/03/2023 1 
+ 
+ 
+ 
+COMUNE DI GONARS 
+ 
+PROVINCIA DI UDINE 
+ 
+ 
+__________ 
+ 
+VERBALE DI DELIBERAZIONE DEL CONSIGLIO COMUNALE 
+__________ 
+ 
+COPIA  
+ANNO 2023 
+N. 7 del Reg. Delibere  
+ 
+OGGETTO: APPROVAZIONE ALIQUOTE DELL’IMPOSTA LOCALE IMMOBILIARE 
+AUTONOMA (ILIA) ANNO 2023.  
+ 
+L'anno 2023, il giorno 14 del mese di marzo alle ore 18:30 nella sala consigliare si è riunito il 
+Consiglio Comunale in seduta ordinaria, a seguito di convocazione disposta con invito e relativo 
+ordine del giorno notificato ai singoli consiglieri il giorno 07/03/2023. 
+Seduta pubblica di prima convocazione. 
+Fatto l'appello nominale risultano: 
+ 
+  Presente/Assente 
+Boemo Ivan Diego Componente del Consiglio Presente 
+Stradolini Maria Cristina Consigliere Assente 
+Savolet Daniela Consigliere Presente 
+Savorgnan Davide Consigliere Presente 
+Fava Pasqualino Consigliere Presente on line 
+Budai Franco Consigliere Presente 
+Martelossi Irene Consigliere Presente 
+Pannì Caterina Consigliere Presente 
+Orsaria Emanuele Consigliere Presente 
+Baggio Mattia Consigliere Presente 
+Drigo Beatrice Consigliere Presente 
+Cignola Ivan Consigliere Presente 
+Bonini Mara Consigliere Assente 
+Tondon Isabella Consigliere Presente 
+Filippo Giacomo Consigliere Presente 
+Dose Alberto Consigliere Assente 
+Araboni Serena Consigliere Presente 
+ 
+Assiste il Vice Segretario comunale dott.ssa Elisa Zuccallo  
+ 
+Constatato il numero degli intervenuti, assume la presidenza il sig. Ivan Diego Boemo nella sua 
+qualità di Sindaco ed espone l’oggetto iscritto all'ordine del giorno e su questo il Consiglio 
+Comunale adotta la seguente deliberazione: 
+  
+ 
+ 
+ Comune di Gonars – Deliberazione n. 7   del  14/03/2023 2 
+Approvazione aliquote dell’Imposta Locale Immobiliare Autonoma (ILIA) anno 2023.  
+ 
+PROPOSTA DELIBERAZIONE DI CONSIGLIO COMUNALE  
+PRESENTATA DALLA GIUNTA COMUNALE 
+ 
+Preso atto che l’articolo 51, comma 4, lettera b -bis), dello Statuto speciale della Regione autonoma 
+Friuli Venezia Giulia, come modificato nel 2019 a seguito dell’accordo Stato – Regione FVG del 25 
+febbraio 2019, prevede la possibilità per la Regione di “disciplinare i tributi locali comunali di natura 
+immobiliare istituiti con legge statale, anche in deroga alla medesima legge, definendone le modalità di 
+riscossione e consentire gli enti locali di modificare le aliquote e di introdurre esenzioni, detrazioni e 
+deduzioni”;  
+Richiamata la Legge Regionale 14 novembre 2022, n.17, avente ad oggetto “Istituzione dell’imposta 
+locale immobiliare autonoma (ILIA)”, che sostituisce nel territorio regionale, a decorrere dall’1° 
+gennaio 2023, l’imposta municipale propria (IMU) di cui all’articolo 1, comma 738, della legge 27 
+dicembre 2019, n. 160;  
+Dato atto che la disciplina regionale ha, in parte, novato la disciplina dell’IMU e, in parte, rinviato alla 
+normativa statale; 
+Visto l’art.19, della L.R. 17/2022 il quale stabilisce che “Per quanto attiene al versamento, alla 
+riscossione, all'accertamento, alle sanzioni, al contenzioso, agli istituti deflattivi del contenzioso e ad 
+ogni ulteriore modalità di gestione e applicazione dell'imposta, si rinvia alle disposizioni statali vigenti 
+in materia di IMU in quanto compatibili.”; 
+Viste, altresì, tutte le disposizioni del D. Lgs. 504/1992, dell’art. 1, commi 161-169, della L. 296/2006 
+e della L. 160/2019 direttamente o indirettamente richiamate dalla Legge Regionale 14 novembre 
+2022, n.17; 
+Visto l’art.9 della legge regionale istitutiva dell’ILIA che prevede una articolazione delle aliquote in 
+sette fattispecie immobiliari a cui si aggiunge un’ottava di carattere residuale;  
+Dato atto che le aliquote da applicare nel 2023, con la nuova Imposta Locale sugli immobili, dovranno 
+assicurare il medesimo gettito dell’IMU 2022 al fine di garantire gli equilibri di bilancio; 
+Visto l’art. 53, comma 16, legge 23 dicembre 2000, n. 388, come modificato dall’art.27, comma 8, 
+della legge 28 dicembre 2001, n. 448, il quale prevede che: “Il termine per deliberare le aliquote e le 
+tariffe dei tributi locali, compresa l'aliquota dell'addizionale comunale all'IRPEF di cui all'articolo 1, 
+comma 3, del decreto legislativo 28 settembre 1998, n. 360, recante istituzione di una addizionale 
+comunale all'IRPEF, e successive modificazioni, e le tariffe dei servizi pubblici locali, nonché per 
+approvare i regolamenti relativi alle entrate degli enti locali, è stabilito entro la data fissata da norme 
+statali per la deliberazione del bilancio di previsione. I regolamenti sulle entrate, anche se approvati 
+successivamente all'inizio dell'esercizio purché entro il termine di cui sopra, hanno effetto dal 1° 
+gennaio dell'anno di riferimento.”;  
+Richiamato l’articolo 1, comma 7751 della legge 29 dicembre 2022, n. 197 - Bilancio di previsione 
+dello Stato per l’anno finanziario 2023 e bilancio pluriennale per il triennio 2023-2025 - (GU Serie 
+Generale n.303 del 29-12-2022 - Suppl. Ordinario n. 43), che prevede l’ulteriore differimento del 
+termine per l’approvazione del bilancio di previsione per l’anno 2023 degli Enti locali al 30 aprile 
+2023; 
+Considerato che a norma dell’art. 13, comma 15, del D.L. 201/2011 convertito nella legge 22 dicembre 
+2011, n.214 come modificato dall’art. 15-bis del D.L. 30 aprile 2019, n. 34, convertito dalla legge 28 
+giugno 2019, n. 58 sono state introdotte nuove modalità di trasmissione al M.E.F nonché nuovi termini 
+di pubblicazione delle delibere regolamentari e tariffarie: 
+c. 15  A decorrere dall'anno di imposta 2020, tutte le delibere regolamentari e tariffarie relative alle 
+entrate tributarie dei comuni sono inviate al Ministero dell'economia e delle finanze - 
+Dipartimento delle finanze, esclusivamente per via telematica, mediante inserimento del testo 
+delle stesse nell'apposita sezione del portale del federalismo fiscale, per la pubblicazione nel sito 
+ 
+ Comune di Gonars – Deliberazione n. 7   del  14/03/2023 3 
+informatico di cui all'articolo 1, comma 3, del decreto legislativo 28 settembre 1998, n. 360. Per 
+le delibere regolamentari e tariffarie relative alle entrate tributarie delle province e delle città 
+metropolitane, la disposizione del primo periodo si applica a decorrere dall'anno di imposta 
+2021. 
+c.15-ter.  A decorrere dall'anno di imposta 2020, le delibere e i regolamenti concernenti i tributi 
+comunali diversi dall'imposta di soggiorno, dall'addizionale comunale all'imposta sul reddito 
+delle persone fisiche (IRPEF), dall'imposta municipale propria (IMU) e dal tributo per i servizi 
+indivisibili (TASI) acquistano efficacia dalla data della pubblicazione effettuata ai sensi del 
+comma 15, a condizione che detta pubblicazione avvenga entro il 28 ottobre dell'anno a cui la 
+delibera o il regolamento si riferisce; a tal fine, il comune è tenuto a effettuare l'invio telematico 
+di cui al comma 15 entro il termine perentorio del 14 ottobre dello stesso anno. I versamenti dei 
+tributi diversi dall'imposta di soggiorno, dall'addizionale comunale all'IRPEF, dall'IMU e dalla 
+TASI la cui scadenza è fissata dal comune prima del 1° dicembre di ciascun anno devono essere 
+effettuati sulla base degli atti applicabili per l'anno precedente. I versamenti dei medesimi tributi 
+la cui scadenza è fissata dal comune in data successiva al 1° dicembre di ciascun anno devono 
+essere effettuati sulla base degli atti pubblicati entro il 28 ottobre, a saldo dell'imposta dovuta 
+per l'intero anno, con eventuale conguaglio su quanto già versato. In caso di mancata 
+pubblicazione entro il termine del 28 ottobre, si applicano gli atti adottati per l'anno precedente; 
+Visto il Regolamento comunale per l’applicazione dell’Imposta Locale Immobiliare Autonoma (ILIA) 
+approvato nell’odierna seduta di Consiglio Comunale; 
+Visto il parere dell’Organo di Revisione dei Conti ai sensi dell’art. 239 del D.Lgs. 267/2000 come 
+modificato dall’art. 3 del D.L. 174/2012 convertito dalla Legge 213/2012, reso all’interno del parere 
+espresso per il DIP e il Bilancio di Previsione 2023-2025;  
+ 
+P R O P O N E 
+ 
+1. di approvare le aliquote dell’Imposta Locale Immobiliare Autonoma (ILIA) per l’anno 2023 
+come segue:  
+ 
+L.R. 17/2022 art. 9 c. 1 
+Abitazione principale cat. A/1-A/8-A/9 e 
+pertinenze 
+Aliquota 0,53% 
+Detrazione € 200,00 
+L.R. 17/2022 art. 9 c. 2 
+Primo fabbricato ad uso abitativo, diverso 
+dall’abitazione principale o assimilata di cui 
+all’art. 4 della L.R. 17/2022 
+Aliquota 0,89% 
+L.R. 17/2022 art. 9 c. 3 
+Fabbricati ad uso abitativo, diversi 
+dall’abitazione principale o assimilata di cui 
+all’art. 4 e ulteriori rispetto a quello di cui al 
+comma 2 della L.R. 17/2022 
+Aliquota 0,89% 
+L.R. 17/2022 art. 9 c. 4 
+Fabbricati rurali ad uso strumentale di cui 
+all’art. 9, comma 3 bis, del D.L. 30/12/1993 
+n. 557 
+Aliquota 0,10% 
+L.R. 17/2022 art. 9 c. 5 Terreni agricoli Aliquota 0,76% 
+L.R. 17/2022 art. 9 c. 6 Aree edificabili Aliquota 0,89% 
+L.R. 17/2022 art. 9 c. 7 Fabbricati strumentali all’attività economica Aliquota 0,89% 
+L.R. 17/2022 art. 9 c. 8 Immobili diversi da quelli di cui ai commi da 1 a 7 Aliquota 0,89% 
+ 
+ 
+ Comune di Gonars – Deliberazione n. 7   del  14/03/2023 4 
+2. di confermare per l’anno 2023, ai fini dell’applicazione dell’Imposta Locale Immobiliare 
+Autonoma (ILIA), i valori orientativi di riferimento per zone omogenee delle aree fabbricabili 
+site nel territorio del Comune deliberati ai fini IMU con deliberazione Consiliare n. 3 del 
+18/02/2019, in attesa di approvare i nuovi valori entro il 31/12/2024 ai sensi dell’art. 7 della 
+L.R. 17/2022; 
+3. di provvedere ad inviare, nei termini di legge, esclusivamente per via telematica, la presente 
+deliberazione mediante inserimento del testo nell'apposita sezione del Portale del Federalismo 
+Fiscale, per la pubblicazione nel sito informatico di cui all'articolo 1, comma 3, del D. Lgs. 
+360/98.  
+ 
+Gli interventi ed il dibattito in merito all'oggetto all'ordine del giorno, sono riportati nella 
+registrazione elettromagnetica che - ai sensi del 3° e 4° comma dell'art. 66 del Regolamento per 
+il funzionamento del Consiglio comunale - costituisce, ad ogni effetto, documentazione 
+amministrativa a comprova della discussione e che, quale parte integrante e sostanziale del 
+verbale della presente deliberazione, viene archiviata a cura della segreteria per l'eventuale 
+ascolto e pubblicato sul sito istituzionale del Comune. 
+ 
+IL CONSIGLIO COMUNALE 
+ 
+VISTA la superiore proposta di deliberazione munita dei prescritti pareri; 
+VISTO il decreto legislativo 18.08.2000, n. 267, recante "Testo unico delle leggi sull’ordinamento 
+degli Enti Locali" e successive modificazioni ed integrazioni; 
+VISTA la L.R. 17/2004; 
+ 
+Con voti favorevoli n. 9, contrari n. 2 (consiglieri comunali: Cignola Ivan e Tondon Isabella), 
+astenuti n. 3 (consiglieri comunali: Filippo Giacomo, Araboni Serena eFava Pasqualino), espressi 
+nei modi e nelle forme di legge da n.14 consiglieri presenti, 
+ 
+DELIBERA 
+ 
+1) di approvare la sopra riportata proposta di deliberazione ed in conseguenza di adottare il 
+presente atto con la narrativa, la motivazione ed il dispositivo di cui alla proposta stessa, che qui si 
+intende integralmente trascritta; 
+ 
+2) di dichiarare con separata votazione – data l’urgenza di procedere - con voti favorevoli n. 9, 
+contrari n. 2 (consiglieri comunali: Cignola Ivan e Tondon Isabella) astenuti n. 3 (consiglieri 
+comunali: Filippo Giacomo, Araboni Serena e Fava Pasqualino), espressi nei modi e nelle forme di 
+legge da n. 14 consiglieri presenti, il presente atto immediatamente eseguibile ai sensi dell’art. 17 
+della L.R. 24.05.2004 n. 17. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Comune di Gonars – Deliberazione n. 7   del  14/03/2023 5 
+ 
+PARERE DI REGOLARITÁ TECNICA 
+ 
+ Ai sensi dell'art. 49, comma 1° del D.Lgs.n. 267/2000 del T.U.EE.LL., si esprime parere 
+favorevole alla regolarità tecnica della proposta di deliberazione. 
+ 
+ 
+ 
+Comune di Gonars, 02 marzo     2023 Il Responsabile 
+ F.TO DOTT.SSA ELISA ZUCCALLO 
+ 
+ 
+ PARERE DI REGOLARITÁ CONTABILE 
+ 
+ Ai sensi dell'art. 49, comma 1° del D.Lgs.n. 267/2000 del T.U.EE.LL., si esprime parere 
+favorevole alla regolarità contabile della proposta di deliberazione. 
+ 
+Comune di Gonars, 02 marzo     2023 Il Responsabile 
+ F.TO DOTT.SSA ELISA ZUCCALLO 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Comune di Gonars – Deliberazione n. 7   del  14/03/2023 6 
+Letto, confermato e sottoscritto, 
+ 
+Il Presidente  Il Vice Segretario comunale 
+F.to Ivan Diego Boemo  F.to dott.ssa Elisa Zuccallo  
+ 
+ 
+ATTESTAZIONE DI PUBBLICAZIONE 
+ 
+Si attesta che la presente deliberazione viene pubblicata all’Albo pretorio dal 16/03/2023 al 
+31/03/2023 per quindici giorni consecutivi, ai sensi della L.R. n. 21/2003 e successive modificazioni. 
+ 
+lì 16/03/2023 
+ 
+Il Responsabile della Pubblicazione 
+Elisa Ferri 
+ 
+ 
+ATTESTATO DI ESECUTIVITA` 
+ 
+La presente deliberazione è divenuta esecutiva il giorno 14/03/2023, poiché dichiarata 
+immediatamente esecutiva (art.1, comma 19, della L.R. 11/12/2003 n. 21 come modificato dall’art. 
+17 della L.R. 24/05/2004 n. 17). 
+ 
+Lì 16/03/2023 
+ 
+Il Responsabile dell’esecutività 
+Elisa Ferri 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+  
+ 
+Copia conforme all’originale, in carta libera ad uso amministrativo. 
+ 
+Lì 16/03/2023 
+L’impiegato responsabile 
+ Elisa Ferri 
+ 
+ 
+ Atto n. 7 del 14/03/2023
+Questo documento è stato firmato da:
+Elenco firmatari
+ATTO SOTTOSCRITTO DIGITALMENTE AI SENSI DEL D.P.R. 445/2000 E DEL D.LGS. 82/2005 E SUCCESSIVE MODIFICHE E
+INTEGRAZIONI
+NOME: FERRI ELISA
+CODICE FISCALE: FRRLSE79B59L736H
+DATA FIRMA: 16/03/2023 16:23:57
+IMPRONTA: 79516015D6E6FF37ACB8C3A0FB2FCE1195FF1A3A73F7C80413F75451A97C1CB9
+          95FF1A3A73F7C80413F75451A97C1CB96C97B4336B58407F8F1A2121951EDB95
+          6C97B4336B58407F8F1A2121951EDB953DB2FE8D680CDF99FEF77D2613B1CD44
+          3DB2FE8D680CDF99FEF77D2613B1CD44A77867504E35359C2667FE6F44CBAE37

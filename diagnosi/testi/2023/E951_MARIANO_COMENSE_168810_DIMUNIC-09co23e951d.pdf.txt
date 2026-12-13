@@ -1,0 +1,284 @@
+# MARIANO COMENSE (CO) 2023 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# gruppo_d_stato | 0,76 percentuale | uso produttivo classificati nel gruppo catastale D, calcolato ad aliquota dello 0,76%, fatta
+# altra_fattispecie | 1,03 percentuale |  1,03% - aliquota ordinaria per tutti i fabbricati tranne i casi di seguito indicati
+# pertinenze_abitazione_principale | 0,55 percentuale |  0,55% - unità immobiliari e pertinenze ammesse, adibite ad abitazione principale del
+# fabbricati_rurali_strumentali | 0,1 percentuale |  0,1% - fabbricati rurali strumentali di cui all’art. 9, comma 3-bis del D.L. 557/1993 conv.
+# altra_fattispecie | 0,76 percentuale |  0,76% - unità immobiliari e pertinenze ammesse, cedute in uso gratuito, come
+# altra_fattispecie | 0,56 percentuale |  0,56% - unità immobiliari appartenenti alle categorie catastali, B, C (con esclusione
+# altra_fattispecie | 0,76 percentuale |  0,76% - unità immobiliari appartenenti alle categorie catastali D, utilizzate direttamente
+# altra_fattispecie | 0,76 percentuale |  0,76% - unità immobiliari e pertinenze ammesse, regolarmente assegnate dagli istituti
+# altra_fattispecie | 0,76 percentuale |  0,76% - unità immobiliari possedute e non utilizzate direttamente, o per lo svolgimento
+# aree_fabbricabili | 1,06 percentuale | persone giuridiche di diritto privato (ex IPAB)  1,06% - aree fabbricabili
+# ===== testo =====
+COMUNE DI MARIANO COMENSE
+(Provincia di Como )
+Delibera n. 110/ 2022 Pagina n.1
+VERBALE DI DELIBERAZIONE DEL CONSIGLIO COMUNALE
+N° 110 del 19/12/2022
+OGGETTO: IMPOSTA MUNICIPALE PROPRIA - CONFERMA ALIQUOTE IMU, DETRAZIONI E 
+RIDUZIONI PER L'ANNO 2023..  
+L’anno 2022 addì diciannove del mese di Dicembre alle ore 20:30 nella Sala Consiliare, 
+convocata dal Presidente del Consiglio Comunale, mediante avvisi scritti e recapitati a norma di 
+legge, si è riunito il Consiglio Comunale in sessione straordinaria ed in seduta di prima 
+convocazione.
+All’appello risultano presenti:
+Cognome e Nome P A Cognome e Nome P A
+LI MANNI STEFANO X D'ADDESIO ARMANDO X
+ALBERTI GIOVANNI X NOGARA CLAUDIO X
+FUMAGALLI TERESIO X BORGONOVO FERMO X
+ELLI LAURA X CRIPPA ALBERTO X
+LONGONI ALESSANDRO X VIGANO' EMANUELE X
+SCANZIANI FILIPPO X CONTI SIMONE X
+POZZI SAMANTHA X PELLEGATTA CHIARA X
+RIPAMONTI ANGELO  X TAGLIABUE ROBERTO X
+ROVAGNATI STEFANO X  
+Numero PRESENTI : 16 Numero ASSENTI : 1
+Risultano altresì presenti gli Assessori: Benelli, Grassi, Stigliano, Testini.
+Assume la presidenza Claudio Nogara in qualità di  Presidente del Consiglio.
+Assiste alla seduta il Segretario Generale Dott.ssa Claudia La Rosa il quale provvede alla 
+redazione del presente verbale.
+Il Presidente, accertato il numero legale, dichiara aperta la seduta, ed invita il Consiglio Comunale 
+ad esprimere e ad assumere le proprie determinazioni sull’argomento indicato in oggetto,
+COMUNE DI MARIANO COMENSE
+(Provincia di Como )
+Delibera n. 110/ 2022 Pagina n.2
+IL PRESIDENTE DEL CONSIGLIO COMUNALE introduce l'argomento iscritto al settimo punto 
+dell'ordine del giorno avente il seguente oggetto “IMPOSTA MUNICIPALE PROPRIA - 
+APPROVAZIONE ALIQUOTE IMU, DETRAZIONI E RIDUZIONI PER L'ANNO 2023.”
+IL PRESIDENTE DEL CONSIGLIO COMUNALE cede la parola all’Assessore al Bilancio, Evelina 
+Grassi la  quale illustra l’argomento al consesso, risulta presente anche il Funzionario IMU, dr.ssa 
+Triglia Mariateresa.
+IL PRESIDENTE DEL CONSIGLIO COMUNALE dichiara quindi aperta la discussione.
+IL CONSIGLIO COMUNALE
+PREMESSO CHE con decorrenza  1° gennaio 2020, l’Imposta Unica Comunale (IUC), di cui 
+all’art. 1, comma 639 della L. 147/2013, è stata abolita ad opera dell’art. 1, comma 738, della 
+Legge di Bilancio 2020, n. 160 del 27.12.2019 con la conseguente abrogazione, a norma del 
+successivo comma 780, dell’art. 1 commi 639 e seguenti, limitatamente alle disposizioni 
+sull’Imposta Municipale Propria (IMU) e sulla Tassa sui Servizi Indivisibili (TASI) e quindi ad 
+eccezione delle sole norme riguardanti la Tassa sui rifiuti (TARI).
+CONSIDERATO CHE, a seguito delle modifiche introdotte dalla legge sopra citata, la quale all’art. 
+1, comma 738 dispone che “l’imposta municipale propria (IMU) è disciplinata dalle disposizioni di 
+cui ai commi da 739 a 783”,  si è reso necessario procedere all’approvazione di un nuovo 
+Regolamento per la disciplina dell’Imposta Municipale Propria.
+RICHIAMATO il Regolamento per la disciplina dell’Imposta Municipale Propria – IMU, adottato con 
+deliberazione del Consiglio Comunale n. 35 del 06.07.2020, come modificato con deliberazione di 
+C.C. n. 109 del 19/12/2022;
+RICHIAMATE le norme contenute nella L. 160/2019, sopra citate, nonché nel cd. “Decreto 
+Crescita”, D.L. 34/2019, come conv. con L. 58/2019 e nel Decreto Fiscale, D.L. n. 124/2019, conv. 
+Con L. 157/2019;
+RICHIAMATE altresì tutte le disposizioni del D.Lgs. 504/1992, dell’art. 1, commi 161-170, della L. 
+296/2006 direttamente o indirettamente richiamate dall’art. 1, commi 738-783 della L. 160/2019.
+VISTO l’art. 1, comma 744, della L. 160/2019, il quale stabilisce che:
+ è riservato allo Stato il gettito dell’Imposta Municipale Propria derivante dagli immobili ad 
+uso produttivo classificati nel gruppo catastale D, calcolato ad aliquota dello 0,76%, fatta 
+eccezione per gli immobili posseduti dai Comuni e che insistono sul rispettivo territorio;
+ i Comuni possono aumentare fino a all’1,06% l’aliquota base dello 0,86% per gli immobili in 
+questione o diminuirla fino al limite dello 0,76%;
+RICHIAMATO inoltre il comma 740 della citata legge, il quale dispone che il possesso 
+dell’abitazione principale o assimilata come previsto al comma 741 lett. c),  non costituisce 
+presupposto dell’imposta, salvo che si tratti di un’unità abitativa classificata nelle categorie A/1, A/8 
+e A/9  e relative pertinenze;
+COMUNE DI MARIANO COMENSE
+(Provincia di Como )
+Delibera n. 110/ 2022 Pagina n.3
+DATO ATTO CHE con la sentenza n. 209 del 12/09/2022 depositata il 13/10/2022, la Corte 
+costituzionale ha dichiarato l’illegittimità costituzionale di una parte delle disposizioni che 
+disciplinano la fattispecie dell’abitazione principale IMU ai fini dell’esenzione dal tributo;
+RILEVATO in particolare che il dispositivo contenuto nella pronuncia dichiara:
+- l’illegittimità costituzionale dell’art. 1, comma 741, lettera b), primo periodo, della legge 27 
+dicembre 2019, n. 160, nella parte in cui stabilisce: «per abitazione principale si intende 
+l’immobile, iscritto o iscrivibile nel catasto edilizio urbano come unica unità immobiliare, nel 
+quale il possessore e i componenti del suo nucleo familiare dimorano abitualmente e 
+risiedono anagraficamente», anziché disporre: «per abitazione principale si intende 
+l’immobile, iscritto o iscrivibile nel catasto edilizio urbano come unica unità immobiliare, nel 
+quale il possessore dimora abitualmente e risiede anagraficamente»;
+- in via consequenziale, l’illegittimità costituzionale dell’art. 1, comma 741, lettera b), secondo 
+periodo, della legge 27 dicembre 2019, n. 160, come successivamente modificato dall’art. 
+5-decies, comma 1, del decreto-legge 21 ottobre 2021, n. 146, convertito, con 
+modificazioni, nella legge 17 dicembre 2021, n. 215, il quale recita: “Nel caso in cui i 
+componenti del nucleo familiare abbiano stabilito la dimora abituale e la residenza 
+anagrafica in immobili diversi situati nel territorio comunale o in comuni diversi, le 
+agevolazioni per l’abitazione principale e per le relative pertinenze in relazione al nucleo 
+familiare si applicano per un solo immobile, scelto dai componenti del nucleo familiare”;
+cosicché, in base a quanto disposto dall’art. 136 della Costituzione e dell’art.30 della Legge 
+87/1953, a decorrere dal 20/10/2022, giorno successivo a quello di pubblicazione in Gazzetta 
+Ufficiale della citata sentenza, ai fini del riconoscimento dell’esenzione rileva la dimora abituale e la 
+contestuale residenza anagrafica unicamente del soggetto passivo IMU e non più la dimora 
+abituale e la residenza anagrafica del suo nucleo familiare;
+RICHIAMATO ancora il n. 6 della lett. c) del comma 741, il quale dispone la facoltà del Comune di 
+considerare direttamente adibita ad abitazione principale l’unità immobiliare posseduta a titolo di 
+proprietà o di usufrutto da anziani o disabili che acquisiscono la residenza in istituti di ricovero 
+permanente, a condizione che la stessa non risulti locata;
+CONSIDERATO CHE sono altresì assimilate all’abitazione principale:
+ le unità immobiliari appartenenti alle cooperative edilizie a proprietà indivisa, adibite ad 
+abitazione principale e relative pertinenze dei soci assegnatari, ivi incluse quelle destinate 
+a studenti universitari soci assegnatari anche in assenza di residenza anagrafica;
+ i fabbricati di civile abitazione destinati ad alloggi sociali, come definiti dal decreto del 
+Ministero delle Infrastrutture del 22/04/2008 ed adibiti a civile abitazione;
+ la casa familiare, indipendentemente dalla quota di possesso, assegnata al genitore 
+affidatario dei figli, a seguito di provvedimento del giudice che costituisce altresì, ai soli fini 
+dell’applicazione dell’imposta, il diritto di abitazione in capo al genitore affidatario stesso;
+ l’unico immobile, iscritto o iscrivibile nel catasto edilizio urbano come unica unità 
+immobiliare, posseduto e non concesso in locazione dal personale in servizio permanente 
+appartenente alle Forze armate ed alle Forze di polizia ad ordinamento militare e da quello 
+dipendente delle Forze di polizia ad ordinamento civile, nonché dal personale del Corpo 
+nazionale di vigili del fuoco, e fatto salvo quanto previsto dall’art. 28, comma 1, 
+del D.lgs. 139/2000, dal personale appartenente alla carriera prefettizia, per il quale non 
+sono richieste le condizioni della dimora abituale e della residenza anagrafica.
+COMUNE DI MARIANO COMENSE
+(Provincia di Como )
+Delibera n. 110/ 2022 Pagina n.4
+RILEVATO CHE, a seguito dell’abolizione della TASI, quest’ultimo tributo è confluito nella nuova 
+IMU, tale che a norma del comma 750 per i fabbricati rurali strumentali, i medesimi immobili 
+soggiacciono ora all’imposta municipale propria;
+DATO ATTO CHE ai sensi del comma 751, ultimo periodo “A  decorrere dal 1° gennaio 2022, i 
+fabbricati costruiti e destinati  dall'impresa costruttrice alla vendita, finché permanga tale 
+destinazione  e  non siano in ogni caso locati, sono esenti dall'IMU”, sempreché, come chiarito 
+dalla Risoluzione 7/2020 del Ministero dell’economia e delle Finanze, Dip. Finanze – Direzione 
+Legislazione Tributaria e Federalismo Fiscale, ai fini dell’applicazione dei benefici, di cui al comma 
+751, terzo periodo, concernente appunto i beni-merce, il soggetto passivo attesti nel modello di 
+dichiarazione il possesso dei requisiti prescritti dalle norme;
+VISTE le esenzioni dall’imposta come elencate al comma 759 dell’art. 1 della L. 160/2019, valide 
+per il periodo dell’anno durante il quale sussistono le condizioni prescritte e sempreché il 
+possessore dell’immobile corrisponda all’utilizzatore dello stesso e solo a condizione che siano 
+rispettati i presupposti e le disposizioni di cui all’art. 91-bis del D.L. 1/2012, conv. con modificazioni 
+con l. 27/2012;
+VISTA in particolare la lett. g) del comma suindicato, che prevede l’esenzione per gli immobili 
+posseduti e utilizzati dai soggetti di cui all’art. 7, del D.lgs. 504/1992, nonché gli enti non 
+commerciali del Terzo Settore di cui all’art. 79, comma 5, D.lgs. 117/2017 – Codice del Terzo 
+Settore,  residenti nel territorio dello Stato, destinati esclusivamente allo svolgimento con modalità 
+non commerciali delle attività assistenziali, previdenziali, sanitarie, di ricerca scientifica, didattiche, 
+ricettive, culturali, ricreative e sportive, nonché delle attività dirette all'esercizio del culto e alla cura 
+delle anime, alla formazione del clero e dei religiosi, a scopi missionari, alla catechesi, 
+all'educazione cristiana;
+DATO ATTO CHE il comma 777 dell’art. 1 della l. 160/2019, alla lett. e) dispone la facoltà per il 
+Comune di esentare gli immobili concessi in comodato d’uso gratuito allo stesso o ad altro ente 
+territoriale o ad ente non commerciale per l’esercizio dei propri scopi istituzionali o statutari;
+RILEVATO come siano esclusi dall’Imposta Municipale Propria i terreni agricoli, per effetto del 
+ripristino della classificazione nazionale dei territori su cui insistono terreni agricoli, stabilita con 
+circolare Ministeriale delle Finanze n. 9 del 14/06/1993, secondo la quale l’esenzione opera su 
+tutto il territorio del Comune di Mariano Comense e che sono in ogni caso considerati terreni 
+agricoli e quindi esclusi dall’imposta, i terreni, benché inclusi in aree utilizzabili a scopo edificatorio,    
+posseduti e condotti da coltivatori diretti e da imprenditori agricoli professionali, comprese le 
+società agricole, come indicato al comma 741, lett. d) cui si rimanda;
+ATTESO che è stata mantenuta dalla legge:
+ la riduzione al 75% di imposta relativa alla locazione a canone concordato  di cui alla l. 
+43/1998;
+ la riduzione del 50% della base imponibile per i fabbricati storici/artistici, le abitazioni e 
+relative pertinenze concesse in comodato d’uso registrato  e per i fabbricati dichiarati 
+inagibili o inabitabili e di fatto non utilizzati, secondo le condizioni stabilite al comma 747, 
+lett. a), b) e c);
+VISTO il comma 749 che prevede la detrazione d’imposta per le abitazioni principali in categoria 
+A/1, A/8 e A/9 e relative pertinenze, così come per gli alloggi regolarmente assegnati dagli istituti 
+COMUNE DI MARIANO COMENSE
+(Provincia di Como )
+Delibera n. 110/ 2022 Pagina n.5
+autonomi per le case popolari o dagli enti di edilizia residenziale pubblica aventi le stesse finalità 
+degli IACP, a cui applicare l’aliquota ordinaria per la tipologia di fabbricato in questione;
+RICHIAMATE le ulteriori detrazioni, riduzioni di imposta e di base imponibile, come disciplinate 
+dalla legge 160/2019 in parola e dal Regolamento comunale, nell’ambito della propria potestà nei 
+limiti di quanto ora dettato dalla stessa legge;
+DATO ATTO inoltre che la Legge di Bilancio 2021, legge 30 dicembre 2020, n. 178, all’art. 1, 
+comma 48, ha disposto che a partire dall'anno 2021 per una sola unità immobiliare a  uso 
+abitativo, non locata o data in comodato d'uso, posseduta in Italia a titolo di proprietà o  usufrutto  
+da  soggetti  non  residenti  nel territorio dello Stato che siano titolari  di  pensione  maturata  in 
+regime di convenzione internazionale con l'Italia, residenti  in  uno Stato di  assicurazione  diverso  
+dall'Italia,  l’IMU venga applicata nella misura del 50% (solo per l’anno 2022, la riduzione era pari 
+al 62,5%);
+CONSIDERATO che il soggetto passivo deve attestare il possesso di presupposti e requisiti ai fini 
+dell’applicabilità di esenzioni, riduzioni o agevolazioni, in apposito modello di dichiarazione 
+approvato con decreto del Ministero dell’Economia e delle Finanze  ai sensi del comma 769 
+dell’art. 1 della legge 160/2019;
+VISTO il decreto ministeriale 29 luglio 2022 con il quale è stato approvato il nuovo Modello di 
+Dichiarazione IMU/IMPi con le correlate istruzioni, in sostituzione del Modello di cui al decreto 30 
+ottobre 2012;
+RICHIAMATI i commi 748-754 dell’art. 1 della l. 160/2019, in virtù dei quali  il  Comune ha la 
+facoltà di determinare le aliquote rispettando i limiti massimi e minimi per ciascuna tipologia di 
+immobile, come definite dalla l. 160/2019;
+CONSIDERATO CHE la facoltà di cui sopra era prevista per l’anno 2020, in quanto a decorrere 
+dall’annualità 2021, ai sensi del comma 756 dell’art. 1 della l. 160/2019, i comuni in deroga all’art. 
+52 del D.lgs. 446/1997, avrebbero potuto diversificare le aliquote esclusivamente con riferimento 
+alle fattispecie individuate con decreto del Ministro dell’Economia e delle Finanze, secondo 
+apposito un apposito prospetto, elaborato insieme all’emanando decreto ministeriale e  che dovrà  
+poi essere approvato insieme all’annuale deliberazione di approvazione delle aliquote;
+ATTESO CHE tale decreto ministeriale non è stato ancora emanato e di conseguenza non è stato 
+ancora pubblicato sul Portale del Federalismo il relativo prospetto delle aliquote a cui il Comune 
+dovrebbe uniformarsi;
+RITENUTO pertanto, nelle more di approvazione del decreto  e del prospetto, confermare per 
+l’anno 2023 le aliquote, riduzioni ed esenzioni, già approvate per l’anno 2022, con le ulteriori 
+riduzioni ed esenzioni previste dalla legge e sopra richiamate, rinviando ad eventuale successiva 
+deliberazione del Consiglio Comunale l’adeguamento obbligatorio delle aliquote al prospetto che 
+dovesse nel frattempo essere approvato con apposito decreto ministeriale;
+RICHIAMATI l’art. 53, comma 16, della l. 388/2000, e l’art. 1, comma 169 della l. 296/2006, 
+secondo cui gli enti locali deliberano le  tariffe e le  aliquote dei tributi locali, entro la data fissata da 
+norme statali per l’approvazione del bilancio di previsione, con effetto dal 1° gennaio dell’anno di 
+riferimento anche se tale termine è successivo all’inizio dell’esercizio;
+COMUNE DI MARIANO COMENSE
+(Provincia di Como )
+Delibera n. 110/ 2022 Pagina n.6
+ATTESO CHE, a norma dell’art. 1, comma 767 della l. 160/2019, i regolamenti e le aliquote 
+avranno effetto per l’anno di riferimento, a condizione che siano pubblicati sul sito del Dipartimento 
+delle Finanze del Ministero dell’Economia e delle Finanze, entro il 28 ottobre di ogni anno e ad 
+esso inoltrati entro il 14 ottobre dello stesso anno;
+RITENUTA la propria competenza ai sensi dell’articolo 42 del TUEL;
+VISTI ED ACQUISITI i pareri di regolarità tecnica e contabile espressi, ai sensi dell’art. 49, comma 
+1, del D.lgs. 267/2000,  dal/i Responsabile di Settore riportato/i nell’allegato foglio, parte integrante 
+e sostanziale della presente deliberazione;
+Dato atto che non sono state effettuate dichiarazioni di voto;
+Visti:
+- il D.lgs. 18.08.2000, n. 267 e successive modifiche ed integrazioni;
+- il vigente Statuto Comunale;
+- il vigente Regolamento del Consiglio Comunale; 
+Atteso che il Presidente ha dichiarato chiusa la discussione; 
+Rilevato che la votazione, per mezzo di scrutinio palese con sistema elettronico, ha avuto il 
+seguente esito:
+Presenti       n. 16  
+Votanti         n.  16
+Favorevoli   n   11
+Contrari    n. 5 (Partito Democratico, Marianoduepuntozero, Progetto Mariano Brianza con Fermo,  
+Movimento 5 stelle)
+Astenuti   n.  0 
+D E L I B E R A
+ 
+1. Di approvare, per le motivazioni di cui in premessa e che qui si intendono riportate, le aliquote 
+dell’imposta municipale propria – IMU -  per l’anno 2023, per le fattispecie impositive previste 
+dalla legge, come di seguito indicato:
+ 1,03% - aliquota ordinaria per tutti i fabbricati tranne i casi di seguito indicati; 
+ 0,55% - unità immobiliari e pertinenze ammesse, adibite ad abitazione principale del 
+soggetto passivo, appartenenti alle categorie catastali A/1, A/8 e A/9;
+ 0,1% - fabbricati rurali strumentali di cui all’art. 9, comma 3-bis del D.L. 557/1993 conv. 
+con modificazioni dalla l. 133/1994;
+ 0,76% - unità immobiliari e pertinenze ammesse, cedute in uso gratuito, come 
+disciplinato all’art. 12 del Regolamento IMU, a familiari parenti di primo grado (genitori, 
+figli) o in linea collaterale fino al secondo grado (fratelli, sorelle) a condizione che il 
+COMUNE DI MARIANO COMENSE
+(Provincia di Como )
+Delibera n. 110/ 2022 Pagina n.7
+parente vi abbia stabilito la propria residenza e dimora abituale e sempreché non si 
+tratti di immobili nelle categorie catastali A1, A8 e A9;
+ 0,56% - unità immobiliari appartenenti alle categorie catastali, B, C (con esclusione 
+della categoria C/6), E e A/10 utilizzate direttamente ed esclusivamente dal soggetto 
+passivo IMU per lo svolgimento della propria attività economica, lavorativa, istituzionale, 
+neanche parzialmente nel possesso, a qualsiasi titolo, di altri soggetti che vi svolgano 
+anch’essi un qualsiasi attività professionale o commerciale;
+ 0,76% - unità immobiliari appartenenti alle categorie catastali D, utilizzate direttamente 
+ed esclusivamente dal soggetto passivo IMU per lo svolgimento della propria attività 
+economica, lavorativa, istituzionale, neanche parzialmente nel possesso, a qualsiasi 
+titolo, di altri soggetti che vi svolgano anch’essi un qualsiasi attività professionale o 
+commerciale;
+ 0,76% - unità immobiliari e pertinenze ammesse, regolarmente assegnate dagli istituti 
+autonomi per le case popolari e dagli enti di edilizia residenziale pubblica comunque 
+denominati, che non abbiano le caratteristiche degli alloggi sociali;
+ 0,76% - unità immobiliari possedute e non utilizzate direttamente, o per lo svolgimento 
+di attività con modalità commerciali, ai sensi del comma 9 dell’art. 13 del Regolamento 
+IMU, dagli enti e associazioni e dalle organizzazioni non lucrative di utilità sociale 
+(ONLUS) e dalle istituzioni riordinate in aziende pubbliche di servizi alla persona o in 
+persone giuridiche di diritto privato (ex IPAB);
+ 1,06% - aree fabbricabili;
+ euro 200,00 – detrazione, ai sensi dell’art. 14 del Regolamento IMU, per abitazione 
+principale, applicabile anche agli alloggi regolarmente assegnati dagli istituti autonomi 
+per le case popolari (IACP) o dagli enti di edilizia residenziale pubblica comunque 
+denominati.
+2. DI DARE ATTO CHE già a decorrere dall’annualità 2022, i fabbricati costruiti e destinati  
+dall'i

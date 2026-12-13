@@ -1,0 +1,237 @@
+# INARZO (VA) 2023 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 6,00 per_mille | A9 Aliquota 6,00 ‰
+# altra_fattispecie | 10,60 per_mille | Fabbricati D Aliquota 10,60 ‰
+# altra_fattispecie | 10,60 per_mille | Aliquota 10,60 ‰ Aree edificabili Aliquota 10,60 ‰
+# fabbricati_rurali_strumentali | 1,00 per_mille | Aree edificabili Aliquota 10,60 ‰ Fabbricati rurali ad uso strumentale 1,00 ‰
+# altra_fattispecie | 6,00 per_mille | Detrazione Aliquota 6,00 ‰
+# ===== testo =====
+COMUNE DI INARZO
+Provincia di Varese
+Copia
+DELIBERAZIONE N. 2 
+Del 22/03/2023
+VERBALE DI DELIBERAZIONE DEL
+CONSIGLIO COMUNALE
+Adunanza ordinaria – seduta pubblica di prima convocazione
+OGGETTO: APPROVAZIONE ALIQUOTE E DETRAZIONI IMU ANNO 2023
+L’anno  2023 addì  22 del  mese  di  Marzo alle  ore  21.00 si  è  riunito  il  Consiglio  Comunale,  in
+videoconferenza ed in seduta pubblica, con l’osservanza delle formalità prescritte dall’art. 57 e segg. del
+regolamento del Consiglio Comunale. 
+Tutti i Consiglieri comunali, il Presidente ed il Segretario Generale partecipano alla seduta in collegamento
+telematico.   
+Nominativo Presente
+MONTONATI FABRIZIO SI
+LUCCHINI FILIPPO SI
+GROSSO CHRISTIAN SI
+BERNASCONI RENATO SI
+BERNARDI FIORELLA SI
+BRUGHERA CAROLINA SI
+LOCOROTONDO ANDREA SI
+MELLA ROBERTO SI
+GORINI ROBERTO SI
+MONTAGNA MAURO SI
+BICA GIUSEPPE NO
+Totale presenti  10
+Totale assenti 1
+Partecipa il Segretario Comunale Dott. Franceschina Bonanata,  il quale provvede alla redazione del
+presente verbale. 
+Essendo legale il numero degli intervenuti, il Sindaco - MONTONATI FABRIZIO , assume la presidenza e
+dichiara aperta la seduta per la trattazione dell’oggetto sopra indicato.
+OGGETTO: APPROVAZIONE ALIQUOTE E DETRAZIONI IMU ANNO 2023
+IL CONSIGLIO COMUNALE
+Su relazione del Sindaco.
+RICHIAMATO l’art.151, comma  1, del D.Lgs.18.08.2000 n. 267, secondo cui gli  enti locali
+deliberano entro il 31 dicembre il Bilancio di Previsione per l’anno successivo; il predetto termine
+può essere differito con decreto del Ministro dell’Interno, d’intesa con il Ministro del Tesoro, del
+Bilancio e della Programmazione economica, sentita la Conferenza Stato-Città ed autonomie locali,
+in presenza di motivate esigenze;
+ATTESO che la Legge 29 dicembre 2022, n. 197, recante il “Bilancio di previsione dello Stato per
+l’anno finanziario 2023 e bilancio pluriennale per il triennio 2023-2025”, prevede, all’art. 1, comma
+775, che, “in via eccezionale e limitatamente all’anno 2023, in considerazione del protrarsi degli
+effetti  economici  negativi  della  Crisi ucraina, gli Enti  Locali  possono approvare il bilancio  di
+previsione  con  l’applicazione  della  quota  libera  dell’avanzo,  accertato  con  l’approvazione  del
+rendiconto 2022. A tal fine il termine di previsione per il 2023 è differito al 30 aprile 2023”;
+RICHIAMATO l’art. 172, comma 1, lettera c) del D. Lgs.18.08.2000 n. 267 a mente del quale tra
+gli allegati al Bilancio di previsione rientrano “Le deliberazioni con le quali sono determinati, per
+l'esercizio  successivo,  le  tariffe,  le  aliquote  d'imposta  e  le  eventuali  maggiori  detrazioni,  le
+variazioni dei limiti di reddito per i tributi locali e per i servizi locali, nonché, per i servizi a
+domanda individuale, i tassi di copertura in percentuale del costo di gestione dei servizi stessi”;
+VISTO l’art. 1, comma 639, della Legge n. 147 del 27 dicembre 2013 con la quale veniva istituita
+l’imposta unica comunale (IUC), basata su due presupposti impositivi, uno costituito dal possesso
+di immobili e collegato alla loro natura e valore, l'altro collegato all'erogazione e alla fruizione di
+servizi comunali, e composta quindi, dall'imposta municipale propria (IMU) di natura patrimoniale,
+dovuta  dal  possessore  di  immobili,  escluse  le  abitazioni  principali,  dal  tributo  per  i  servizi
+indivisibili (TASI), a carico sia del possessore che dell'utilizzatore dell'immobile e dalla tassa sui
+rifiuti (TARI), destinata a finanziare i costi del servizio di raccolta e smaltimento dei rifiuti;
+VISTO l’art. 1, comma 738, della Legge 27 dicembre 2019 n. 160 (Legge di Bilancio 2020) il
+quale testualmente recita: “A decorrere dall'anno 2020, l'imposta unica comunale di cui all'articolo
+1, comma 639, della legge 27 dicembre 2013, n. 147, è abolita, ad eccezione delle disposizioni
+relative  alla  tassa  sui  rifiuti  (TARI);  l’imposta  municipale  propria (IMU) è disciplinata  dalle
+disposizioni di cui ai commi da 739 a 783.”;
+RICHIAMATA la Deliberazione del Consiglio Comunale n. 2 del 21.03.2022, esecutiva ai sensi di
+legge, avente ad oggetto: “APPROVAZIONE ALIQUOTE E DETRAZIONI IMU ANNO 2022”
+con la quale venivano approvate, per l’anno 2022, le seguenti aliquote e detrazioni IMU:
+Tipologia IMU 2022 Aliquota
+-  abitazione principale e relative pertinenze, nel
+numero  massimo  di  una  per  ciascuna  delle
+categorie  catastali  C/2,  C/6  e  C/7  SOLO  SE
+CLASSIFICATI  NELLE  CATEGORIE  A1, A8 o
+A9  
+Aliquota 6,00 ‰
+Detrazione     €. 200,00
+Altri Immobili 
+Fabbricati D
+Aliquota 10,60 ‰
+Aree edificabili Aliquota 10,60 ‰ 
+Fabbricati  rurali ad uso strumentale 1,00 ‰
+Terreni agricoli ESENTI
+VISTO il combinato disposto del l’art. 1, commi 756 e 757 della Legge 27 dicembre 2019 n. 160
+(Legge di Bilancio 2020), i quali recitano “756. A decorrere dall'anno 2021, i comuni, in deroga
+all'articolo 52 del decreto 5 dicembre 1997, n. 446, possono diversificare le aliquote di cui ai
+commi da 748 a 755 esclusivamente con riferimento alle fattispecie individuate con decreto del
+Ministro dell'economia e delle finanze, da adottare entro centottanta giorni dalla data di entrata in
+vigore della presente legge…”   “757. In ogni caso, anche se non si intenda diversificare le aliquote
+rispetto a quelle indicate ai commi da 748 a 755, la delibera di approvazione delle aliquote deve
+essere  redatta  accedendo  all'applicazione  disponibile  nel  Portale  del  federalismo  fiscale  che
+consente, previa selezione delle fattispecie di interesse del comune tra quelle individuate con il
+decreto di cui al comma 756, di elaborare il prospetto delle aliquote che forma parte integrante
+della delibera stessa. La delibera approvata senza il prospetto non è idonea a produrre gli effetti di
+cui ai commi da 761 a 771. Con lo stesso decreto di cui al comma 756 sono stabilite le modalità di
+elaborazione  e  di  successiva  trasmissione  al  Dipartimento  delle  finanze  del  Ministero
+dell'economia e delle finanze del prospetto delle aliquote.”;
+RICHIAMATA la risoluzione  n. 1/DF 2020 del Ministero dell’Economia  e delle Finanze del
+18.02.2020, avente ad oggetto “Imposta municipale propria (IMU). Art. 1 commi 756, 757 e 767,
+della Legge 27 dicembre 2019, n. 160 (Legge di bilancio 2020). Chiarimenti in merito al prospetto
+delle aliquote.”, la quale, dando una interpretazione sistematica delle citate disposizioni della Legge
+di Bilancio 2020, chiarisce che “ la disposizione che sancisce l’inidoneità della delibera priva del
+prospetto a produrre effetti non si può che riferire al momento in cui il modello di prospetto verrà
+reso disponibile in esito all’approvazione del decreto di cui al comma 756” e che “…per l’anno
+2020, e comunque sino all’adozione del decreto di cui al comma 756, la trasmissione ad opera dei
+comuni della delibera di approvazione delle aliquote dell’IMU deve avvenire mediante semplice
+inserimento del testo della stessa, come stabilito, in via generale, dall’art. 13, comma 15, del D. L.
+6 dicembre 2011, n. 201, convertito dalla legge 22 dicembre 2011, n. 214.”;
+DATO ATTO che il decreto ministeriale previsto dal comma 756 sopra citato alla data odierna non
+è stato ancora emanato e pertanto è possibile approvare le aliquote per il 2023 secondo i criteri
+adottati nel 2022;
+RITENUTO, per tutto quanto visto in narrativa, di approvare, per l’anno 2023, le seguenti aliquote
+e detrazioni IMU come riportate nel seguente prospetto:
+Tipologia IMU 2023 Aliquota
+-  abitazione principale e relative pertinenze, nel
+numero  massimo  di  una  per  ciascuna  delle
+categorie  catastali  C/2,  C/6  e  C/7  SOLO  SE
+CLASSIFICATI  NELLE  CATEGORIE  A1, A8 o
+A9  
+Detrazione     
+Aliquota 6,00 ‰
+€. 200,00
+Altri Immobili 
+Fabbricati D
+Aliquota 10,60 ‰
+Aree edificabili Aliquota 10,60 ‰ 
+Fabbricati  rurali ad uso strumentale 1,00 ‰
+Terreni agricoli ESENTI
+VISTI i pareri favorevoli, resi ai sensi dell'art. 49 del D.Lgs. n. 267/2000, come da allegato;
+Con la seguente votazione, espressa per alzata di mano: 
+Consiglieri presenti n. 10
+Consiglieri votanti n. 10
+Voti favorevoli n. 10
+Voti contrari n.   /
+Astenuti n.   /
+DELIBERA
+Per le motivazioni espresse in premessa e che qui si intendono riportate e trascritte: 
+1. Di approvare, per l’anno 2023 le aliquote relative all’IMU come risultanti dal seguente 
+prospetto:
+Tipologia IMU 2023 Aliquota
+-  abitazione principale e relative pertinenze, nel
+numero  massimo  di  una  per  ciascuna  delle
+categorie  catastali  C/2,  C/6  e  C/7  SOLO  SE
+CLASSIFICATI  NELLE  CATEGORIE  A1, A8 o
+A9  
+Detrazione     
+Aliquota 6,00 ‰
+€. 200,00
+Altri Immobili 
+Fabbricati D
+Aliquota 10,60 ‰
+Aree edificabili Aliquota 10,60 ‰ 
+Fabbricati rurali ad uso strumentale 1,00 ‰
+Terreni agricoli ESENTI
+2. Di  precisare  che  con  deliberazione  della  Giunta  Comunale  n.  5  del  22.02.2023  si  è
+proceduto  a confermare  i  valori  imponibili  delle  arre  edificabili  nel  rispetto  dell’art.  8
+comma 2 del regolamento disciplina dell’IMU;
+3. Di disporre che la presente deliberazione venga trasmessa al Ministero dell’Economia e
+delle  Finanze,  Dipartimento  delle  finanze,  con  le  modalità  ed  entro  i  termini  di  cui
+all’articolo.  13, comma 15, del D. L. 6 dicembre 2011, n. 201, convertito dalla legge 22
+dicembre 2011, n. 214.
+Successivamente
+IL CONSIGLIO COMUNALE
+ 
+Con votazione, espressa per alzata di mano, che ha dato le seguenti risultanze:
+Consiglieri presenti n. 10
+Consiglieri votanti n. 10
+Voti favorevoli n. 10
+Voti contrari n.   /
+Astenuti n.   /
+ 
+D E L I B E R A
+ 
+Di dichiarare la presente deliberazione immediatamente eseguibile, ai sensi dell’art. 134, comma 4,
+del D.Lgs. 18 agosto 2000, n. 267, ravvisata l’urgenza di procedere ai successivi adempimenti.  
+COMUNE DI INARZO
+Pareri
+2
+APPROVAZIONE ALIQUOTE E DETRAZIONI IMU ANNO 2023
+2023
+Ufficio Bilancio
+Proposta Nr. /
+Oggetto:
+Ufficio Proponente:
+Estremi della Proposta
+15/03/2023
+Ufficio Proponente (Ufficio Bilancio)
+Data
+Parere Favorevole
+Stefania Vanetti
+Parere Tecnico
+Il Responsabile del Servizio in ordine alla regolarità tecnica di cui all’art. 49 del D.Lgs n. 267 del 18.8.2000 esprime
+parere FAVOREVOLE.
+Il Responsabile di Settore
+Sintesi parere:
+15/03/2023
+Ufficio Bilancio
+Data
+Parere Favorevole
+Stefania Vanetti
+Parere Contabile
+Il Responsabile del Servizio Finanziario in ordine alla regolarità contabile di cui all’art. 49 del D.Lgs n. 267 del
+18.8.2000 esprime parere FAVOREVOLE.
+Responsabile del Servizio Finanziario
+Sintesi parere:
+Letto e sottoscritto.
+IL PRESIDENTE
+F.to MONTONATI FABRIZIO
+IL  SEGRETARIO COMUNALE
+F.to Dr.ssa Franceschina Bonanata
+_____________________________________________________________________
+REFERTO DI PUBBLICAZIONE
+Il sottoscritto Responsabile del Servizio Finanziario attesta che la presente deliberazione è
+pubblicata  all’Albo  Pretorio  di  questo  Comune  il  giorno  27/03/2023   e  vi  rimarrà  per
+quindici giorni consecutivi.
+Inarzo, 27/03/2023
+IL RESPONSABILE 
+DEL SERVIZIO FINANZIARIO
+F.to Rag. Stefania Vanetti
+CERTIFICATO DI ESECUTIVITA’
+La presente deliberazione, dichiarata immediatamente eseguibile, ai sensi dell’art.134,
+comma 4, del D.Lgs. 18/08/2000, n. 267, è divenuta esecutiva il 22/03/2023.
+Inarzo, 27/03/2023
+IL RESPONSABILE 
+DEL SERVIZIO FINANZIARIO
+F.to Rag. Stefania Vanetti
+________________________________________________________________________
+Copia conforme all’originale per uso amministrativo.
+Inarzo, 27/03/2023
+IL RESPONSABILE 
+DEL SERVIZIO FINANZIARIO
+Rag. Stefania Vanetti

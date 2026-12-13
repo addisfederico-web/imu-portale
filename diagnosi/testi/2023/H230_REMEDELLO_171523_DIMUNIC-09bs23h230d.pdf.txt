@@ -1,0 +1,305 @@
+# REMEDELLO (BS) 2023 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 7,6 per_mille | misura del 7,6 per mille, con riferimento ai fabbricati accatastati nel gruppo “D”, ad
+# altra_fattispecie | 0,76 percentuale | quella relativa agli immobili accatastati nel gruppo “D” che resta pari allo 0,76%
+# altra_fattispecie | 1,14 percentuale | può raggiungere il valore dell’1,14% per i Comuni che avevano applicato la maggiorazione
+# abitazione_principale_lusso | 0,50 percentuale | Base Massima Minima 0,50% 0,60% 0,00% Abitazione principale di lusso
+# abitazione_principale_lusso | 0,60 percentuale | Base Massima Minima 0,50% 0,60% 0,00% Abitazione principale di lusso
+# abitazione_principale_lusso | 0,00 percentuale | Base Massima Minima 0,50% 0,60% 0,00% Abitazione principale di lusso
+# abitazione_principale_lusso | 0,10 percentuale | 0,50% 0,60% 0,00% Abitazione principale di lusso 0,10% 0,10% 0,00% Fabbricati rurali strumentali
+# abitazione_principale_lusso | 0,00 percentuale | 0,50% 0,60% 0,00% Abitazione principale di lusso 0,10% 0,10% 0,00% Fabbricati rurali strumentali
+# fabbricati_rurali_strumentali | 0,10 percentuale | 0,10% 0,10% 0,00% Fabbricati rurali strumentali 0,10% 0,25% 0,00% Beni merce
+# fabbricati_rurali_strumentali | 0,25 percentuale | 0,10% 0,10% 0,00% Fabbricati rurali strumentali 0,10% 0,25% 0,00% Beni merce
+# fabbricati_rurali_strumentali | 0,00 percentuale | 0,10% 0,10% 0,00% Fabbricati rurali strumentali 0,10% 0,25% 0,00% Beni merce
+# fabbricati_costruiti_merce | 0,76 percentuale | 0,10% 0,25% 0,00% Beni merce 0,76% 1,06% 0,00% Terreni agricoli
+# fabbricati_costruiti_merce | 1,06 percentuale | 0,10% 0,25% 0,00% Beni merce 0,76% 1,06% 0,00% Terreni agricoli
+# fabbricati_costruiti_merce | 0,00 percentuale | 0,10% 0,25% 0,00% Beni merce 0,76% 1,06% 0,00% Terreni agricoli
+# terreni_agricoli | 0,86 percentuale | 0,76% 1,06% 0,00% Terreni agricoli 0,86% 1,06% 0,00% Fabbricati gruppo D
+# terreni_agricoli | 1,06 percentuale | 0,76% 1,06% 0,00% Terreni agricoli 0,86% 1,06% 0,00% Fabbricati gruppo D
+# terreni_agricoli | 0,00 percentuale | 0,76% 1,06% 0,00% Terreni agricoli 0,86% 1,06% 0,00% Fabbricati gruppo D
+# altri_fabbricati | 0,86 percentuale | 0,86% 1,06% 0,00% Fabbricati gruppo D 0,86% 1,06% 0,00% Altri immobili
+# altri_fabbricati | 1,06 percentuale | 0,86% 1,06% 0,00% Fabbricati gruppo D 0,86% 1,06% 0,00% Altri immobili
+# altri_fabbricati | 0,00 percentuale | 0,86% 1,06% 0,00% Fabbricati gruppo D 0,86% 1,06% 0,00% Altri immobili
+# altra_fattispecie | 5,6 per_mille | A/8 e A/9 e relative pertinenze – detrazione € 200,00 5,6 per mille
+# fabbricati_rurali_strumentali | 1 per_mille | 5,6 per mille Fabbricati rurali ad uso strumentale 1 per mille
+# fabbricati_rurali_strumentali | 10,6 per_mille | della categoria D/10 10,6 per mille
+# altra_fattispecie | 10,6 per_mille | Fabbricati diversi da quelli di cui ai punti precedenti 10,6 per mille
+# terreni_agricoli | 9 per_mille | Fabbricati diversi da quelli di cui ai punti precedenti 10,6 per mille Terreni agricoli 9 per mille
+# aree_fabbricabili | 10,6 per_mille | Terreni agricoli 9 per mille Aree fabbricabili 10,6 per mille
+# ===== testo =====
+COMUNE DI REMEDELLO
+PROVINCIA DI BRESCIA
+DELIBERAZIONE DEL CONSIGLIO COMUNALE
+Numero  6   del  21-04-2023
+Oggetto: APPROVAZIONE ALIQUOTE IMU DA APPLICARE PER L'ANNO 2023.
+L'anno  duemilaventitre il giorno  ventuno del mese di aprile alle ore 18:30, presso la Sala 
+Civica, convocato nei modi di legge, si è riunito il Consiglio Comunale convocato, a norma 
+di legge, in sessione Ordinaria in Prima convocazione in seduta Pubblica.
+Dei Signori Consiglieri assegnati a questo Comune e in carica: 
+Ferrari Simone P Guerreschi Fabio P
+Ceruti Francesca P Rech Daldosso Pierangelo P
+Galuppini Elisa P Piacentini Angelo P
+Savani Kristian P Edalini Daniela P
+Bertocchi Mauro P Hysenbelliu Altin P
+Ferrari Roberta P Tavernini Erika A
+Maifredi Lorenzo P
+ne risultano presenti n.   12 e assenti n.    1. 
+Assume la presidenza l’Ing. Ferrari Simone in qualità di SINDACO e PRESIDENTE del 
+CONSIGLIO COMUNALE. 
+Partecipa alla seduta il SEGRETARIO COMUNALE Dott. Alessandro Tomaselli.
+ Il Presidente, accertato il numero legale, dichiara aperta la seduta per la trattazione 
+dell’oggetto sopra indicato.
+Sono presenti gli assessori esterni Scalmana, Muchetti e Burato.
+DELIBERA DI CONSIGLIO n. 6 del 21-04-2023  -  pag. 2  -  COMUNE DI REMEDELLO
+IL CONSIGLIO COMUNALE 
+Il Sindaco introduce il sesto punto all’ordine del giorno e cede la parola per l’esposizione al 
+Consigliere Guerreschi.
+PREMESSO che ad opera dell’art. 1, commi da 739 a 783 della Legge 27 dicembre 2019, 
+n. 160, (Legge di Bilancio 2020) è stata istituita la “nuova” ’IMU a decorrere dal 1° gennaio 
+2020;
+CONSIDERATO che il citato articolo 1, al comma 738 provvede ad abrogare la TASI le cui 
+disposizioni sono assorbite da quelle introdotte per la disciplina della “nuova” IMU;
+PRESO ATTO che i presupposti, della “nuova” IMU sono analoghi a quelli della precedente 
+imposta, come indicato dal comma 740, che conferma il presupposto oggettivo nel 
+possesso di immobili;
+VERIFICATO che la norma richiamata ha assoggettato all’IMU tutti gli immobili situati nel 
+territorio comunale, ad esclusione di quelli espressamente esentati dalla normativa di 
+riferimento;
+RILEVATO che, ai sensi della sopraddetta norma, l’imposta si applica sugli immobili 
+presenti sul territorio comunale, così come definiti dalle disposizioni di cui sopra, pur non 
+costituendo presupposto le unità immobiliari adibite ad abitazione principale, ad eccezione 
+di quelle incluse nelle categorie catastali A/1, A/8 e A/9;
+VERIFICATO che, ai sensi 741, sono definiti gli oggetti imponibili, ossia i fabbricati, le 
+abitazioni principali, le aree edificabili ed i terreni agricoli;
+RILEVATO, nel dettaglio, che sono assimilate alle abitazioni principali:
+1) le unità immobiliari appartenenti alle cooperative edilizie a proprietà indivisa adibite ad 
+abitazione principale e relative pertinenze dei soci assegnatari; 
+2) le unità immobiliari appartenenti alle cooperative edilizie a proprietà indivisa destinate a 
+studenti universitari soci assegnatari, anche in assenza di residenza anagrafica; 
+3) i fabbricati di civile abitazione destinati ad alloggi sociali come definiti dal decreto del 
+Ministro delle infrastrutture 22 aprile 2008, pubblicato nella Gazzetta Ufficiale n. 146 del 
+24 giugno 2008, adibiti ad abitazione principale; 
+4) la casa familiare assegnata al genitore affidatario dei figli, a seguito di provvedimento 
+del giudice che costituisce altresì, ai soli fini dell’applicazione dell’imposta, il diritto di 
+abitazione in capo al genitore affidatario stesso; 
+5) un solo immobile, iscritto o iscrivibile nel catasto edilizio urbano come unica unità 
+immobiliare, posseduto e non concesso in locazione dal personale in servizio 
+permanente appartenente alle Forze armate e alle Forze di polizia ad ordinamento 
+militare e da quello dipendente delle Forze di polizia ad ordinamento civile, nonché dal 
+personale del Corpo nazionale dei vigili del fuoco e, fatto salvo quanto previsto 
+dall’articolo 28, comma 1, del decreto legislativo 19 maggio 2000, n. 139, dal personale 
+appartenente alla carriera prefettizia, per il quale non sono richieste le condizioni della 
+dimora abituale e della residenza anagrafica; 
+PRESO ATTO che ai sensi dell’art. 1, comma 742, il Comune è soggetto attivo dell’imposta 
+introdotta e, dunque, ente impositore in relazione alla nuova IMU;
+RILEVATO che il comma 744 conferma la riserva allo Stato della quota IMU fino alla 
+misura del 7,6 per mille, con riferimento ai fabbricati accatastati nel gruppo “D”, ad 
+eccezione dei “D/10”, riconoscendo ai Comuni le somme derivanti da attività di 
+accertamento, in replica a quanto applicato con la vecchia IMU;
+DELIBERA DI CONSIGLIO n. 6 del 21-04-2023  -  pag. 3  -  COMUNE DI REMEDELLO
+PRESO ATTO che l’aliquota base è stabilita nella misura dello 0,86%, ad eccezione di 
+quella relativa agli immobili accatastati nel gruppo “D” che resta pari allo 0,76%;
+CONSIDERATO che il Comune può modulare le aliquote aumentandole fino all’1,06%, che 
+può raggiungere il valore dell’1,14% per i Comuni che avevano applicato la maggiorazione 
+TASI, con possibilità di ridurle fino all’azzeramento;
+VISTO il comma 748, che fissa l’aliquota di base per l’abitazione principale, inclusa nelle 
+categorie catastali A/1, A/8 e A/9 e per le relative pertinenze nella misura dello 0,5 per 
+cento, con possibilità per il Comune di aumentarla di 0,1 punti percentuali o diminuirla fino 
+all’azzeramento, mediante apposita deliberazione del consiglio comunale;
+VISTO il comma 750, che stabilisce l’aliquota di base per i fabbricati rurali ad uso 
+strumentale, di cui all’articolo 9, comma 3-bis, del decreto-legge 30 dicembre 1993, n. 557, 
+convertito, con modificazioni, dalla legge 26 febbraio 1994, n. 133, nella misura dello 0,1 
+per cento, con facoltà peri Comuni di ridurla fino all’azzeramento;
+VISTO il comma 751, che esonera dall’IMU i fabbricati costruiti e destinati dall’impresa 
+costruttrice alla vendita, così qualificati e fintanto che permanga tale destinazione e non 
+siano in ogni caso locati, a decorrere dall’anno d’imposta 2022, in presenza delle 
+condizioni suddette;
+VISTO il comma 752, che consente ai Comuni di modificare l’aliquota di base per i terreni 
+agricoli, fissata nella misura dello 0,76 per cento, con aumento fino all’1,06 per cento o 
+diminuzione fino all’azzeramento;
+VISTO il comma 753, che indica l’aliquota per gli immobili ad uso produttivo classificati nel 
+gruppo catastale D, nella misura di base dello 0,86 per cento, di cui la quota pari allo 0,76 
+per cento è riservata allo Stato, prevedendo la facoltà per i Comuni, mediante 
+deliberazione del consiglio comunale, di aumentarla fino all’1,06 per cento o diminuirla fino 
+al limite dello 0,76 per cento;
+VISTO il comma 754, che stabilisce l’aliquota base per gli immobili diversi dall’abitazione 
+principale e diversi da quelli indicati nei precedenti punti, è pari allo 0,86 per cento, 
+fornendo ai Comuni la possibilità, con deliberazione del Consiglio Comunale, di aumentarla 
+fino all’1,06 per cento o diminuirla fino all’azzeramento;
+VISTO il comma 755, che disciplina l’aliquota degli immobili non esentati, ai sensi dei 
+commi da 10 a 26 dell’art. 1, della Legge n. 208/2015, per i quali i Comuni, con espressa 
+deliberazione del consiglio comunale, possono aumentare ulteriormente l’aliquota massima 
+dell’1,06 per cento di cui al comma 754, fino all’1,14 per cento, in sostituzione della 
+maggiorazione del tributo per i servizi indivisibili (TASI), di cui al comma 677, dell’art. 1, 
+della Legge n. 147/2013, nella stessa misura già applicata per l’anno 2015 e 
+successivamente confermata;
+CONSIDERATO che per le fattispecie di cui al precedente capoverso, il Comune, negli 
+anni successivi possono solo ridurre la maggiorazione, restando esclusa ogni possibilità di 
+variazione in aumento;
+VISTO il comma 756, che dispone, a decorrere dall’anno 2021, che i Comuni, in deroga 
+all’articolo 52, del D.Lgs. n. 446/1997, hanno la possibilità di diversificare le aliquote di cui 
+ai precedenti punti, esclusivamente con riferimento alle fattispecie individuate da apposito 
+decreto del Ministro dell’economia e delle finanze;
+PRESO ATTO che la Risoluzione n. 1/DF del MEF del 18 febbraio 2020 ha chiarito che 
+l’obbligo di compilazione del predetto prospetto delle aliquote della nuova IMU, è iniziato a 
+decorrere per l’anno d’imposta 2021;
+VERIFICATO che anche per l’anno 2021 non è stato emanato il decreto di cui al richiamato 
+comma 756, con la conseguenza che, anche per tale anno d’imposta, non vi è obbligo per 
+il Comune di compilare il prospetto delle aliquote IMU;
+DELIBERA DI CONSIGLIO n. 6 del 21-04-2023  -  pag. 4  -  COMUNE DI REMEDELLO
+CONSIDERATO il permanere del vuoto normativo, in ordine all’emanazione dell’apposito 
+decreto con cui deve essere fissata l’articolazione con cui possono essere approvate le 
+aliquote IMU e, pertanto, il Comune non è sottoposto ad alcun vincolo nell’individuazione 
+delle aliquote IMU da applicare;
+VISTO il decreto interministeriale 20 luglio 2021 che ha stabilito le regole per 
+l’approvazione delle specifiche tecniche del formato elettronico utile per l’invio telematico 
+delle delibere regolamentari e tariffarie relative alle entrate degli enti locali;
+RILEVATO che detto decreto ha specificato le caratteristiche che devono possedere gli atti 
+da inserire sul Portale del Federalismo Fiscale e le procedure per la trasmissione 
+telematica delle delibere comunali;
+DATO ATTO che per l’approvazione delle aliquote IMU, il comma 757, della Legge n. 
+160/2019, ha disposto, altresì, che il Comune deve procedere adottando specifiche 
+procedure, ora dettate dal decreto interministeriale del 20 luglio 2021;
+EVIDENZIATO che, stante l’assenza del decreto previsto dal comma 756, il Comune può 
+approvare le aliquote IMU senza dover tener conto di alcun vincolo normativo;
+ATTESO che, ai sensi del comma 767, le aliquote e i regolamenti hanno efficacia per 
+l’anno di riferimento purché siano pubblicate sul sito internet del Dipartimento delle finanze 
+del Ministero dell’economia e delle finanze, sempre che la delibera sia inserita nel Portale 
+del MEF entro il 14 ottobre;
+EVIDENZIATO che in caso di mancata pubblicazione, si applicano le aliquote e i 
+regolamenti vigenti nell’anno precedente, ai sensi dell’art. 1, comma 169. della Legge n. 
+296/2006;
+RILEVATO che il comma 777, ha ripristinato la potestà regolamentare già riconosciuta in 
+vigenza di I.C.I. consentendo, fra le varie casistiche, la possibilità di stabilire l’esenzione 
+dell’immobile dato in comodato gratuito al comune o ad altro ente territoriale, o ad ente non 
+commerciale, esclusivamente per l’esercizio dei rispettivi scopi istituzionali o statutari;
+CONSIDERATO che la potestà regolamentare sopra citata può essere esercitata entro i 
+limiti posti dallo stesso articolo 52, comma 1, che recita: “Le province ed i comuni possono 
+disciplinare con regolamento le proprie entrate, anche tributarie, salvo per quanto attiene 
+alla individuazione e definizione delle fattispecie imponibili, dei soggetti passivi e della 
+aliquota massima dei singoli tributi, nel rispetto delle esigenze di semplificazione degli 
+adempimenti dei contribuenti. Per quanto non regolamentato si applicano le disposizioni di 
+legge vigenti”;
+VERIFICATO che, stante la possibilità di ridurre le aliquote fino all’azzeramento, il Comune 
+può approvare aliquote pari a zero o a misure alquanto contenute, per le fattispecie di cui 
+al comma 777;
+CONSIDERATO che, in adozione alle previsioni normative illustrate, le aliquote applicabili 
+sono le seguenti:
+ALIQUOTE Tipo di immobile
+Base Massima Minima
+0,50% 0,60% 0,00% Abitazione principale di lusso
+0,10% 0,10% 0,00% Fabbricati rurali strumentali
+0,10% 0,25% 0,00% "Beni merce"
+0,76% 1,06% 0,00% Terreni agricoli
+0,86% 1,06% 0,00% Fabbricati gruppo "D"
+0,86% 1,06% 0,00% Altri immobili
+DELIBERA DI CONSIGLIO n. 6 del 21-04-2023  -  pag. 5  -  COMUNE DI REMEDELLO
+ATTESO che l’articolazione delle aliquote per l’anno 2023 sarà la seguente:
+TIPOLOGIA IMMOBILI ALIQUOTA
+Abitazione principale classificata nelle categorie catastali A/1, 
+A/8 e A/9 e relative pertinenze – detrazione € 200,00
+5,6 per mille
+Fabbricati rurali ad uso strumentale 1 per mille
+Fabbricati classificati nel gruppo catastale D ad eccezione 
+della categoria D/10
+10,6 per mille
+Fabbricati diversi da quelli di cui ai punti precedenti 10,6 per mille
+Terreni agricoli 9 per mille
+Aree fabbricabili 10,6 per mille
+RIMARCATO che a decorrere dall’anno d’imposta 2021, tutte le deliberazioni 
+regolamentari e tariffarie relative all’IMU devono essere inserite sull’apposito Portale del 
+Ministero dell’Economia e delle Finanze, Dipartimento delle finanze;
+RILEVATO che tale adempimento consente di attribuire pubblicità costitutiva e, dunque, 
+conferisce efficacia alle medesime deliberazioni, le cui previsioni decorreranno dal 1° 
+gennaio dell’anno di riferimento.
+TENUTO CONTO che per quanto non specificamente ed espressamente previsto 
+nell’allegato Regolamento si rinvia alle norme vigenti inerenti alla “nuova” IMU ed alle altre 
+norme vigenti e compatibili con la nuova imposta, anche con riferimento alla Legge 27 
+Luglio 2000 n. 212 “Statuto dei diritti del contribuente”;
+VISTO l’art. 53, comma 16, della legge n. 388/2000, che dispone che il termine «per 
+approvare i regolamenti relativi alle entrate degli enti locali, è stabilito entro la data 
+fissata da norme statali per la deliberazione del bilancio di previsione» e che «i 
+regolamenti sulle entrate, anche se approvati successivamente all'inizio dell'esercizio 
+purché entro il termine di cui sopra, hanno effetto dal 1° gennaio dell'anno di 
+riferimento»;
+VISTO che il termine per l’approvazione del Bilancio di Previsione 2023/2025 degli Enti 
+Locali è stato differito al 30 aprile 2023 dall’art. 1 comma 775 della Legge 29 dicembre 
+2022, n. 197 (Legge di Bilancio 2023); 
+RICHIAMATI l’art. 107 del D.Lgs. 18.08.2000, n. 267 e l’art. 4 del D.Lgs. 30.03.2001, 
+n.165, i quali, in attuazione del principio della distinzione tra indirizzo e controllo da un lato, 
+e attuazione e gestione dall’altro, prevedono che:
+- gli organi di governo esercitano le funzioni di indirizzo politico-amministrativo, ovvero 
+definiscono gli obiettivi ed i programmi da attuare, adottano gli atti rientranti nello 
+svolgimento di tali funzioni e verificano la rispondenza dei risultanti dell’attività 
+amministrativa e della gestione degli indirizzi impartiti;
+- ai dirigenti spettano i compiti di attuazione degli obiettivi e dei programmi definiti con gli 
+atti di indirizzo. Ad essi è attribuita la responsabilità esclusiva dell’attività amministrativa, 
+della gestione e dei relativi risultati in relazione agli obiettivi dell’ente;
+VISTA la relazione del responsabile del servizio;
+PRESO ATTO del parere tecnico contabile favorevole ex art. 49, D.Lgs. n. 267/2000, 
+espresso dal Responsabile dell’Area Finanziaria in ordine alla regolarità contabile; 
+Con la seguente votazione resa nei modi di legge da n. 12 Consiglieri presenti e votanti: 
+DELIBERA DI CONSIGLIO n. 6 del 21-04-2023  -  pag. 6  -  COMUNE DI REMEDELLO
+Favorevoli n. 9
+Contrari n. 0
+Astenuti n. 3 (Piacentini, Edalini, Hysenbelliu)
+D E L I B E R A
+1. tutto quanto esposto in premessa è parte integrante e sostanziale della presente 
+deliberazione;
+2. di confermare per l’annualità 2023 le aliquote della “nuova” IMU già approvate per 
+l’esercizio finanziario 2022 e riepilogate nel seguente prospetto:
+TIPOLOGIA IMMOBILI ALIQUOTA
+Abitazione principale classificata nelle categorie catastali A/1, 
+A/8 e A/9 e relative pertinenze – detrazione € 200,00
+5,6 per mille
+Fabbricati rurali ad uso strumentale 1 per mille
+Fabbricati classificati nel gruppo catastale D ad eccezione 
+della categoria D/10
+10,6 per mille
+Fabbricati diversi da quelli di cui ai punti precedenti 10,6 per mille
+Terreni agricoli 9 per mille
+Aree fabbricabili 10,6 per mille
+3. di prendere atto che le predette aliquote avranno decorrenza dal 1° gennaio 2023;
+4. di dare atto che la presente deliberazione sarà inserita nell’apposito Portale del 
+Federalismo Fiscale, con le modalità indicate in premessa, conferendo efficacia alla 
+medesima;
+Con voti favorevoli n. 9, contrari 0, astenuti 3 (Piacentini, Edalini, Hysenbelliu),  legalmente 
+espressi da n. 12 Consiglieri presenti e n. 12 votanti, si dichiara il presente provvedimento 
+immediatamente eseguibile ai sensi dell’art. 134, quarto comma, del D.Lgs. 267/2000.
+OGGETTO:  APPROVAZIONE ALIQUOTE IMU DA APPLICARE PER L’ANNO 2023.
+Parere di regolarità tecnico contabile del Responsabile Area Finanziaria, Rag. Monica 
+Treccani ai sensi dell’art. 49 comma 1 del D. Lgs. 267/00 in data 14.04.2023: 
+FAVOREVOLE.
+COMUNE DI REMEDELLO
+PROVINCIA DI BRESCIA
+DELIBERA DI CONSIGLIO n. 6 del 21-04-2023  -  pag. 7  -  COMUNE DI REMEDELLO
+Il presente verbale viene letto, approvato e sottoscritto. 
+       Il Presidente      Il Segretario Comunale
+F.to Ing. Ferrari Simone    F.to Dott. Tomaselli Alessandro
+________________________________________________________________________
+_____
+DELIBERAZIONE DEL CONSIGLIO COMUNALE
+     La sottoscritta, Michela Ubbiali, funzionario delegato al servizio delle pubblicazioni 
+aventi effetto di pubblicità legale, visti gli atti d’ufficio;
+    Visto lo statuto comunale,
+ATTESTA
+che la presente deliberazione è stata pubblicata, in data odierna, per rimanervi per 15 
+giorni consecutivi nel sito web istituzionale di questo Comune accessibile al pubblico ( art. 
+32, comma 1, della legge 18 giugno 2009, n. 69).
+Remedello, li 09.05.2023           
+Il funzionario delegato
+F.to Ubbiali Michela
+________________________________________________________________________
+_____
+Il sottoscritto, visti gli atti d’ufficio,
+ATTESTA
+che la presente deliberazione è stata pubblicata nel sito web istituzionale di questo 
+Comune per quindici giorni consecutivi dal 09.05.2023 al 24.05.2023 ed
+ è divenuta esecutiva oggi, decorsi 10 giorni dall’ultimo di pubblicazione (Art. 134, 
+comma 3° del T.U. n. 267/2000).
+ è stata dichiarata immediatamente eseguibile ( Art. 134, comma 4° del T.U. n.267/2000)
+Remedello, li  09.05.2023          
+Il funzionario delegato
+F.to Ubbiali Michela
+________________________________________________________________________
+_____

@@ -1,0 +1,266 @@
+# GIBELLINA (TP) 2022 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 1,14 percentuale | valore dell’1,14% per i C om uni che avevano applicato la m aggiorazione TA SI, con possibilità di ridurle fino
+# altra_fattispecie | 0,10 percentuale | im m obili m erce era stata applicata l’aliquota del 0,10%
+# altra_fattispecie | 0,50 percentuale | 0,50% 0,60% 0,00% A bitazione principale in cat. A /1, A /8 e A /9
+# altra_fattispecie | 0,60 percentuale | 0,50% 0,60% 0,00% A bitazione principale in cat. A /1, A /8 e A /9
+# altra_fattispecie | 0,00 percentuale | 0,50% 0,60% 0,00% A bitazione principale in cat. A /1, A /8 e A /9
+# altra_fattispecie | 0,10 percentuale | 0,50% 0,60% 0,00% A bitazione principale in cat. A /1, A /8 e A /9 0,10% 0,10% 0,00% Fabbricati rurali strum entali
+# altra_fattispecie | 0,00 percentuale | 0,50% 0,60% 0,00% A bitazione principale in cat. A /1, A /8 e A /9 0,10% 0,10% 0,00% Fabbricati rurali strum entali
+# terreni_agricoli | 0,76 percentuale | 0,10% 0,10% 0,00% Fabbricati rurali strum entali 0,76% 1,06% 0,00% Terreni agricoli
+# terreni_agricoli | 1,06 percentuale | 0,10% 0,10% 0,00% Fabbricati rurali strum entali 0,76% 1,06% 0,00% Terreni agricoli
+# terreni_agricoli | 0,00 percentuale | 0,10% 0,10% 0,00% Fabbricati rurali strum entali 0,76% 1,06% 0,00% Terreni agricoli
+# terreni_agricoli | 0,86 percentuale | 0,76% 1,06% 0,00% Terreni agricoli 0,86% 1,06% 0,00% Fabbricati gruppo D
+# terreni_agricoli | 1,06 percentuale | 0,76% 1,06% 0,00% Terreni agricoli 0,86% 1,06% 0,00% Fabbricati gruppo D
+# terreni_agricoli | 0,00 percentuale | 0,76% 1,06% 0,00% Terreni agricoli 0,86% 1,06% 0,00% Fabbricati gruppo D
+# altra_fattispecie | 0,86 percentuale | 0,86% 1,06% 0,00% Fabbricati gruppo D 0,86% 1,06% 0,00% A ltri im m obili
+# altra_fattispecie | 1,06 percentuale | 0,86% 1,06% 0,00% Fabbricati gruppo D 0,86% 1,06% 0,00% A ltri im m obili
+# altra_fattispecie | 0,00 percentuale | 0,86% 1,06% 0,00% Fabbricati gruppo D 0,86% 1,06% 0,00% A ltri im m obili
+# altra_fattispecie | 0,50 percentuale | TIPO LO G IA IM M O B ILE A LIQ U O TA A bitazione principale in cat. A /1, A /8 e A /9 0,50%
+# altra_fattispecie | 0,10 percentuale | A bitazione principale in cat. A /1, A /8 e A /9 0,50% Fabbricati rurali strum entali 0,10%
+# terreni_agricoli | 0,76 percentuale | Fabbricati rurali strum entali 0,10% Terreni agricoli 0,76%
+# terreni_agricoli | 0,86 percentuale | Terreni agricoli 0,76% Fabbricati gruppo D 0,86%
+# altra_fattispecie | 0,86 percentuale | Fabbricati gruppo D 0,86% A ltri im m obili 0,86%
+# altra_fattispecie | 0,50 percentuale | 0,50% abitazione principale classificata nelle categorie catastali A /1, A /8 e A /9 e relative
+# altra_fattispecie | 0,10 percentuale | R epubblica 24 luglio 1977, n. 616 0,10% fabbricati rurali strum entali
+# terreni_agricoli | 0,76 percentuale | 0,10% fabbricati rurali strum entali 0,76% terreni agricoli
+# altra_fattispecie | 0,86 percentuale | Pag. 5 0,86% fabbricati gruppo “D ”
+# altra_fattispecie | 0,86 percentuale | 0,86% fabbricati gruppo “D ” 0,86% altri im m obili
+# ===== testo =====
+C O M U N E D I G IBELLIN A
+L ibero C onsorzio C om unale di Trapani
+O R IG IN A L E  D I V E R B A L E
+D I C O N SIG L IO  C O M U N A L E
+N .    20   . del    18-07-2022   .
+O G G E TTO : M odifica deliberazione di C .C . n. 11 del 30/05/2022. A pprovazione aliquote Im u da applicare per l'anno 2022
+L’anno  duem ilaventidue addì  diciotto del m ese di luglio, a seguito di invito diram ato dal
+Presidente del C onsiglio in data 12/07/2022, si è riunito il C onsiglio C om unale in sessione ordinaria
+Presiede la seduta il D ott. B onanno V ito nella sua qualità di Presidente, e sono rispettivam ente
+presenti ed assenti i seguenti sigg.:
+C ognom e e N om e Presente/A ss ente C ognom e e N om e Presente/A ssente
+B onanno V ito Presente Pirrello D aniela Presente
+C iolino V incenzo Presente Fontana M atteo Presente
+O liveri M anuela A ssente Pace Elena Presente
+Zum m o A ngela Presente B arbiera Francesca A ssente
+A gosta N icola Presente Lanfranca A ntonella Presente
+C iaravolo Pasquale Presente
+C on l’assistenza del Segretario G enerale D ott. Leonardo Lo B iundo.
+Il Presidente constatato che gli intervenuti sono in num ero legale dichiara aperta la riunione ed
+invita i consiglieri a deliberare sull’oggetto sopra indicato.
+C om une di G ibellina - Libero C onsorzio C om unale di Trapani
+O riginale di D E LIBE R A  D I C O N SIG LIO  n. 20 del 18-07-2022
+Pag. 1
+PR EM ESSO  che ad opera dell’art. 1, com m i da 739 a 783 della Legge 27 dicem bre 2019, n. 160, (Legge di
+B ilancio 2020) è stata istituita la “nuova” ’IM U  a decorrere dal 1° gennaio 2020;
+C O N SID ER A TO  che il citato articolo 1, al com m a 738 provvede ad abrogare la TA SI le cui disposizioni sono
+assorbite da quelle introdotte per la disciplina della “nuova” IM U ;
+PR ESO  A TTO  che i presupposti, della “nuova” IM U  sono analoghi a quelli della precedente im posta, com e
+indicato dal com m a 740, che conferm a il presupposto oggettivo nel possesso di im m obili;
+V ER IFIC A TO  che la norm a richiam ata ha assoggettato all’IM U  tutti gli im m obili situati nel territorio com unale, ad
+esclusione di quelli espressam ente esentati dalla norm ativa di riferim ento;
+R ILEV A TO  che, ai sensi della sopraddetta norm a, l’im posta si applica sugli im m obili presenti sul territorio
+com unale, così com e definiti dalle disposizioni di cui sopra, pur non costituendo presupposto le unità im m obiliari
+adibite ad abitazione principale, ad eccezione di quelle incluse nelle categorie catastali A /1, A /8 e A /9;
+V ER IFIC A TO  che, ai sensi 741, sono definiti gli oggetti im ponibili, ossia i fabbricati, le abitazioni principali, le
+aree edificabili ed i terreni agricoli;
+R ILEV A TO , nel dettaglio, che sono assim ilate alle abitazioni principali:
+1) le unità im m obiliari appartenenti alle cooperative edilizie a proprietà indivisa adibite ad abitazione principale e
+relative pertinenze dei soci assegnatari;
+2) le unità im m obiliari appartenenti alle cooperative edilizie a proprietà indivisa destinate a studenti universitari
+soci assegnatari, anche in assenza di residenza anagrafica;
+3) i fabbricati di civile abitazione destinati ad alloggi sociali com e definiti dal decreto del M inistro delle
+infrastrutture 22 aprile 2008, pubblicato nella G azzetta U fficiale n. 146 del 24 giugno 2008, adibiti ad abitazione
+principale;
+4) la casa fam iliare assegnata al genitore affidatario dei figli, a seguito di provvedim ento del giudice che
+costituisce altresì, ai soli fini dell’applicazione dell’im posta, il diritto di abitazione in capo al genitore affidatario
+stesso;
+5) un solo im m obile, iscritto o iscrivibile nel catasto edilizio urbano com e unica unità im m obiliare, posseduto e
+non concesso in locazione dal personale in servizio perm anente appartenente alle Forze arm ate e alle Forze di
+polizia ad ordinam ento m ilitare e da quello dipendente delle Forze di polizia ad ordinam ento civile, nonché dal
+personale del C orpo nazionale dei vigili del fuoco e, fatto salvo quanto previsto dall’articolo 28, com m a 1, del
+decreto legislativo 19 m aggio 2000, n. 139, dal personale appartenente alla carriera prefettizia, per il quale non
+sono richieste le condizioni della dim ora abituale e della residenza anagrafica;
+PR ESO  A TTO  che ai sensi dell’art. 1, com m a 742, il C om une è soggetto attivo dell’im posta introdotta e, dunque,
+ente im positore in relazione alla nuova IM U ;
+D A TO  A TTO  che l’art. 1, com m a 744, della L. n. 160/2019, conferm a che è riservato allo Stato il gettito dell'IM U
+derivante dagli im m obili ad uso produttivo classificati nel gruppo catastale D , calcolato ad aliquota dello 0,76 per
+cento; tale riserva non si applica agli im m obili ad uso produttivo classificati nel gruppo catastale D  posseduti dai
+com uni e che insistono sul rispettivo territorio. Le attività di accertam ento e riscossione relative agli im m obili ad
+uso produttivo classificati nel gruppo catastale D  sono svolte dai com uni, ai quali spettano le m aggiori som m e
+derivanti dallo svolgim ento delle suddette attività a titolo di im posta, interessi e sanzioni. Il successivo com m a 753
+fissa, inoltre, per gli stessi im m obili, l'aliquota di base allo 0,86 per cento, di cui la quota pari allo 0,76 per cento è
+riservata allo Stato, m entre i com uni, con deliberazione del C onsiglio com unale, possono aum entarla sino all'1,06
+per cento o dim inuirla fino al lim ite dello 0,76 per cento.
+C O N SID ER A TO  che il C om une può m odulare le aliquote aum entandole fino all’1,06% , che può raggiungere il
+valore dell’1,14%  per i C om uni che avevano applicato la m aggiorazione TA SI, con possibilità di ridurle fino
+all’azzeram ento;
+V ISTO  il com m a 748, che fissa l’aliquota di base per l’abitazione principale, inclusa nelle categorie catastali A /1,
+A /8 e A /9 e per le relative pertinenze nella m isura dello 0,5 per cento, con possibilità per il C om une di aum entarla
+di 0,1 punti percentuali o dim inuirla fino all’azzeram ento, m ediante apposita deliberazione del consiglio com unale;
+C om une di G ibellina - Libero C onsorzio C om unale di Trapani
+O riginale di D E LIBE R A  D I C O N SIG LIO  n. 20 del 18-07-2022
+Pag. 2
+V ISTO  il com m a 750, che stabilisce l’aliquota di base per i fabbricati rurali ad uso strum entale, di cui all’articolo
+9, com m a 3-bis, del decreto-legge 30 dicem bre 1993, n. 557, convertito, con m odificazioni, dalla legge 26 febbraio
+1994, n. 133, nella m isura dello 0,1 per cento, con facoltà peri C om uni di ridurla fino all’azzeram ento;
+V ISTO  il com m a 751, che esonera dall’IM U  i fabbricati costruiti e destinati dall’im presa costruttrice alla vendita,
+così qualificati e fintanto che perm anga tale destinazione e non siano in ogni caso locati, a decorrere dall’anno
+d’im posta 2022, in presenza delle condizioni suddette;
+V ISTO  il com m a 752, che consente ai C om uni di m odificare l’aliquota di base per i terreni agricoli, fissata nella
+m isura dello 0,76 per cento, con aum ento fino all’1,06 per cento o dim inuzione fino all’azzeram ento;
+V ISTO  il com m a 753, che indica l’aliquota per gli im m obili ad uso produttivo classificati nel gruppo catastale D ,
+nella m isura di base dello 0,86 per cento, di cui la quota pari allo 0,76 per cento è riservata allo Stato, prevedendo
+la facoltà per i C om uni, m ediante deliberazione del consiglio com unale, di aum entarla fino all’1,06 per cento o
+dim inuirla fino al lim ite dello 0,76 per cento;
+V ISTO  il com m a 754, che stabilisce l’aliquota base per gli im m obili diversi dall’abitazione principale e diversi da
+quelli indicati nei precedenti punti, è pari allo 0,86 per cento, fornendo ai C om uni la possibilità, con deliberazione
+del C onsiglio C om unale, di aum entarla fino all’1,06 per cento o dim inuirla fino all’azzeram ento;
+V ISTO  il com m a 755, che disciplina l’aliquota degli im m obili non esentati, ai sensi dei com m i da 10 a 26 dell’art.
+1, della Legge n. 208/2015, per i quali i C om uni, con espressa deliberazione del consiglio com unale, possono
+aum entare ulteriorm ente l’aliquota m assim a dell’1,06 per cento di cui al com m a 754, fino all’1,14 per cento, in
+sostituzione della m aggiorazione del tributo per i servizi indivisibili (TA SI), di cui al com m a 677, dell’art. 1, della
+Legge n. 147/2013, nella stessa m isura già applicata per l’anno 2015 e conferm ata fino all’anno 2019 alle
+condizioni di cui al com m a 28, dell’art. 1, della Legge n. 208/2015.
+C O N SID ER A TO  che per le fattispecie di cui al precedente capoverso, il C om une, negli anni successivi possono
+solo ridurre la m aggiorazione, restando esclusa ogni possibilità di variazione in aum ento;
+V ISTO  il com m a 756, che dispone, a decorrere dall’anno 2021, i com uni, in deroga all’articolo 52 del D .Lgs. n.
+446/1997, la possibilità per i C om uni di diversificare le aliquote di cui ai precedenti punti, esclusivam ente con
+riferim ento alle fattispecie individuate da apposito decreto del M inistro dell’econom ia e delle finanze;
+R ILEV A TO  che, ai sensi del com m a 757, anche qualora il C om une non intenda diversificare le aliquote rispetto a
+quelle indicate dalla Legge n. 160/2019, la delibera di approvazione delle aliquote deve essere redatta accedendo
+all’applicazione disponibile nel Portale del federalism o fiscale, che consente l’elaborazione di un apposito
+prospetto delle aliquote;
+PR ESO  A TTO  che la R isoluzione n. 1/D F del M EF del 18 febbraio 2020 ha chiarito che l’obbligo di com pilazione
+del predetto prospetto delle aliquote della nuova IM U , inizierà a decorrere per l’anno d’im posta 2021;
+V ER IFIC A TO  che anche per l’anno 2021 non è stato em anato il decreto di cui al richiam ato com m a 756, con la
+conseguenza che, anche per tale anno d’im posta, non vi è obbligo per il C om une di com pilare il prospetto delle
+aliquote IM U ;
+C O N SID ER A TO  il perm anere del vuoto norm ativo, in ordine all’em anazione dell’apposito decreto con cui deve
+essere fissata l’articolazione con cui possono essere approvate le aliquote IM U  e, pertanto, il C om une non è
+sottoposto ad alcun vincolo nell’individuazione delle aliquote IM U  da applicare;
+V ISTO  il decreto interm inisteriale 20 luglio 2021 che ha stabilito le regole per l’approvazione delle specifiche
+tecniche del form ato elettronico utile per l’invio telem atico delle delibere regolam entari e tariffarie relative alle
+entrate degli enti locali;
+R ILEV A TO  che detto decreto ha specificato le caratteristiche che devono possedere gli atti da inserire sul Portale
+del Federalism o Fiscale e le procedure per la trasm issione telem atica delle delibere com unali;
+D A TO  A TTO  che per l’approvazione delle aliquote IM U , il com m a 757, della Legge n. 160/2019, ha disposto,
+altresì, che il C om une deve procedere adottando specifiche procedure, ora dettate dal decreto interm inisteriale del
+20 luglio 2021;
+C om une di G ibellina - Libero C onsorzio C om unale di Trapani
+O riginale di D E LIBE R A  D I C O N SIG LIO  n. 20 del 18-07-2022
+Pag. 3
+EV ID EN ZIA TO  che, stante l’assenza del decreto previsto dal com m a 756, il C om une può approvare le aliquote
+IM U , per l’anno d’im posta 2022, senza dover tener conto di alcun vincolo norm ativo;
+A TTESO  che, ai sensi del com m a 767, le aliquote e i regolam enti hanno efficacia per l’anno di riferim ento purché
+siano pubblicate sul sito internet del D ipartim ento delle finanze del M inistero dell’econom ia e delle finanze, sem pre
+che la delibera sia inserita nel Portale del M EF entro il 14 ottobre;
+EV ID EN ZIA TO  che in caso di m ancata pubblicazione, si applicano le aliquote e i regolam enti vigenti nell’anno
+precedente, ai sensi dell’art. 1, com m a 169. della Legge n. 296/2006;
+R ILEV A TO  che il com m a 777, ha ripristinato la potestà regolam entare già riconosciuta in vigenza di I.C .I.
+consentendo, fra le varie casistiche, la possibilità di stabilire l’esenzione dell’im m obile dato in com odato gratuito al
+com une o ad altro ente territoriale, o ad ente non com m erciale, esclusivam ente per l’esercizio dei rispettivi scopi
+istituzionali o statutari;
+C O N SID ER A TO  che la potestà regolam entare sopra citata può essere esercitata entro i lim iti posti dallo stesso
+articolo 52, com m a 1, che recita:  Le province ed i com uni possono disciplinare con regolam ento le proprie
+entrate, anche tributarie, salvo per quanto attiene alla individuazione e definizione delle fattispecie im ponibili, dei
+soggetti passivi e della aliquota m assim a dei singoli tributi, nel rispetto delle esigenze di sem plificazione degli
+adem pim enti dei contribuenti. Per quanto non regolam entato si applicano le disposizioni di legge vigenti”;
+V ER IFIC A TO  che, stante la possibilità di ridurre le aliquote fino all’azzeram ento, il C om une può approvare
+aliquote pari a zero o a m isure alquanto contenute, per le fattispecie di cui al com m a 777;
+V IST O  l’art. 1, com m a 751, della legge 27 dicem bre 2019, n. 160 che a decorrere dal 1 gennaio 2022 ha
+esonerato dal pagam ento dell’im u i fabbricati costruiti e destinati dall’im presa costruttrice alla vendita,
+finchè perm anga tale destinazione e non siano in ogni caso locati (c.d. im m obili m erce);
+C O N SID E R A T O  che, per m ero errore, nella delibera n. 11 approvata dal C .C . in data 30 m aggio 2022    agli
+im m obili m erce era stata applicata l’aliquota del 0,10% ;
+C O N SID ER A TO  che, in adozione alle previsioni norm ative illustrate, le aliquote applicabili sono le seguenti:
+A LIQ U O TE
+Tipo di im m obile
+B ase M assim a M inim a
+0,50% 0,60% 0,00% A bitazione principale in cat. A /1, A /8 e A /9
+0,10% 0,10% 0,00% Fabbricati rurali strum entali
+0,76% 1,06% 0,00% Terreni agricoli
+0,86% 1,06% 0,00% Fabbricati gruppo "D "
+0,86% 1,06% 0,00% A ltri im m obili
+R ITEN U TO  opportuno, in ragione di quanto prem esso, di applicare per l’anno 2022, le aliquote con questa
+articolazione:
+TIPO LO G IA  IM M O B ILE A LIQ U O TA
+A bitazione principale in cat. A /1, A /8 e A /9 0,50%
+ Fabbricati rurali strum entali 0,10%
+ Terreni agricoli 0,76%
+ Fabbricati gruppo "D " 0,86%
+A ltri im m obili 0,86%
+Im m obili m erce Esenti
+R IM A R C A TO  che a decorrere dall’anno d’im posta 2022, tutte le deliberazioni regolam entari e tariffarie relative
+C om une di G ibellina - Libero C onsorzio C om unale di Trapani
+O riginale di D E LIBE R A  D I C O N SIG LIO  n. 20 del 18-07-2022
+Pag. 4
+all’IM U  devono essere inserite sull’apposito Portale del M inistero dell’Econom ia e delle Finanze, D ipartim ento
+delle finanze, entro il term ine perentorio del 14 ottobre, al fine della loro pubblicazione entro il successivo 28
+ottobre;
+R ILEV A TO  che tale adem pim ento consente di attribuire pubblicità costitutiva e, dunque, conferisce efficacia alle
+m edesim e deliberazioni, le cui previsioni decorreranno dal 1° gennaio dell’anno di riferim ento.
+TEN U TO  C O N TO  che per quanto non specificam ente ed espressam ente previsto nel presente provvedim ento si
+rinvia alle norm e vigenti inerenti alla “nuova” IM U , anche con riferim ento alla Legge 27 Luglio 2000 n. 212
+“Statuto dei diritti del contribuente”;
+V ISTI:
+- l’art. 107, com m a 2, del D .L . n. 18/2020, convertito nella L egge n. 27/2020 che ha differito il term ine di
+approvazione del bilancio di previsione al 31 luglio 2020;
+- l’art. 138, del D .L. n. 34/2020, che ha abrogato l’art. 1, com m a 779, della legge n. 160/2019, che svicolava il
+term ine di approvazione delle aliquote IM U  e del regolam ento IM U  da quello di approvazione del bilancio di
+previsione, fissandolo al entro il 30 giugno 2020, ripristinando così, la precedente previsione norm ativa che
+consente così di applicabile il regim e di approvazione ordinaria, indicato di seguito;
+- l’art. 53, com m a 16, della legge n. 388/2000, che dispone che il term ine «per approvare  i regolam enti relativi
+alle entrate degli enti locali, è stabilito  entro la data fissata  da norm e statali per la deliberazione  del bilancio  di
+previsione » e che «i regolam enti sulle entrate, anche se approvati successivam ente all'inizio dell'esercizio
+purch é entro il term ine di cui sopra, hanno effetto dal 1 ° gennaio dell'anno di riferim ento ».
+R IC H IA M A TI l’art. 107 del D .Lgs 18.08.00, n. 267 e l’art. 4 del D .Lgs. 30.03.2001, n.165, i quali, in attuazione
+del principio della distinzione tra indirizzo e controllo da un lato, e attuazione e gestione dall’altro, prevedono che:
+gli organi di governo esercitano le funzioni di indirizzo politico-am m inistrativo, ovvero definiscono gli obiettivi-
+ed i program m i da attuare, adottano gli atti rientranti nello svolgim ento di tali funzioni e verificano la
+rispondenza dei risultanti dell’attività am m inistrativa e della gestione degli indirizzi im partiti;
+ai dirigenti spettano i com piti di attuazione degli obiettivi e dei program m i definiti con gli atti di indirizzo. A d-
+essi è attribuita la responsabilità esclusiva dell’attività am m inistrativa, della gestione e dei relativi risultati in
+relazione agli obiettivi dell’ente;
+A C Q U ISITI sulla proposta della presente deliberazione, il parere favorevole di regolarità tecnica del
+R esponsabile del Servizio com petente, il parere di regolarità finanziaria del R esponsabile finanziario ed il
+parere dell’organo di revisione;
+V ISTO  lo statuto com unale;
+PR O PO N E
+1. D i dare atto che le prem esse sono parte integrante e sostanziale del dispositivo del presente
+provvedim ento.
+2. D i approvare le aliquote della “nuova IM U ” da applicare nell’anno 2022, com e segue:
+0,50%  abitazione principale classificata nelle categorie catastali A /1, A /8 e A /9 e relative
+pertinenze (art. 1, com m a 748, della L. n. 160/2019); detrazione per l’abitazione principale
+classificata nelle categorie catastali A /1, A /8 e A /9 e relative pertinenze (art. 1, com m a 749, della
+L. n. 160/2019); dall'im posta si detraggono, fino a concorrenza del suo am m ontare, euro 200
+rapportati al periodo dell'anno durante il quale si protrae tale destinazione; se l'unità im m obiliare è
+adibita ad abitazione principale da più soggetti passivi, la detrazione spetta a ciascuno di essi
+proporzionalm ente alla quota per la quale la destinazione m edesim a si verifica. La suddetta
+detrazione si applica agli alloggi regolarm ente assegnati dagli istituti autonom i per le case
+popolari (IA C P) o dagli enti di edilizia residenziale pubblica, com unque denom inati, aventi le
+stesse finalità degli IA C P, istituiti in attuazione dell'articolo 93 del decreto del Presidente della
+R epubblica 24 luglio 1977, n. 616;
+0,10%  fabbricati rurali strum entali;
+0,76%  terreni agricoli;
+C om une di G ibellina - Libero C onsorzio C om unale di Trapani
+O riginale di D E LIBE R A  D I C O N SIG LIO  n. 20 del 18-07-2022
+Pag. 5
+0,86%  fabbricati gruppo “D ”
+0,86%  altri im m obili
+di prendere atto che le predette aliquote avranno decorrenza dal 1° gennaio 2022;3.
+di dare atto che la presente deliberazione sarà inserita nell’apposito Portale del Federalism o Fiscale, con le4.
+m odalità indicate in prem essa, conferendo efficacia alla m edesim a;
+di pubblicare il presente provvedim ento sul sito istituzionale di questo Ente;5.
+di dare la più am pia diffusione alla presente deliberazione, m ediante avvisi e com unicati;6.
+di dichiarare il presente provvedim ento im m ediatam ente eseguibile ai sensi dell’art. 134 com m a 4 del D .Lgs.7.
+267/00
+IL R E SPO N SA B IL E D E L P R O C E D IM E N T O
+ Zum m o Pasquale
+C om une di G ibellina - Libero C onsorzio C om unale di Trapani
+O riginale di D E LIBE R A  D I C O N SIG LIO  n. 20 del 18-07-2022
+Pag. 6
+Si passa al quinto punto dell’o.d.g. “M odifica deliberazione di C .C . n. 11 del 30/05/2022.-
+A pprovazione aliquote IM U  da applicare per l'anno 2022.”
+Il Presidente dà lettura della proposta di deliberazione.
+Il consigliere A gosta dichiara che la proposta indica la presenza di un m ero errore nella delibera
+precedente di cui il gruppo prende 

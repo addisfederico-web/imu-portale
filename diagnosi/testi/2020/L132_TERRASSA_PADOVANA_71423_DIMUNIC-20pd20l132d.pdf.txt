@@ -1,0 +1,281 @@
+# TERRASSA PADOVANA (PD) 2020 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 0,5 percentuale | catastali A/1 – A/8 – A/9 e per le relative pertinenze pari 0,5% aumentabile di 0,1 punti con possibilità di
+# terreni_agricoli | 0,76 percentuale | esentati dal 2022 purché non locati terreni agricoli pari a 0,76% incrementabile fino all’1,06 con
+# altra_fattispecie | 0,76 percentuale | pari allo 0,76% con facoltà per i Comuni di stabilire l’aliquota nella misura massima dell’1,06 o di
+# altra_fattispecie | 0,76 percentuale | pari allo 0,76% con facoltà per i Comuni di stabilire l’aliquota nella misura massima dell’1,06 o di contenerla allo 0,7
+# altra_fattispecie | 0,56 per_mille | ogni anno il contributo previsto per l’IFEL è rideterminato nella misura dello 0,56 per mille per i
+# altra_fattispecie | 0,50 percentuale | Abitazione principale (A1, A8, A9) 0,50%
+# altri_fabbricati | 0,86 percentuale | Immobili diversi dall'abitazione principale 0,86%
+# fabbricati_rurali_strumentali | 0,00 percentuale | principale 0,86% Fabbricati rurali ad uso strumentale 0,00%
+# fabbricati_costruiti_merce | 0,00 percentuale | Fabbricati costruiti e destinati dall'impresa costruttrice alla vendita 0,00%
+# terreni_agricoli | 0,86 percentuale | dall'impresa costruttrice alla vendita 0,00% Terreni agricoli 0,86%
+# gruppo_d_stato | 0,10 percentuale | Immobili ad uso produttivo gruppo catastale D 0,10% 0,76%
+# gruppo_d_stato | 0,76 percentuale | Immobili ad uso produttivo gruppo catastale D 0,10% 0,76%
+# altri_fabbricati | 0,86 percentuale | Altri fabbricati (A10, C1, seconde case e altre pertinenze) 0,86%
+# aree_fabbricabili | 0,86 percentuale | e altre pertinenze) 0,86% Aree fabbricabili 0,86%
+# ===== testo =====
+COMUNE DI TERRASSA PADOVANA
+Provincia di Padova
+___________
+ ORIGINALE 
+VERBALE DI DELIBERAZIONE DEL CONSIGLIO COMUNALE - N.  4  /2020
+Sessione Ordinaria - Seduta Pubblica di Prima convocazione
+OGGETTO:  DETERMINAZIONE   ALIQUOTE 
+NUOVA IMU -  ANNO 2020.
+  
+Reg. Pubbl. N.  
+REFERTO DI PUBBLICAZIONE
+(Art. 124 D.Lgs. 267/2000)
+Io sottoscritto Incaricato  alla pubblicazione  certifico  che 
+copia della presente delibera è  affissa all'Albo  Pretorio 
+comunale per la pubblicazione di 15 giorni consecutivi 
+dal  
+al  
+Lì,  
+     Incaricato alla Pubblicazione
+          
+    
+      
+  
+       
+All'appello nominale risultano:
+P. A. P. A.
+1 LAZZARIN MODESTO X 7 DONNOLA ROBERTO X
+2 BARALDO FLORIO X 8 LITTAME' EMILIO X
+3 BETTO STEFANO X 9 BIASIN JACOPO X
+4 BRUNATO GIANNI X 10 SILVESTRI FILIPPO X
+5 BERTIN ARIANNA X 11 BRUNAZZO ROBERTO X
+6 BETTO EZIO X
+TOTALI     11  0
+L'anno  DUEMILAVENTI  addì  DICIOTTO  del  mese di  GIUGNO  alle ore  19:38  nella  Sala delle Adunanze 
+si è riunito il Consiglio Comunale.
+Partecipa  alla  seduta IL SEGRETARIO  COMUNALE, Dott. Ennio Callegari.
+Il  Sig. MODESTO LAZZARIN,  nella  sua  qualità  di  SINDACO,  assume  la  presidenza  e  riconosciuta  legale 
+l'adunanza,  dichiara  aperta  la  seduta e chiama all'ufficio di scrutatori i Sigg.  BARALDO FLORIO, BRUNATO 
+GIANNI, BIASIN JACOPO .
+CERTIFICATO DI ESECUTIVITA'
+La presente deliberazione, non soggetta a controllo preventivo 
+di legittimità, è stata pubblicata all'Albo Pretorio del Comune 
+senza riportare nei primi dieci giorni di pubblicazione denuncie 
+e vizi di legittimità o competenza e ai sensi dell'art. 134 
+comma 3 del T.U.E.L. e divenuta esecutiva il     .
+Lì, _____________                       Il Segretario Comunale
+La presente deliberazione è divenuta esecutiva perché dichiarata 
+immediatamente eseguibile ai sensi dell'art. 134 comma 4 del 
+T.U.E.L. il    
+Lì, _____________
+Il Segretario Comunale
+    Dott. Ennio Callegari
+
+PROPOSTA DI DELIBERAZIONE
+PREMESSO che la legge n. 160/2019 – (legge di bilancio 2020), pubblicata nella G.U. n. 304 del 
+30.12.2019, ad oggetto “Bilancio di Previsione dello Stato per l’anno 2020 e bilancio pluriennale per il 
+triennio 2020-2022”, ha abolito, a decorrere dall’anno 2020, ad eccezione delle disposizioni relative alla 
+tassa sui rifiuti (TARI), l’Imposta Unica Comunale (IUC) di cui all’articolo 1, comma 639, della legge 27 
+dicembre 2013, n. 147 che aveva istituito tale imposta a decorrere dal 1° gennaio 2014, la quale si 
+componeva  dell’imposta  municipale  propria  (IMU)  e  di  una  componente  riferita  ai  servizi,  che  si 
+articolava nel tributo per i servizi indivisibili (TASI) e nella tassa dei rifiuti (TARI), destinata a finanziare 
+i costi del servizio di raccolta e smaltimento dei rifiuti (art. 1 comma 738);
+CONSIDERATO che la “nuova IMU” è disciplinata dalle disposizioni di cui ai commi da 739 a 783:
+comma 740: presupposto dell’imposta è il possesso di immobili e precisa che il possesso delle abitazioni  
+principali e assimilate, salvo che non si tratti di abitazioni di lusso di cui alle categorie catastali A/1 –  
+A/8 – A/9, non costituisce presupposto d’imposta;
+comma 741: detta le definizioni degli oggetti imponibili: lett. a) fabbricato; lett. b) abitazione principale;  
+lett.  c)  i  casi  di  assimilazione  all’abitazione  principale;  lett.  d)  area  fabbricabile;  lett.  e)  terreno  
+agricolo;
+comma 742: soggetto attivo dell’imposta è il Comune con riferimento agli immobili la cui superficie  
+insiste, interamente o prevalentemente, sul territorio del Comune stesso;
+comma 743: soggetti passivi sono i possessori di immobili ovvero i proprietari e i titolari di altri diritti  
+reali di usufrutto, uso, abitazione, enfiteusi e superficie; 
+comma 744: riserva allo stato il gettito dell’IMU derivante dagli immobili ad uso produttivo classificati  
+nel gruppo catastale “D” calcolato ad aliquota 0,76 per cento;
+comma 745: disciplina la base imponibile costituita dal valore degli immobili, con la precisazione che le  
+variazioni di rendita catastale che intervengono in corso d’anno se conseguenti ad interventi edilizi  
+producono effetti dalla data di fine lavori o se antecedente dalla data di utilizzo dell’immobile;
+comma 746: disciplina il calcolo della base imponibile per i fabbricati del gruppo “D” senza rendita,  
+per le aree fabbricabili e per i terreni agricoli;
+comma  747:  individua  le  fattispecie  che  possono  godere  dell’abbattimento  del  50%  della  base  
+imponibile: fabbricati inagibili o inabitabili, edifici di interesse storico – artistico, abitazioni (non di  
+“lusso”) date in comodato a parenti di primo grado che le utilizzano come abitazione principale; in  
+questo caso l’applicazione è estesa anche al coniuge superstite, in presenza di figli minori, ma occorre  
+che il soggetto passivo possieda in Italia non più di “un’abitazione” prima indicata come immobile;
+comma  748  e  749:  fissa  l’aliquota  di  base  per  l’abitazione  principale classificata  nelle  categorie  
+catastali A/1 – A/8 – A/9 e per le relative pertinenze pari 0,5% aumentabile di 0,1 punti con possibilità di  
+ridurla fino all’azzeramento, detrazione di € 200,00 rapportati al periodo dell’anno durante il quale si  
+protrae tale destinazione. La detrazione si applica anche agli alloggi regolarmente assegnati dagli IACP  
+o enti analoghi; 
+commi 750 – 751 – 752: indicano le aliquote per: i fabbricati rurali ad uso strumentale pari allo 0,1 per 
+cento con possibilità  di ridurla fino all’azzeramento,  fabbricati  “beni merce” pari a 0,1 per cento 
+incrementabile fino a 0,25 con possibilità di ridurla fino all’azzeramento, questi fabbricati saranno  
+esentati dal 2022 purché non locati;  terreni agricoli pari a 0,76% incrementabile fino all’1,06 con 
+possibilità di  ridurla fino all’azzeramento;
+comma 753: l’aliquota di base dei fabbricati del gruppo “D” pari allo 0,86% spetta allo stato la quota  
+pari allo 0,76% con facoltà per i Comuni di stabilire l’aliquota nella misura massima dell’1,06 o di  
+contenerla allo 0,76% pari alla quota dello Stato;
+comma 754: gli immobili diversi dall’abitazione principale e diversi da quelli di cui ai commi da 750 a  
+753  l’aliquota  di  base  è  pari  allo  0,86%  aumentabile  fino  all’1,06  con  possibilità  di  ridurla  fino  
+all’azzeramento;
+comma 755: i comuni possono aumentare ulteriormente l’aliquota massima dell’1,06 fino all’1,14 solo se  
+in precedenza era applicata la maggiorazione TASI nella stessa misura applicata per l’anno 2015 e  
+confermata fino all’anno 2019;
+comma 756: dall’anno 2021 sarà possibile diversificarle aliquote solo sulla base di un decreto del Mef;
+comma  757:  impone  l’obbligo  di  inserimento  delle  aliquote  nel  Portale  del  Federalismo  fiscale  ,  
+operazione  in  assenza  della  quale  le  delibere  comunali  sono  inefficaci,  il  prospetto  dovrà  essere  
+elaborato prima della delibera del Consiglio Comunale con cui si approvano le aliquote in quanto  
+costituisce parte integrante della medesima e la sua mancanza priva l’atto di efficacia;
+commi 758 e 759: disciplinano le fattispecie esenti: il primo individua quattro casistiche di terreni  
+agricoli , mentre l’altra disposizione elenca situazioni meritevoli di esenzione;
+comma 760:  per le abitazioni locate a canone concordato di cui alla legge 9 dicembre 1998 n. 431  
+l’imposta, determinata applicando l’aliquota stabilita dal Comune ai sensi del comma 754, è ridotta al  
+75 percento;
+commi  da  761  a  765:  l’imposta  è  dovuta  per  anni  solari  proporzionalmente  alla  quota  e  ai  mesi  
+dell’anno in cui si è protratto il possesso; il versamento deve essere effettuato in due rate scadenti la  
+prima il 16 giugno e la seconda il 16 dicembre con facoltà  di versamento unico al 16 giugno; il  
+versamento per gli enti non commerciali è effettuato in tre rate; i versamenti devono essere effettuati  
+mediante il mod. F24 o con le modalità previste dal Codice dell’Amministrazione Digitale (pagoPA,); in  
+caso di discordanza fra le aliquote inserite nel prospetto del portale ministeriale e quelle approvate con  
+delibera consiliare, prevale quanto stabilito nel prospetto; 
+commi 766 e 767: sono individuati i requisiti e i termini di operatività del Portale del MEF; i termini di  
+efficacia  dei regolamenti  e delle aliquote IMU; in assenza di tali adempimenti  si applicheranno  le  
+aliquote e i regolamenti dell’anno precedente, per il 2020 in assenza di inserimento delle delibere  
+dovranno essere applicate le aliquote base; 
+commi da 768 a 775: sono disciplinate le casistiche relative a: beni immobili sui quali esistono diritti di  
+godimento  a  tempo  parziale  (multiproprietà),ai  condomini  per  i  quali  il  versamento  è  dovuto  
+dall’amministratore del condominio per conto di tutti i condomini, beni immobili compresi nel fallimento  
+o liquidazione coatta amministrativa; è disciplinato l’obbligo dichiarativo che grava sui soggetti passivi;  
+la dichiarazione va presentata entro il 30 giugno dell’anno successivo a quello in cui il possesso ha  
+avuto inizio o sono intervenute variazioni rilevanti ai fini della determinazione dell’imposta e può essere  
+trasmessa oltre che in forma cartacea anche per via telematica secondo modalità la cui definizione è  
+rimessa ad un apposito decreto del MEF; gli enti non commerciali dovranno presentare la dichiarazione  
+ogni anno; il contributo previsto per l’IFEL è rideterminato nella misura dello 0,56 per mille per i  
+versamenti  IMU  dell’anno  d’imposta  2020;  è  disciplinata  la  deducibilità  dell’IMU;  è  disciplinato  
+l’impianto  sanzionatorio  per  l’omesso  o  insufficiente  versamento  dell’imposta  e  per  l’omessa  
+dichiarazione;  infedele  denuncia;  incompleta  o  infedele  risposta  ai  questionari;  il  comune  ha  la  
+possibilità di regolamentare circostanze attenuanti o esimenti in conformità ai principi della normativa  
+statale;
+commi 776 e 779: per quanto non previsto è disposto il rinvio alle disposizioni di cui ai commi da 161 a  
+169 dell’articolo 1 legge 296/2006; sono ripristinate alcune facoltà che i Comuni possono esercitare con  
+regolamento: a) si considerano regolarmente eseguiti i versamenti effettuati da un contitolare per conto  
+degli  altri;  b)  stabilire  differimenti  dei  termini  per  situazioni  particolari;  c)  prevedere  il  diritto  al  
+rimborso per aree successivamente divenute inedificabili; d) determinare il valore venale in comune  
+commercio delle aree fabbricabili; e) stabilire l’esenzione per immobili in comodato gratuito al Comune  
+o altro ente territoriale o non commerciale esclusivamente per l’esercizio degli scopi istituzionali o  
+statutari;  è  prevista  la  designazione  del  funzionario  dell’Imposta;  per  l’anno  2020  le  delibere  
+concernenti le aliquote ed il regolamento d’imposta possono essere approvate entro il 30 giugno 2020  
+ferma restando la validità con riferimento all’intero anno;
+PRESO ATTO di quanto statuito dalla normativa in riferimento al presupposto, alla base imponibile e alle 
+aliquote dell’imposta “Nuova IMU”; 
+PRESO  ATTO  altresì  che  la  Risoluzione  n. 1/DF  del  MEF, del  18  febbraio  2020,  ha  chiarito  che 
+l’obbligo di compilazione del prospetto delle aliquote della nuova IMU, previsto dall’art. 1 comma 757 
+della Legge 160/2019, inizierà a decorrere dall’anno d’imposta 2021;
+DATO ATTO che per quanto non espressamente previsto dal presente provvedimento, si applicano le 
+disposizioni statali vigenti in materia;
+RITENUTO quindi di prevedere, per l'anno 2020, le seguenti aliquote: 
+Aliquote IMU 2020 
+Categoria Immobile Quota Comune Quota Stato
+Abitazione principale
+ (A1, A8, A9) 0,50%
+Immobili diversi dall'abitazione 
+principale 0,86%
+Fabbricati rurali ad uso strumentale 0,00%
+Fabbricati costruiti e destinati 
+dall'impresa costruttrice alla vendita 0,00%
+Terreni agricoli 0,86%
+Immobili ad uso produttivo
+gruppo catastale D 0,10% 0,76%
+Altri fabbricati (A10, C1, seconde case 
+e altre pertinenze) 0,86%
+Aree fabbricabili 0,86%
+VISTI, il D.M. Interno 13 dicembre 2019, che ha differito al 31 marzo 2020; il D.M. Interno 28 febbraio 
+2020, che ha ulteriormente differito al 30 aprile 2020; l’art. 107, comma 2, del D.L. 17 marzo 2020 n. 18 
+che ha ulteriormente rinviato, al 31 luglio 2020, il termine per l’approvazione del bilancio di previsione 
+2020-2022;
+VISTO il D.lgs. 18 agosto 2000, n. 267 “Testo Unico delle leggi sull’ordinamento degli enti locali”;
+Acquisito altresì il parere favorevole del collegio dei revisori conti, allegato A);  
+Acquisiti i pareri del responsabile del servizio finanziario ai sensi dell’art. 49 del d.lgs. 267/2000;
+S I  P R O P O N E
+1) di approvare, per le motivazioni descritte nella parte narrativa del presente provvedimento, le seguenti 
+aliquote per l’anno 2020:
+Aliquote IMU 2020 
+Categoria Immobile Quota Comune Quota Stato
+Abitazione principale
+ (A1, A8, A9) 0,50%
+Immobili diversi dall'abitazione 
+principale 0,86%
+Fabbricati rurali ad uso strumentale 0,00%
+Fabbricati costruiti e destinati 
+dall'impresa costruttrice alla vendita 0,00%
+Terreni agricoli 0,86%
+Immobili ad uso produttivo
+gruppo catastale D 0,10% 0,76%
+Altri fabbricati (A10, C1, seconde case 
+e altre pertinenze) 0,86%
+Aree fabbricabili 0,86%
+2) di  dare  atto  che  le  aliquote  sopra  indicate  rientrano  nei  limiti  fissati  dalle  relative  normative  di 
+riferimento e che l'adozione del provvedimento avviene entro i termini previsti dalla legge;
+3) di dare atto che il Comune provvederà all'assunzione di tutti gli atti esecutivi necessari per l'attuazione 
+concreta  del  presente  provvedimento,  compresi  gli  adempimenti  in  materia  di  pubblicazione  del 
+provvedimento e delle connesse aliquote.
+               
+OGGETTO: DETERMINAZIONE  ALIQUOTE NUOVA IMU -  ANNO 2020.
+PARERI IN ORDINE ALLA PROPOSTA DI DELIBERAZIONE  ESPRESSI AI SENSI ART. 49 DEL D. LGS.VO 18 
+AGOSTO 2000 N. 267, COSì COME MODIFICATO DALL’ART. 3 COMMA 1 LETT. B) DEL D.L. N. 174/2012
+---------------------------------------------------------------------------------------------------------------------------
+PARERE DI REGOLARITA’ TECNICA  
+ AREA III - SERVIZI FINANZIARI 
+Il Responsabile del Servizio, esaminata la proposta di deliberazione in oggetto, ai sensi degli articoli 49, comma l, e 
+147-bis, comma 1, del D.Lgs 267/2000;
+ESPRIME
+il  seguente  parere  in  ordine  alla  regolarità  tecnica,  attestante  la  regolarità  e  la  correttezza  dell'azione 
+amministrativa, della presente proposta di deliberazione:
+FAVOREVOLE. 
+CONTRARIO per le seguenti motivazioni: ______________________________________________
+_______________________________________________________________________________________
+Lì,
+IL RESPONSABILE DEL SERVIZIO
+   dr.ssa Vilma Trovò 
+PARERE DI REGOLARITA’ CONTABILE  
+Il Responsabile del Servizio Finanziario, esaminata la proposta di deliberazione in oggetto, atteso che la stessa 
+comporta riflessi diretti o indiretti sulla situazione economico-finanziaria o sul patrimonio dell'Ente, ai sensi degli 
+articoli 49, comma l, 147-bis, comma 1, e 153, comma 5, del D.Lgs 267/2000;
+ESPRIME
+il seguente parere in ordine alla regolarità contabile, della presente proposta di deliberazione:
+FAVOREVOLE,  dando  atto,  se  avente  incidenza  diretta  nella  contabilità  dell’Ente,  dell’avvenuta 
+registrazione della prenotazione di impegno e/o di accertamento sul/sui capitolo/capitoli indicato/i nella proposta 
+stessa.
+CONTRARIO per le seguenti motivazioni: ______________________________________________
+________________________________________________________________________________________
+Lì, 
+IL RESPONSABILE AREA III – SERVIZI FINANZIARI
+SETTORE RAGIONERIA COMUNE TERRASSA PADOVANA  ETRIBUTI DELL'UNIONE 
+   Trovò Dott.ssa Vilma
+IL CONSIGLIO COMUNALE
+Vista la proposta di deliberazione presentata dal Sindaco-Presidente;
+Acquisiti i pareri favorevoli di regolarità tecnica e contabile resi dai responsabili dei servizi interessati, ai 
+sensi dell’art. 49 del D.Lgs. 18 agosto 2000 n. 267, così come modificato dall’art. 3, comma 1, lett. b) del 
+D.L. 10 ottobre 2012, n, 174;
+Uditi gli interventi dei Consiglieri: 
+Sindaco relaziona sul punto facendo presente come la previsione sia allineata con l’anno precedente.
+Silvestri chiede se vi sia la possibilità del rinvio della prima rata.
+Sindaco fa presente come sia stata valutata tale possibilità ma l’opzione è verso chi è in difficoltà, in ogni 
+caso non vi saranno sanzioni. Rileva come vi siano delle verifiche in corso per quanto riguarda gli incassi 
+della prima rata per valutare successivamente. Cita nota ministeriale per quanto riguarda gli immobili di 
+categoria D nel caso di un rinvio.
+Il Sindaco/Presidente, pone in votazione la delibera in discussione.
+Con voti favorevoli n. 8;  Contrari n. 0 ;   Astenuti  n. 3  (Biasin - Silvestri – Brunazzo);  espressi dai n.  
+11 consiglieri presenti e votanti
+D E L I B E R A
+di  approvare  la  proposta  di  deliberazione  come  sopra  riportata,  senza  alcuna  modificazione  e/o 
+integrazione.
+Successivamente, il Sindaco-Presidente, stante l’urgenza che riveste il provvedimento in oggetto, ne pone 
+in votazione l’immediata eseguibilità.
+Il Consiglio Comunale delibera di dichiarare la presente deliberazione immediatamente eseguibile, ai sensi 
+dell’art. n. 134, 4° comma del D.Lgs. 18/08/2000, n. 267, con separata votazione avente il seguente esito:
+Con voti favorevoli n. 8; contrari 0; astenuti n. 3 (Biasin - Silvestri – Bunazzo) , espressi dai n. 11 
+Consiglieri presenti e votanti.
+Verbale letto, approvato  e sottoscritto.
+Il Presidente
+   MODESTO LAZZARIN
+Il Segretario Comunale
+  DOTT. ENNIO CALLEGARI

@@ -1,0 +1,260 @@
+# SAN MAURIZIO D'OPAGLIO (NO) 2018 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 6 per_mille | relative pertinenze (categorie C2/C6/C7) 6 per mille con
+# altra_fattispecie | 9,5 per_mille | Immobili industriali e commerciali (categorie D, esclusi D5 e D10) 9,5 per mille
+# altra_fattispecie | 9,5 per_mille | Istituti di credito, cambio e assicurazioni (categorie D5) 9,5 per mille
+# altra_fattispecie | 9,5 per_mille | Istituti di credito, cambio e assicurazioni (categorie D5) 9,5 per mille Aree edificabili 9,5 per mille
+# altra_fattispecie | 9,5 per_mille | Aree edificabili 9,5 per mille Fabbricati (categorie B, C3, C4, C5) 9,5 per mille
+# altra_fattispecie | 9,5 per_mille | Fabbricati (categorie B, C3, C4, C5) 9,5 per mille Negozi e botteghe (categoria C1) 9,5 per mille
+# pertinenze_abitazione_principale | 9,5 per_mille | Pertinenze non legate all’abitazione principale (categorie C2/C6/C7) 9,5 per mille
+# pertinenze_abitazione_principale | 9,5 per_mille | Pertinenze non legate all’abitazione principale (categorie C2/C6/C7) 9,5 per mille Uffici e studi privati 9,5 per mille
+# altra_fattispecie | 9,5 per_mille | Uffici e studi privati 9,5 per mille Altre fattispecie 9,5 per mille
+# altra_fattispecie | 10 per_mille | Altre fattispecie 9,5 per mille Seconda casa (categoria A, escluso A10) 10 per mille
+# altra_fattispecie | 5 per_mille | Immobili concessi in uso gratuito a parenti in linea retta di primo grado 5 per mille
+# ===== testo =====
+Copia 
+ 
+COMUNE DI SAN MAURIZIO D’OPAGLIO 
+PROVINCIA DI  NOVARA 
+_____________ 
+ 
+VERBALE DI DELIBERAZIONE 
+DEL CONSIGLIO COMUNALE N. 48 
+ 
+ 
+OGGETTO: IMU: conferma aliquote anno 2018.           
+ 
+L’anno duemiladiciassette addì ventidue del mese di dicembre alle ore diciotto e minuti quindici 
+nella sala delle adunanze consiliari, convocato dal Sindaco con avvisi scritti recapitati a norma di legge, si è 
+riunito il Consiglio Comunale, nelle persone dei Signori: 
+ 
+Cognome e Nome Presente 
+  
+1. BERTONA DIEGO - Sindaco Sì 
+2. FRASCHINI UBALDO - Vice Sindaco Sì 
+3. FAGGIO SILVANO - Consigliere Sì 
+4. GIACOMINI FRANCA - Consigliere Giust. 
+5. COSENZA EMANUELE - Consigliere Sì 
+6. PONTI NICOLO' - Consigliere Sì 
+7. SOMMA SILVIA - Consigliere Sì 
+8. ZUCCHI DANIELE - Consigliere Sì 
+9. ZAMBON NADIA LAURA - Consigliere Sì 
+10. ZENONI PIETRO ANGELO - Consigliere Sì 
+11. FERLAINO MAURIZIO - Consigliere Sì 
+12. NEVE FRANCO - Consigliere Sì 
+13. ZEFFIRETTI PINUCCIO - Consigliere Sì 
+  
+Totale Presenti: 12 
+Totale Assenti: 1 
+ 
+Cognome e Nome Presente 
+  
+1. Franzina Patrizia - Assessore esterno 
+ 
+SI 
+Totale Presenti: 1 
+Totale Assenti: = 
+ 
+Con l’intervento e l’opera del Segretario Comunale Signor REGIS MILANO DR. MICHELE il 
+quale provvede alla redazione del presente verbale. 
+ 
+Essendo legale il numero degli intervenuti il Signor BERTONA DIEGO nella sua qualità di Sindaco 
+assume la presidenza e dichiara aperta la seduta per la trattazione dell’oggetto sopra indicato. 
+IL CONSIGLIO COMUNALE 
+ 
+Visto il disegno di legge di bilancio presentato al Parlamento e dato atto che è in corso ora la 
+procedura da parte delle Camere per la sua approvazione definitiva. 
+Visto che, con Decreto del Ministero dell’interno in data 29/11/2017, adottato d’intesa con il 
+Ministero dell’economia e delle finanze, a seguito del parere favorevole reso dalla Conferenza 
+Stato-città ed autonomie locali nella seduta del 23 novembre 2017, e pubblicato nella Gazzetta 
+Ufficiale n. 285 del 6 dicembre 2017  “Il termine per la deliberazione del bilancio annuale di 
+previsione degli enti locali per l'esercizio 2017, di cui all'articolo 151 del testo unico delle leggi 
+sull'ordinamento degli enti locali, di cui al decreto legislativo 18 agosto 2000, n. 267, è differito al 
+28 febbraio 2018”. 
+Richiamati i contenuti della programmazione previsti del D.U.P. approvato con 
+deliberazione di Consiglio Comunale n. 37 del 02/10/2017 
+Richiamata la deliberazione di Giunta Comunale n. 102 del 20/11/2017 con la quale è stato 
+approvato lo schema del bilancio di previsione 2018/2019/2020, la nota integrativa e la nota di 
+aggiornamento al D.U.P. 
+Premesso che: 
+- l’art.1, comma 639, della Legge n. 147 del 27 dicembre 2013 ha istituito, a decorrere dal 1° 
+gennaio 2014, l’imposta unica comunale (IUC), che si compone dell’imposta municipale propria 
+(IMU), del tributo sui servizi indivisibili (TASI) e della tassa sui rifiuti (TARI); 
+- con deliberazione di Consiglio Comunale n. 34 del 08.09.2014 è stato approvato il regolamento 
+comunale per la disciplina dell’imposta unica comunale (IUC) successivamente modificato con 
+deliberazione n. 10 del 05/04/2016; 
+- la Legge 28 dicembre 2015, n. 208 (legge di stabilità 2016) ha apportato numerose modifiche 
+alla disciplina IUC. In particolare è intervenuta sulla disciplina dell’IMU prevedendo in sintesi 
+quanto segue: 
+- l’art. 1, comma 10, ha previsto la riduzione del 50 per cento della base imponibile nel caso di 
+comodato di unità abitative, con esclusione di quelle classificate nelle categorie catastali A/1, 
+A/8 e A/9, concesse a parenti in linea retta entro il 1 grado a condizione che: 
+- il contratto di comodato sia stato registrato; 
+- il comodante possieda un solo immobile in Italia, oltre a quello adibito a propria 
+- abitazione principale, che non sia classificata nelle categorie catastali A/1, A/8 e A/9 , e 
+risieda e dimori nel Comune ove è situato l’immobile concesso in comodato; 
+- il comodante attesti il possesso dei requisiti nell’apposita dichiarazione di cui all’art. 9, 
+comma 6, del decreto legislativo 14 marzo 2011, n. 23 da presentare al Comune. 
+- l’art. 1, comma 13, ha disposto l’esenzione dall’IMU dei terreni agricoli siti nei comuni 
+qualificati di collina e di montagna quali individuati nella Circolare del Ministero delle 
+Finanze n. 9 del 14 giugno 1993 (G.U. n. 141 del 18 giugno 1993); per questi terreni 
+l’esenzione opera per il solo fatto di essere ricompresi nell’ambito dei comuni individuati 
+nella suddetta circolare a prescindere dai requisiti soggettivi dei possessori; 
+- l’art. 1, commi 53 e 54, ha previsto una riduzione al 75 per cento dell’IMU e della TASI per 
+le unità immobiliari locate a canone concordato ai sensi della Legge 9 dicembre 1998, 
+n.431; 
+Richiamato altresì l’art. 9 bis della Legge 23 maggio 2014, n. 80 relativo all’IMU per gli 
+immobili posseduti da cittadini residenti all’estero che ha disposto: “A partire dall’anno 2015 è 
+considerata direttamente adibita ad abitazione principale una ed una sola unità immobiliare 
+posseduta dai cittadini italiani non residenti nel territorio dello Stato e iscritti all’Anagrafe degli 
+Italiani residenti all’estero “AIRE”, già pensionati nei rispettivi Paesi di residenza, a titolo di 
+proprietà o di usufrutto in Italia, a condizione che non risulti locata o data in comodato d’uso”. 
+Richiamata la delibera C.C. n. 6 del 13/01/2017 con la quale sono state determinate le 
+aliquote per l’anno 2017 e nello specifico: 
+Abitazione principale (categorie A1/A8/A9) e 
+relative pertinenze (categorie C2/C6/C7) 
+6 per mille con 
+detrazione di €. 200,00 
+Immobili industriali e commerciali (categorie D, esclusi D5 e D10) 9,5 per mille 
+Istituti di credito, cambio e assicurazioni (categorie D5) 9,5 per mille 
+Aree edificabili 9,5 per mille 
+Fabbricati (categorie B, C3, C4, C5) 9,5 per mille 
+Negozi e botteghe (categoria C1) 9,5 per mille 
+Pertinenze non legate all’abitazione principale (categorie C2/C6/C7) 9,5 per mille 
+Uffici e studi privati 9,5 per mille 
+Altre fattispecie 9,5 per mille 
+Seconda casa (categoria A, escluso A10) 10 per mille 
+Immobili concessi in uso gratuito a parenti in linea retta di primo grado 5 per mille 
+Tenuto conto del gettito IMU anno 2017 e delle specifiche necessità di bilancio volte a 
+garantirne gli equilibri, si ritiene, per l’anno 2018, di confermare le aliquote relative all’imposta 
+municipale. 
+Visti i pareri favorevoli in ordine alla regolarità tecnica e contabile: 
+Parere favorevole in ordine alla regolarità tecnica ai sensi dell'art. 49, comma 1, del T.U. 
+sull’ordinamento degli enti locali approvato con D.Lgs. 18 agosto 2000 n. 267 come modificato 
+dall’art. 3 comma 1 lett. b) del D.L. 174/2012 convertito nella legge 7 dicembre 2012, n. 213 e 
+dell’art. 147 bis D.lgs. 267/2000 introdotto dall’art. 3 comma 1 lett. d) del D.L. 174/2012 convertito 
+nella legge 7 dicembre 2012, n. 213, espresso dal Responsabile del Servizio, che qui di seguito 
+sottoscrive:  
+Il Responsabile del Servizio 
+SUNO MINAZZI DR. MARCO 
+ 
+ 
+Parere favorevole in ordine alla regolarità contabile ai sensi dell'art. 49, comma 1, del T.U. 
+sull’ordinamento degli enti locali approvato con D.Lgs. 18 agosto 2000 n. 267 come modificato 
+dall’art. 3 comma 1 lett. b) del D.L. 174/2012 convertito nella legge 7 dicembre 2012, n. 213 e 
+dell’art. 147 bis D.lgs. 267/2000 introdotto dall’art. 3 comma 1 lett. d) del D.L. 174/2012 convertito 
+nella legge 7 dicembre 2012, n. 213, espresso dal Responsabile del Servizio Finanziario che qui di 
+seguito sottoscrive:  
+Il Responsabile del Servizio Finanziario 
+ SUNO MINAZZI DR. MARCO 
+ 
+ 
+Uditi i seguenti interventi: 
+ il Responsabile del Servizio Finanziario Suno Minazzi Dr. Marco, presente in aula, su invito del 
+Sindaco, relaziona dal punto di vista tecnico; 
+ il Consigliere Zenoni conferma il voto contrario del gruppo di minoranza. 
+ 
+Quindi, 
+IL CONSIGLIO COMUNALE 
+Visto il vigente Piano triennale di prevenzione della corruzione (P.T.C.P. 2017/2019), 
+approvato con deliberazione della Giunta Comunale n. 18 del 31.01.2017. 
+Dato atto che in capo al responsabile del procedimento e ai titolari degli uffici competenti ad 
+adottare i pareri, le valutazioni tecniche, gli atti endoprocedimentali e il provvedimento finale non 
+sussiste conflitto di interessi, neppure potenziale; 
+Visto il T.U. sull’ordinamento degli enti locali approvato con D.Lgs. 18 agosto 2000 n. 267. 
+Visto l'esito della votazione espresso per alzata di mano che da il seguente risultato: 
+PRESENTI ASTENUTI VOTANTI VOTI FAVOREVOLI VOTI CONTRARI 
+n. 12 zero n. 12 n. 8 n. 4 
+(Contrari: Zenoni Pietro Angelo, Ferlaino Maurizio, Neve Franco, Zeffiretti Pinuccio) 
+ 
+D E L I B E R A 
+1) Di confermare, per le motivazioni di cui in premessa, le aliquote dell’imposta municipale propria 
+(IMU) per l’anno 2018 nelle seguenti misure: 
+Abitazione principale (categorie A1/A8/A9) e  
+relative pertinenze (categorie C2/C6/C7) 
+6 per mille con 
+detrazione di €. 200,00 
+Immobili industriali e commerciali (categorie D, esclusi D5 e D10) 9,5 per mille 
+Istituti di credito, cambio e assicurazioni (categorie D5) 9,5 per mille 
+Aree edificabili 9,5 per mille 
+Fabbricati (categorie B, C3, C4, C5) 9,5 per mille 
+Negozi e botteghe (categoria C1) 9,5 per mille 
+Pertinenze non legate all’abitazione principale (categorie C2/C6/C7) 9,5 per mille 
+Uffici e studi privati 9,5 per mille 
+Altre fattispecie 9,5 per mille 
+Seconda casa (categoria A, escluso A10) 10 per mille 
+Immobili concessi in uso gratuito a parenti in linea retta di primo grado 5 per mille 
+2) Di dare atto che la presente deliberazione ha effetto, ai sensi dell’art. 1, comma 169, della legge 
+N. 296/2006, dal 1° gennaio 2018. 
+3) Di dare atto che per tutti gli altri aspetti di dettaglio riguardanti la disciplina del tributo si 
+rimanda al Regolamento IUC approvato con deliberazione di Consiglio Comunale n. 34 del 
+08.09.2014 e successivamente modificato con precedente deliberazione n. 10 del 05/04/2016 
+4) Di inviare la presente deliberazione al Ministero dell’economia e delle finanze, Dipartimento 
+delle finanze, entro il termine di cui all’articolo 52, comma 2, del decreto legislativo n. 446 del 
+1997, e comunque entro trenta giorni dalla data di scadenza del termine previsto per 
+l’approvazione del bilancio di previsione, esclusivamente per via telematica, mediante 
+inserimento nell’apposita sezione del Portale del federalismo fiscale, per la pubblicazione nel 
+sito informatico di cui all’articolo 1, comma 3, del decreto legislativo 28 settembre 1998, n. 360. 
+ 
+ 
+ 
+ 
+Successivamente, 
+ Su proposta del Sindaco Presidente, 
+ Stante l’urgenza,  
+IL CONSIGLIO COMUNALE 
+Visto l'esito della votazione espresso per alzata di mano che da il seguente risultato: 
+PRESENTI ASTENUTI VOTANTI VOTI FAVOREVOLI VOTI CONTRARI 
+n. 12 zero n. 12 n. 8 n. 4 
+(Contrari: Zenoni Pietro Angelo, Ferlaino Maurizio, Neve Franco, Zeffiretti Pinuccio) 
+D E L I B E R A  
+di dichiarare il presente atto immediatamente eseguibile ai sensi dell’art. 134, comma 4, del T.U. 
+sull’ordinamento degli enti locali approvato con D.Lgs. 18 agosto 2000 n. 267267, onde dar corso 
+celermente ai relativi adempimenti. 
+ 
+**************** 
+Del che si è redatto il presente verbale 
+ 
+Il Presidente 
+F.to : BERTONA DIEGO 
+___________________________________ 
+Il Segretario Comunale 
+F.to : REGIS MILANO DR. MICHELE 
+___________________________________ 
+ 
+ 
+ 
+ 
+ 
+CERTIFICATO DI PUBBLICAZIONE 
+ 
+La presente deliberazione viene pubblicata all’Albo Pretorio Informatico del Comune per 15 giorni 
+consecutivi con decorrenza dal 08/01/2018 come prescritto dall’art.124, 1° comma, del D.Lgs. 18 
+agosto 2000, n° 267 e art. 32 L.69/2009. 
+ 
+San Maurizio d'Opaglio, lì 08/01/2018 
+ 
+ 
+Il Segretario Comunale 
+ REGIS MILANO DR. MICHELE 
+ 
+ 
+ 
+ 
+ 
+DICHIARAZIONE DI ESECUTIVITA’ 
+ 
+La presente deliberazione è esecutiva in data 22-dic-2017 perché Dichiarata immediatamente 
+esecutiva (art. 134, comma 4° del D.Lgs 267/2000). 
+ 
+ 
+ Il Segretario Comunale 
+REGIS MILANO DR. MICHELE 
+ 
+ 
+ 
+ 
+E' copia conforme all'originale, in carta semplice, per uso amministrativo. 
+ 
+Lì, 08/01/2018 Il Segretario Comunale 
+REGIS MILANO DR. MICHELE

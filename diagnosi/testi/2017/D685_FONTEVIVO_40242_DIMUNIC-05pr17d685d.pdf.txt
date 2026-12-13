@@ -1,0 +1,348 @@
+# FONTEVIVO (PR) 2017 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 10,6 per_mille | consentita dalla legge statale per l'IMU al 31 dicembre 2013, fissata al 10,6 per mille e ad altre minori aliquote, in r
+# altra_fattispecie | 5,00 per_mille |  ALIQUOTA 5,00 per mille per l’abitazione principale appartenente alla categoria
+# altra_fattispecie | 9,00 per_mille |  ALIQUOTA 9,00 per mille per tutti gli immobili del gruppo catastale “D” immobili
+# altra_fattispecie | 7,60 per_mille | effettuato con aliquota del 7,60 per mille a favore dello Stato e con aliquota dell’1,40 per
+# altri_fabbricati | 10 per_mille |  ALIQUOTA 10 per mille tutti gli altri immobili, aree edificabili, terreni
+# canone_concordato | 10 per_mille |  ALIQUOTA 10 per mille, ridotta al 75%, per gli immobili locati a canone concordato di
+# altra_fattispecie | 10 per_mille |  ALIQUOTA 10 per mille, sul 50% del valore, per gli immobili concessi in comodato
+# altra_fattispecie | 10,6 per_mille | consentita dalla legge statale per l’IMU al 31 dicembre 2013, fissata al 10,6 per mille e ad altre
+# ===== testo =====
+COMUNE DI FONTEVIVO 
+PROVINCIA DI PARMA 
+ 
+ 
+VERBALE DI DELIBERAZIONE DEL CONSIGLIO COMUNALE 
+ 
+ 
+ 
+N. 5 DEL 27/02/2017 
+ 
+OGGETTO:  APPROVAZIONE ALIQUOTE E DETRAZIONI PER 
+L'APPLICAZIONE DELL'IMPOSTA MUNICIPALE PROPRIA 
+"IMU" A VALERE PER L'ANNO 2017 
+ 
+ 
+L’anno DUEMILADICIASSETTEDICIASSETTE il giorno VENTISETTEISETTE del mese di 
+FEBBRAIO alle ore 20,10, su convocazione del Sindaco ai sensi dell’art. 50, comma 2 del T.U.E.L. 
+n. 267/2000, il Consiglio Comunale si è riunito in adunanza di 1^ convocazione presso la Sala 
+Consiliare “Giuseppe Testoni” della Sede Municipale in Fontevivo, ai sensi dell’art. 2.4 del vigente 
+Statuto Comunale. 
+ 
+All’appello iniziale risultano presenti i Signori: 
+ 
+COGNOME E NOME PRESENTE ASSENTE 
+FIAZZA TOMMASO Sì  
+AGOLETTI MATTEO Sì  
+TERENZIANI ENRICO Sì  
+CAVAZZINI ENRICA Sì  
+ZORANDI ANDREA === Sì 
+MARCHINI MANUEL Sì  
+PICCI BENEDETTA Sì  
+CREMASCHI MARIO Sì  
+BENECCHI MARZIO Sì  
+MIRTI LUCIA Sì  
+MORONI FABIO Sì  
+PINI RAFFAELLA Sì  
+MARI ANDREA Sì  
+ 
+E’ presente in più, rispetto all’appello iniziale, il Consigliere Zorandi. Il numero dei Consiglieri 
+presenti è pari a 13 (tredici). 
+ 
+Partecipa all’adunanza il Segretario comunale Dott. Vittorio Di Gilio il quale provvede alla 
+redazione del presente verbale. 
+ 
+E’ presente l’Assessore esterno Daniela Caminati. 
+ 
+Il Sig. Tommaso Fiazza nella sua qualità di Sindaco, assume la presidenza dell’adunanza e, 
+riconosciutane la legalità, essendo presenti n° 13 (tredici) Consiglieri, compreso il Sindaco, dichiara 
+aperta la seduta per la trattazione dell’oggetto sopra indicato iscritto all’ordine del giorno. 
+ 
+COMUNE DI FONTEVIVO 
+PROVINCIA DI PARMA 
+ 
+ 
+ 
+IL CONSIGLIO COMUNALE 
+ 
+UDITA la proposta del Sindaco di esaminare e discutere congiuntamente gli argomenti iscritti ai 
+punti 4, 5 e 6 dell’ordine del giorno, proposta che viene accolta all’unanimità dai Consiglieri; 
+UDITA l’illustrazione degli argomenti di cui ai punti 4, 5 e 6 dell’ordine del giorno da parte 
+dell’Assessore esterno Caminati; 
+UDITI gli interventi dei Consiglieri Mirti, Pini, Mari; 
+VISTI agli articoli 8 e 9 del decreto legislativo 14 marzo 2011 n. 23, e art. 13 del D.L. 6 dicembre 
+2011 n. 201, convertito con modificazioni con la legge 22 dicembre 2011 n. 214, con i quali viene 
+istituita l’imposta municipale unica “IMU”, con anticipazione, in via sperimentale, a decorrere 
+dall’anno 2012, in tutti i comuni del territorio nazionale; 
+VISTA la legge 27 dicembre 2013 n. 147 (legge di stabilità 2014) che ha stabilito, tra l’altro, 
+l’istituzione dell’Imposta Unica Comunale “IUC” dal 1 gennaio 2014 e delle sue componenti TASI 
+e TARI, oltre ad una profonda e sostanziale modifica normativa della componente IMU; 
+TENUTO CONTO inoltre di quanto stabilito dalla legge 24 dicembre 2012 n. 228, dal D.L. n. 35 
+del 8 aprile 2013 convertito con modificazioni dalla legge 6 giugno 2013 n. 64, dal D.L. n.54 del 21 
+maggio 2013 con modificazioni dalla legge 28 ottobre 2013 n. 124, dal D.L. n. 133 del 30 
+novembre 2013 convertito con modificazioni dalla legge- 5 del 29.1.2014; 
+VISTO il comma 677 dell’art. 1 della Legge n. 147 del 27.12.2013 (legge di stabilità 2014), così 
+come modificato dal Decreto Legge 16/2014, convertito dalla legge 68/2014,  il quale recita: “Il 
+comune, con la medesima deliberazione di cui al comma 676, può determinare l'aliquota rispettando in ogni caso il vincolo in base al 
+quale la somma delle aliquote della TASI e dell'IMU per ciascuna tipologia di immobile non sia superiore all'aliquota massima 
+consentita dalla legge statale per l'IMU al 31 dicembre 2013, fissata al 10,6 per mille e ad altre minori aliquote, in relazione alle 
+diverse tipologie di immobile. Per il 2014, l'aliquota massima non può eccedere il 2,5 per mille. Per lo stesso anno 2014, nella 
+determinazione delle aliquote TASI possono essere superati i limiti stabiliti nel primo e nel secondo periodo, per un ammontare 
+complessivamente non superiore allo 0,8 per mille a condizione che siano finanziate, relativamente alle abitazioni principali e alle 
+unità immobiliari ad esse equiparate di cui all'articolo 13, comma 2, del decreto-legge 6 dicembre 2011, n. 201, convertito, con 
+modificazioni, dalla legge 22 dicembre 2011, n. 214, detrazioni d'imposta o altre misure, tali da generare effetti sul carico di imposta 
+TASI equivalenti o inferiori a quelli determinatisi con riferimento all'IMU relativamente alla stessa tipologia di immobili, anche 
+tenendo conto di quanto previsto dall'articolo 13 del citato decreto-legge n. 201, del 2011. “ 
+VISTO l’art. 27, comma 8°, della L. n. 448/2001 il quale dispone che: “Il comma 16 dell’art. 53 
+della legge 23 dicembre 2000, n.388, è sostituito dal seguente: 16. Il termine per deliberare le 
+aliquote e le tariffe dei tributi locali, compresa l’aliquota dell’addizionale comunale all’IRPEF di 
+cui all’articolo 1, comma 3, del decreto legislativo 28 settembre 1998, n. 360, recante istituzione di 
+una addizionale comunale all’IRPEF, e successive modificazioni, e le tariffe dei servizi pubblici 
+locali, nonché per approvare i regolamenti relativi alle entrate degli enti locali, è stabilito entro la 
+data fissata da norme statali per la deliberazione del bilancio di previsione. 
+I regolamenti sulle entrate, anche se approvati successivamente all’inizio dell’esercizio purchè 
+entro il termine di cui sopra, hanno effetto dal 1° gennaio dell’anno di riferimento”. 
+VISTO l'art. 13 - comma 13bis - del decreto legge 201/2011, che prevede  l'invio,  tramite apposita 
+sezione del Portale del federalismo fiscale, per la pubblicazione nel sito informatico di cui 
+ 
+COMUNE DI FONTEVIVO 
+PROVINCIA DI PARMA 
+ 
+ 
+all'articolo 1, comma 3, del decreto legislativo 28 settembre 1998, n. 360, delle deliberazioni 
+concernenti le aliquote ed i regolamenti  IMU entro  il termine perentorio del 14 ottobre dello stesso 
+anno; e nel  caso di mancata pubblicazione entro il termine del 28 ottobre, si applicano gli atti 
+adottati per l'anno precedente; 
+VISTO l'art. 5 - comma 11 - del decreto legge 244 del 30.12.2016 che recita: "Il termine per la 
+deliberazione del bilancio annuale di previsione degli enti locali, di cui all'articolo 151 del 
+decreto legislativo 18 agosto 2000, n. 267, per l'esercizio 2017 è differito al 31 marzo 2017. 
+Conseguentemente è abrogato il comma 454 dell'articolo 1 della legge 11 dicembre 2016, n. 
+232"; 
+VISTO l'art. 1 -comma 26 - della legge 208/2015, così come modificato dall'1 - comma 42 - della 
+legge 232/2016  che prevede il blocco degli aumenti tariffari delle imposte regionali e comunali, ad 
+eccezione della tari; 
+VISTE le agevolazioni previste dalla legge 208/2015 e precisamente: 
+a)  art. 1- comma 10 - riduzione del 50% della base imponibile per unità immobiliari concesse in uso 
+gratuito a parenti di primo grado in linea retta che le utilizzino come propria abitazione di residenza, 
+ad eccezione degli immobili classificati A/1 -A/8 - A/9. Requisiti necessari: 
+- il comodante deve risiedere nello stesso Comune del comodatario; 
+- il comodante non deve possedere altri immobili (abitazioni) in Italia ad eccezione della propria 
+abitazione di residenza (nello stesso comune) 
+- il comodato deve essere gratuito ed il contratto registrato; 
+b) esclusione dei terreni agricoli posseduti e condotti da imprenditori agricoli professionali (IAP) e 
+coltivatori diretti (CD); 
+c) applicazione della riduzione del 25% sull'aliquota  stabilita dal comune per gli immobili locati a 
+canone concordato di cui alla legge 431/1998; 
+ TENUTO CONTO del gettito IMU nell’annualità 2015 e 2016, delle specifiche necessità del 
+bilancio di previsione 2017, le aliquote dell’imposta municipale unica “IMU”sono proposte come di 
+seguito riportato: 
+ ALIQUOTA 5,00 per mille per l’abitazione principale appartenente alla categoria 
+catastale A/1, A/8 e A/9, e relative pertinenze nella misura massima di un’unità 
+pertinenziale per ciascuna delle categorie C/2 – C/6 – C/7, anche se iscritte unitamente 
+all’unità ad uso abitativo (aliquota TASI non applicata); 
+ ALIQUOTA  9,00 per mille per tutti gli immobili del gruppo catastale “D” immobili 
+produttivi, con esclusione della categoria D/10 (fabbricati rurali strumentali 
+all'agricoltura).  Il versamento dell’imposta, per i fabbricati categoria D,  deve essere 
+effettuato con aliquota del 7,60 per mille a favore dello Stato e con aliquota dell’1,40 per 
+mille a favore del Comune; 
+ ALIQUOTA 10 per mille tutti gli altri immobili, aree edificabili, terreni; 
+ 
+COMUNE DI FONTEVIVO 
+PROVINCIA DI PARMA 
+ 
+ 
+VISTI: 
+- il D. lgs.vo n° 267/2000 e s.m. ; 
+- il vigente Regolamento Comunale di contabilità; 
+- lo Statuto Comunale; 
+ 
+DATO ATTO che sulla proposta della presente deliberazione sono stati acquisiti, ai sensi dell'art. 
+49, 1° comma, del D.lgs.vo n° 267/2000 e s.m., da ultimo modificato dall’art. 3, comma 1, lett. b) 
+del D.L. n. 174 del 10/10/2012, convertito in L. n. 213 del 07/12/2012, da parte del Responsabile 
+del Settore Gestione Finanziaria e del Personale, Rag. Angela Calzolari, 
+- il parere favorevole in ordine alla regolarità tecnica, attestante la regolarità e la correttezza 
+dell’azione amministrativa; 
+- il parere favorevole in ordine alla regolarità contabile, comportando il presente atto riflessi 
+diretti o indiretti sulla situazione economico – finanziaria o sul patrimonio dell’ente; 
+CON LA SEGUENTE VOTAZIONE: Consiglieri presenti n. 13 (tredici), astenuti n. 2 (due) 
+(Mirti – Moroni), votanti n. 11 (undici), voti favorevoli n. 11 (undici), 
+ 
+DELIBERA 
+1) Di dare atto che le premesse sono parte integrate e sostanziale del dispositivo del presente 
+provvedimento;  
+2) Di determinare le seguenti aliquote per l’applicazione dell’Imposta Municipale Propria “IMU” 
+anno 2017: 
+ ALIQUOTA 5,00 per mille per l’abitazione principale appartenente alla categoria 
+catastale A/1, A/8 e A/9, e relative pertinenze nella misura massima di un’unità 
+pertinenziale per ciascuna delle categorie C/2 – C/6 – C/7, anche se iscritte unitamente 
+all’unità ad uso abitativo (aliquota TASI non applicata); 
+ ALIQUOTA  9,00 per mille per tutti gli immobili del gruppo catastale “D” immobili 
+produttivi, con esclusione della categoria D/10 (fabbricati rurali strumentali 
+all'agricoltura).  Il versamento dell’imposta, per i fabbricati categoria D, deve essere 
+effettuato con aliquota del 7,60 per mille a favore dello Stato e con aliquota dell’1,40 per 
+mille a favore del Comune; 
+ ALIQUOTA 10 per mille tutti gli altri immobili, aree edificabili, terreni; 
+ ALIQUOTA 10 per mille, ridotta al 75%, per gli immobili locati a canone concordato di 
+cui alla legge 431/1998; 
+ ALIQUOTA 10 per mille, sul 50% del valore, per gli immobili concessi in comodato 
+gratuito, con atto registrato e alle condizioni di cui in premessa, a parenti in linea retta di 
+primo grado.  
+3) Di dare atto che viene rispettato il vincolo in base al quale la somma delle aliquote della TASI 
+e dell’IMU per ciascuna tipologia di immobile non deve essere superiore all’aliquota massima 
+ 
+COMUNE DI FONTEVIVO 
+PROVINCIA DI PARMA 
+ 
+ 
+consentita dalla legge statale per l’IMU al 31 dicembre 2013, fissata al 10,6 per mille e ad altre 
+minori aliquote, in relazione alle diverse tipologie di immobile; 
+4) Di determinare le seguenti Detrazioni per l’applicazione dell’Imposta Municipale Propria 
+“IMU” anno 2017: 
+a)   Per l’unità immobiliare appartenente alla categoria catastale A/1-A/8-A/9,  adibita ad 
+abitazione principale del soggetto passivo e per le relative pertinenze, per la quale 
+continua ad applicarsi l’imposta, si detraggono, fino a concorrenza del suo ammontare, 
+euro 200,00 rapportati al periodo dell’anno durante il quale si protrae tale destinazione; 
+se l’unità immobiliare è adibita ad abitazione principale da più soggetti passivi, la 
+detrazione spetta e ciascuno di essi proporzionalmente alla quota per la quale la 
+destinazione medesima si verifica; 
+b) Per gli alloggi regolarmente assegnati dagli Istituti autonomi per le case popolari 
+(ACER) o dagli enti di edilizia residenziale  pubblica, comunque denominati, aventi le 
+stesse finalità degli IACP, istituiti in attuazione dell’art. 93 del D.P.R. 616/1977; 
+5) Di dare atto che le  aliquote e le detrazioni come sopra indicate decorrono dal 1 gennaio 2016; 
+6) Di dare atto che per tutti gli altri aspetti di dettaglio riguardanti la disciplina del tributo si 
+rimanda al Regolamento IMU in vigore;  
+7) Di dare atto che sulla proposta della presente deliberazione sono stati acquisiti i pareri 
+prescritti dall’art. 49, 1° comma, del D. lgs.vo n. 267/2000 e s.m., da ultimo modificato 
+dall’art. 3, comma 1, lett. b) del D.L. n. 174 del 10/10/2012, convertito in L. n. 213 del 
+07/12/2012; 
+  
+Successivamente 
+ 
+IL CONSIGLIO COMUNALE 
+ 
+RAVVISATA l’urgenza di provvedere in merito, con separata votazione, resa nei modi di legge, 
+avente il seguente esito: Consiglieri presenti n. 13 (tredici), astenuti n. 2 (due) (Mirti – Moroni), 
+votanti n. 11 (undici), voti favorevoli n. 11 (undici), 
+ 
+DELIBERA 
+ 
+DI DICHIARARE il presente atto immediatamente eseguibile ai sensi dell’art. 134, 4° comma, del 
+D.lgs.vo 267/2000 e s.m.. 
+ 
+ 
+COMUNE DI FONTEVIVO 
+PROVINCIA DI PARMA 
+ 
+ 
+ 
+Letto, confermato e sottoscritto: 
+ 
+Il Presidente del Consiglio 
+Tommaso Fiazza 
+Il Segretario Comunale 
+Vittorio Di Gilio 
+ 
+ 
+ 
+COMUNE DI FONTEVIVO 
+PROVINCIA DI PARMA 
+ 
+ 
+PARERE DI REGOLARITA’ TECNICA 
+(art 49 comma 1 del T.U.E.L. D.Lgs 267/2000) 
+ 
+ 
+ 
+Proposta di deliberazione di Consiglio avente per oggetto: 
+ 
+ 
+APPROVAZIONE ALIQUOTE E DETRAZIONI PER L'APPLICAZIONE 
+DELL'IMPOSTA MUNICIPALE PROPRIA "IMU" A VALERE PER L'ANNO 2017 
+ 
+ 
+Il sottoscritto, responsabile di servizio, esprime  parere favorevole in ordine alla regolarità tecnica 
+della proposta di deliberazione in oggetto, precisando che sono state osservate le procedure 
+preliminari di legge e dei regolamenti.  
+ 
+  
+ 
+Fontevivo, lì  17/02/2017 
+ 
+ 
+ 
+CALZOLARI ANGELA / INFOCERT SPA 
+ 
+COMUNE DI FONTEVIVO 
+PROVINCIA DI PARMA 
+ 
+PARERE DI REGOLARITA’ CONTABILE 
+(art. 49 comma 1 del T.U.E.L. D.Lgs 269/2000) 
+ 
+ 
+PROPOSTA DI DELIBERAZIONE DI CONSIGLIO AVENTE PER OGGETTO: 
+ 
+ 
+APPROVAZIONE ALIQUOTE E DETRAZIONI PER L'APPLICAZIONE DELL'IMPOSTA 
+MUNICIPALE PROPRIA "IMU" A VALERE PER L'ANNO 2017 
+ 
+ 
+Per quanto attiene la regolarità contabile del presente atto, ai sensi dell’art. 49 del Decreto 
+Legislativo 267/2000 il Responsabile dei Servizi Finanziari esprime parere favorevole. 
+  
+Fontevivo, lì 17/02/2017 
+ 
+ 
+ 
+ 
+Responsabile Settore Gestione  Finanziaria e del 
+Personale 
+CALZOLARI ANGELA / INFOCERT SPA 
+ 
+COMUNE DI FONTEVIVO 
+PROVINCIA DI PARMA 
+ 
+ 
+ 
+ 
+Deliberazione del Consiglio Comunale 
+N. 5 
+DEL 27/02/2017 
+ 
+ 
+Oggetto: APPROVAZIONE ALIQUOTE E DETRAZIONI PER L'APPLICAZIONE 
+DELL'IMPOSTA MUNICIPALE PROPRIA "IMU" A VALERE PER L'ANNO 2017 
+ 
+ 
+ 
+RELATA DI PUBBLICAZIONE 
+ 
+ 
+ 
+ 
+Il sottoscritto  
+ 
+visti gli atti d’ufficio 
+ 
+ATTESTA 
+ 
+Che la presente deliberazione 
+- viene pubblicata nell’Albo On Line di questo Comune per 15 giorni consecutivi dal 
+28/02/2017 al 15/03/2017 ; 
+- è stata dichiarata immediatamente eseguibile. 
+ 
+ 
+ 
+ Fontevivo, lì  28/02/2017 
+ 
+ 
+L'addetta alla Pubblicazione 
+CALOGERO CATERINA / 
+ArubaPEC S.p.A. COPIA CARTACEA DI ORIGINALE DIGITALE - Delibera di Consiglio N°  5 del 27/02/2017
+Art.20 D.P.R. 445/2000
+Art.23 D.Lgs 07.03.2005 n.82, modificato dall'art.16 D.Lgs 30.12.2010 n.235
+Attesto che la presente copia cartacea è conforme all'originale informatico, sottoscritto con firma digitale, il cui certificato è intestato a
+TOMMASO FIAZZA, VITTORIO DI GILIO ed è valido e non revocato, la cui verifica ha avuto esito positivo.
+Documento stampato il giorno 21/03/2017 da Angela Calzolari.
+Segretario Comunale
+Vittorio Di Gilio

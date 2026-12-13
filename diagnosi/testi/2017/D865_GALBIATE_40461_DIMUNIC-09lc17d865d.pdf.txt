@@ -1,0 +1,296 @@
+# GALBIATE (LC) 2017 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 10,6 per_mille | consentita dalla legge statale per l'IMU al 31 dicembre 2013, fissata al 10,6 per mille e ad altre minori
+# altra_fattispecie | 1 per_mille | viene attribuita la possibilità di introdurre aliquote inferiori all’1 per mille, graduandole in relazione alle
+# altra_fattispecie | 0,45 percentuale |  aliquota 0,45% (zero virgola quarantacinque per cento) per l’unità immobiliare adibita ad
+# altra_fattispecie | 0,86 percentuale |  aliquota ordinaria 0,86% (zero virgola ottantasei per cento) per tutti gli immobili diversi dai
+# altra_fattispecie | 1,00 percentuale |  aliquota 1,00% (uno per cento) per le unità immobiliari adibite ad abitazione, delle categorie
+# altra_fattispecie | 1,06 percentuale |  aliquota 1,06% (uno virgola zerosei per cento) per le unità immobiliari adibite ad abitazione sfitte,
+# altra_fattispecie | 0,76 percentuale | dello 0,76 per cento per la differenza rispetto allo 0,76% il gettito corrispondente rimane al
+# altra_fattispecie | 2,5 per_mille | aliquota 2,5‰ (due virgola cinque per mille) da applicare ai seguenti immobili:
+# altra_fattispecie | 1,5 per_mille |  aliquota 1,5‰ (uno virgola cinque per mille) per abitazione principale classificata nelle categorie
+# fabbricati_rurali_strumentali | 0,5 per_mille |  aliquota 0,5‰ (zero virgola cinque per mille) per fabbricati rurali strumentali, stabilendo, per
+# altri_fabbricati | 0,00 per_mille |  aliquota 0,00‰ (zero per mille) per tutti gli altri immobili
+# ===== testo =====
+Deliberazione di Consiglio Comunale 
+ 
+N. 6 del Registro deliberazioni 
+ 
+Oggetto:   
+ 
+COMPONENTI IMU E TASI DELL’IMPOSTA UNICA COMUNALE (IUC): CONFERMA 
+ALIQUOTE PER L’ANNO 2017   
+ COPIA 
+ 
+L’anno duemiladiciassette addì due del mese di marzo alle ore 20:00 nella sede comunale, previa 
+notifica degli inviti personali avvenuta nei modi e termini di legge, si è riunito il Consiglio Comunale in 
+sessione Ordinaria: 
+ 
+All’appello risultano:  
+ 
+Cognome e Nome P A 
+Negri Benedetto X  
+Gasperini Daniele X  
+Milani Amabile X  
+Foti Elisa X  
+Invernizzi Lauretta X  
+Magni Matteo X  
+Montanelli Piergiovanni X  
+Paroli Alessandro  X 
+Mazzoleni Carlo X  
+Tentori Cristina X  
+Golfari Paola X  
+Quadrio Gerolamo  X 
+Rusconi Manuele  X 
+ 
+Partecipa il Segretario comunale dott.ssa Lucia Franco. 
+ 
+Il sig. Negri Benedetto nella sua carica di Sindaco assunta la presidenza e riconosciuta la validità 
+dell’adunanza, dichiara aperta la seduta e pone in discussione la seguente pratica segnata all’ordine del 
+giorno. 
+ COMUNE  DI  GALBIATE 
+ Provincia di Lecco 
+
+ 
+Delibera del Consiglio Comunale  6 del 02/03/2017 
+ 
+OGGETTO: COMPONENTI IMU E TASI DELL’IMPOSTA UNICA COMUNALE (IUC): 
+CONFERMA ALIQUOTE PER L’ANNO 2017   
+ 
+ 
+IL CONSIGLIO COMUNALE 
+ 
+RICHIAMATO  l’art. 54 del D.Lgs. 15/12/1997, n. 446, in materia di approvazione delle tariffe e dei 
+prezzi pubblici, in base al quale «le Province e i Comuni approvano le tariffe e i prezzi pubblici ai fini 
+dell’approvazione del bilancio di previsione» ;  
+ 
+VISTO quanto stabilito dall’art. 1, comma 169, della legge 27/12/2006, n. 296, secondo cui «gli enti 
+locali deliberano le tariffe e le aliquote relative ai tributi di loro competenza entro la data fissata da 
+norme statali per la deliberazione del bilancio di previsione. Dette deliberazioni, anche se approvate 
+successivamente all’inizio dell’esercizio purché entro il termine innanzi indicato, hanno effetto dal 1° 
+gennaio dell’anno di riferimento. In caso di mancata approvazione entro il suddetto termine, le tariffe e 
+le aliquote si intendono prorogate di anno in anno»; 
+ 
+VISTO che alla data odierna il termine per l’approvazione del Bilancio 2017 e dei relativi allegati di 
+legge è stato differito fino al 31/03/2017 con decreto legge del 30 dicembre 2016, n. 244;  
+ 
+VISTO che l’art. 1, comma 639, della legge 27/12/2013, n. 147 (legge di stabilità 2014) e successive 
+modifiche ed integrazioni, ha istituito, a decorrere dal 1° gennaio 2014, l’Imposta Unica Comunale (IUC), 
+che ha come fondamenta due distinti presupposti: 
+- uno costituito dal possesso di immobili, correlato alla loro natura e valore; 
+- l’altro collegato all’erogazione e alla fruizione di servizi comunali; 
+ 
+ATTESO che la IUC è composta da: 
+ Imposta Municipale Propria (IMU), di natura patrimoniale, dovuta dal possessore di immobili, 
+escluse le abitazioni principali; 
+ Tassa sui servizi indivisibili (TASI), a carico sia del possessore che dell’utilizzatore 
+dell’immobile; 
+ Tassa sui rifiuti (TARI), destinata a finanziare i costi del servizio di raccolta e smaltimento dei 
+rifiuti, a carico dell’utilizzatore; 
+ 
+CONSIDERATO che, a seguito delle modifiche apportate dalla legge 28/12/2015, n. 208 all’art. 13 del 
+decreto legge 06/12/201, n. 201, coordinato con la legge di conversione 22/12/2011 e alla legge 
+27/12/2013, n. 147 (legge di stabilità 2014), la disciplina relativa all’Imposta municipale propria (IMU) e 
+al tributo sui servizi indivisibili TASI per l’anno 2016 presenta alcune differenze rispetto a quella del 
+2015, ovvero: 
+- è stata abrogata la facoltà di previsione dell’equiparazione all’abitazione principale, nel caso di 
+comodato d’uso gratuito a favore di parenti entro il primo grado in linea retta, per cui è invece imposto ex 
+lege  il beneficio della base imponibile ridotta del 50 per cento sussistendo le condizioni ex art. 13, comma 
+3 lett. 0a) del decreto legge 06/12/2011, n. 201 come modificato dal comma 10 dell’art. 1 della legge 
+208/15; 
+- è stata introdotta la previsione per la quale dal 2016 l’esenzione dall’imposta municipale propria (IMU) prevista 
+dalla lettera h) del comma 1 dell’articolo 7 del D.Lgs.  30/12/1992, n. 504 é applicata sulla base dei criteri individuati 
+dalla circolare del Ministero delle finanze n. 9 del 14/06/1993; 
+ - è stata modificata l’esenzione dall’IMU per i terreni agricoli ai sensi dell’art. 1 comma 13, della legge 
+28/12/2015, n.208, risultando dunque esenti i terreni agricoli: 
+a) posseduti e condotti dai coltivatori diretti e dagli imprenditori agricoli professionali di cui all'articolo 1 
+del decreto legislativo 29 marzo 2004, n. 99, iscritti nella previdenza agricola, indipendentemente dalla 
+loro ubicazione; 
+b) a immutabile destinazione agrosilvo-pastorale a proprietà' collettiva indivisibile e inusucapibile; 
+ - che per i terreni agricoli cui non si applica l’esenzione permane la previsione di cui all’art. 13, comma 5, 
+della legge 201/2011 per la quale al fine di determinare la base imponibile il valore é costituito da quello 
+ottenuto applicando all'ammontare del reddito dominicale risultante in catasto, vigente al 1° gennaio 
+dell'anno di imposizione, rivalutato del 25 per cento ai sensi dell' articolo 3, comma 51, della 
+legge 23 dicembre 1996, n. 662 , un moltiplicatore pari a 135; 
+- è stato previsto come a decorrere dal 1° gennaio 2016 la determinazione della rendita catastale degli 
+immobili a destinazione speciale e particolare, censibili nelle categorie catastali dei gruppi D ed E, é 
+effettuata, tramite stima diretta, tenendo conto del suolo e delle costruzioni, nonché degli elementi ad essi 
+strutturalmente connessi che ne accrescono la qualità e l'utilità, nei limiti dell'ordinario apprezzamento. 
+Sono esclusi dalla stessa stima diretta macchinari, congegni, attrezzature ed altri impianti, funzionali allo 
+specifico processo produttivo. Gli intestatari catastali degli immobili di cui al periodo precedente possono 
+presentare atti di aggiornamento ai sensi del regolamento di cui al decreto del Ministro delle finanze 
+19/04/1994, n. 701, per la rideterminazione della rendita catastale degli immobili già censiti, nel rispetto 
+dei criteri di cui al medesimo periodo precedente. Limitatamente all'anno di imposizione 2016 per gli atti 
+di aggiornamento entro il 15 giugno 2016 le rendite catastali rideterminate hanno effetto dal 1° gennaio 
+2016; 
+- è stata prevista l’esenzione IMU, nel caso di unità immobiliari appartenenti alle cooperative edilizie a 
+proprietà indivisa, adibite ad abitazione principale e relative pertinenze dei soci assegnatari, anche 
+l’ipotesi relativa alle unità immobiliari appartenenti alle cooperative edilizie a proprietà indivisa destinate a studenti 
+universitari soci assegnatari, anche in deroga al richiesto requisito della residenza anagrafica; 
+- è stata previsto che nel caso di immobili locati a canone concordato di cui alla legge 9 dicembre 1998, n. 
+431, art. 2, commi 3 e 4, commi 2 e 3, l’imposta è determinata applicando l’aliquota stabilita dal Comune, 
+è ridotta al 75 per cento ai sensi della legge 208/2015, articolo 1, comma 53). 
+-  ai sensi dell’art. 1, comma 669, della legge 147/2013, come modificato dall’art. 1, comma 14, della 
+legge 208/2015, sono escluse dall’imposizione della TASI i terreni agricoli e l’abitazione principale, come 
+definiti ai sensi dell’imposta municipale propria di cui all’articolo 13, comma 2, del decreto legge 06/12/2011, n. 201, 
+coordinato con la legge di conversione 22/12/2011, n. 214, escluse quelle classificate nelle categorie catastali A/1, A/8 
+e A/9; 
+- ai sensi dell’art. 1, comma 678, della legge 147/2013, come modificato dall’art. 1, comma 14, della 
+legge 208/2015, per i fabbricati costruiti e destinati dall’impresa costruttrice alla vendita, fintanto che 
+permanga tale destinazione e non siano in ogni caso locati, l’aliquota della TASI è ridotta allo 0,1 per 
+cento. Il Comune può nella deliberazione di definizione delle aliquote può modificare la suddetta 
+aliquota, in aumento, sino allo 0,25 per cento in diminuzione, fino all’azzeramento; 
+- ai sensi dell’art. 1, comma 28, della legge 208/2015 per l'anno 2016, limitatamente agli immobili non esentati 
+ai sensi dei commi da 10 a 26 dell’art. 1 della legge 208/15, i  Comuni  possono mantenere  con  espressa  
+deliberazione  del  Consiglio  Comunale  la maggiorazione della TASI di cui al comma 677  dell'art.  1  della legge 
+27/12/2013, n. 147, nella  stessa  misura  applicata  per l'anno 2015. 
+- ai sensi dell’art. 1 della legge 147/2013, comma 67, come modificato dall’art. 1, comma 54, della legge 
+28/12/2015, n. 208, per gli immobili locati a canone concordato di cui alla  legge 9 dicembre 1998, 
+n. 431 , l'imposta, determinata applicando l'aliquota stabilita dal comune ai sensi del comma 683, è 
+ridotta al 75 per cento; 
+      - riduzione IMU per abitazioni concesse in comodato d’uso gratuito a particolari condizioni (art. 1, 
+comma 10). E’ riconosciuta una riduzione del 50% della base imponibile per le unità immobiliari, fatta 
+eccezione per quelle classificate nelle categorie catastali A/1 A/8 e A/9, concesse in comodato dal 
+soggetto passivo ai parenti in linea retta entro il primo grado (genitori/figli) che le utilizzano come 
+abitazione principale, a condizione che il contratto sia registrato e che il comodante possieda solo un 
+immobile in Italia e risieda anagraficamente nonché dimori abitualmente nello stesso comune in cui è 
+situato l’immobile concesso in comodato; il beneficio si applica anche nel caso in cui il comodante oltre 
+all’immobile concesso in comodato possieda nello stesso comune un altro immobile adibito a propria 
+abitazione principale, ad eccezione delle unità abitative classificate nelle categorie catastali A/1 A/8 e 
+A/9; 
+- modifica tassazione IMU dei terreni agricoli. Dal 2016 non è più dovuta per i terreni agricoli:  
+a) sulla base dei criteri individuati dalla circolare del Ministero delle Finanze n. 9 del 14(06/1993; 
+b) posseduti e condotti da coltivatori diretti o imprenditori agricoli professionali iscritti nella previdenza 
+agricola indipendentemente dalla loro ubicazione;  
+c) a immutabile destinazione agrosilvopastorale a proprietà collettiva indivisibile e inusucapibile;  
+d) ristabilito a 135 il moltiplicatore per il calcolo del valore imponibile di tutti i terreni agricoli (anziché 
+75); 
+- esenzione delle unità immobiliari delle cooperative edilizia a proprietà indivisa destinate a studenti 
+universitari soci assegnatari, anche in deroga al richiesto requisito della residenza anagrafica; 
+- riduzione delle aliquote IMU per abitazioni locate a canone concordato di cui alla legge 09/12/1998, n. 
+431, l’imposta, determinata applicando l’aliquota stabilita dal Comune ai sensi del comma 6, è ridotta al 
+75%; 
+- esclusione dalla determinazione della rendita catastale degli immobili censiti nelle categorie catastali dei 
+gruppi D e E i macchinari, congegni, attrezzature ed altri impianti, funzionali allo specifico processo 
+produttivo (c.d. “imbullonati”);  
+ 
+CONSIDERATO  altresì che dal 2014 non è più vigente la facoltà, data dalla legge al Comune, di 
+equiparare all’abitazione principale l’unità immobiliare posseduta in Italia, a titolo di proprietà o di 
+usufrutto, a condizione che non risulti locata o data in comodato d'uso, dai cittadini italiani non residenti 
+nel territorio dello Stato e iscritti all'Anagrafe degli italiani residenti all'estero (AIRE); 
+ 
+RILEVATO che rimane facoltà del Comune equiparare all’abitazione principale l’unità immobiliare 
+posseduta a titolo di proprietà o di usufrutto da anziani o disabili che acquisiscono la residenza in istituti 
+di ricovero o sanitari, a seguito di ricovero permanente, a condizioni che la stessa non risulti locata; 
+ 
+RITENUTO di continuare ad avvalersi  della facoltà data al Comune di equiparare all’abitazione 
+principale l’unità immobiliare posseduta a titolo di proprietà o di usufrutto da anziani o disabili che 
+acquisiscono la residenza in istituti di ricovero o sanitari, a seguito di ricovero permanente, a condizioni 
+che la stessa non risulti locata; 
+ 
+CONSIDERATO  che, con riferimento al tributo TASI, l’art. 1, comma 669, della legge 147/2013, come 
+sostituito dall’art. 2, comma 1, lett. f) del D.L. 16/2014, il presupposto impositivo è il possesso o la 
+detenzione, a qualsiasi titolo, di fabbricati e di aree edificabili, ad eccezione, in ogni caso, dei terreni 
+agricoli e dell'abitazione principale, come definiti ai sensi dell'imposta municipale propria di cui alll’art. 
+13, comma 2, del decreto legge 06/12/2011, n. 201, convertito, con modificazioni, dalla legge 
+22/12/2014, n. 214, escluse quelle classificate nelle categorie catastali A/1, A/8 e A/9; 
+ 
+CONSIDERATO  che l’art. 1, comma 675, della legge 147/2013 prevede che la base imponibile della 
+TASI sia quella prevista per l’applicazione dell’IMU; 
+ 
+CONSIDERATO  che l’art. 1, comma 675, della legge 147/2013 prevede che l'aliquota di base della 
+TASI è pari all'1 per mille; 
+ 
+CONSIDERATO  che l’art. 1, comma 678, della legge 147/2013 prevede che per i fabbricati rurali ad uso 
+strumentale di cui all’art. 13, comma, del D.L. 201/2011, convertito in legge 214/2013, con 
+modificazioni, dalla legge 22/12/2011, n. 214, e successive modificazioni, l’aliquota massima della TASI 
+non può comunque eccedere il limite dell’1 per mille; 
+ 
+CONSIDERATO  l’art. 1, comma 28,  della  legge 208/2015 per cui per l'anno 2016, limitatamente agli 
+immobili non esentati i Comuni possono mantenere con espressa deliberazione del Consiglio Comunale la 
+maggiorazione della TASI di cui al comma 677 dell'articolo 1 della legge 27 dicembre 
+2013, n. 147 , nella stessa misura applicata per l'anno 2015; 
+ 
+CONSIDERATO  che, ai sensi dell’art. 1, comma 677, della legge 147/2013, la somma delle aliquote 
+della TASI e dell'IMU per ciascuna tipologia di immobile non può essere superiore all'aliquota massima 
+consentita dalla legge statale per l'IMU al 31 dicembre 2013, fissata al 10,6 per mille e ad altre minori 
+aliquote, in relazione alle diverse tipologie di immobile; e che, come già rilevato,  ai sensi dell’art. 1, 
+comma 28, della legge 208/2015 per l'anno 2016, limitatamente agli immobili  non  esentati  ai sensi dei commi da 
+10 a 26 dell’art. 1 della legge 208/2015,  i  Comuni  possono mantenere  con  espressa  deliberazione  del  
+Consiglio  Comunale  la maggiorazione della TASI di cui al comma 677  dell'art. 1  della legge 27/12/ 2013, n. 147, 
+nella  stessa  misura  applicata  per l'anno 2015; 
+ 
+CONSIDERATO  che, a fronte della previsione dettata dallo stesso comma 676, secondo cui il Comune 
+può ridurre con deliberazione del Consiglio Comunale l’aliquota minima fino all’azzeramento, ai Comuni 
+viene attribuita la possibilità di introdurre aliquote inferiori all’1 per mille, graduandole in relazione alle 
+diverse tipologie di immobili, in conformità con quanto previsto dal successivo comma 682, in base al 
+quale le aliquote possono essere differenziate in ragione del settore di attività nonché della tipologia e 
+della destinazione degli immobili;  
+ 
+CONSIDERATO  che per i fabbricati rurali ad uso strumentale di cui all' articolo 13, comma 8, del 
+decreto-legge 6 dicembre 2011, n. 201 , convertito, con modificazioni, dalla legge 22 
+dicembre 2011, n. 214 , e successive modificazioni, l'aliquota massima della TASI non può 
+comunque eccedere il limite di cui al comma 676 dello stesso articolo (per cui l'aliquota di base della 
+TASI è pari all'1 per mille e il Comune, con deliberazione del Consiglio Comunale, può ridurre l'aliquota 
+fino all'azzeramento). Per i fabbricati costruiti e destinati dall'impresa costruttrice alla vendita, fintanto 
+che permanga tale destinazione e non siano in ogni caso locati, l'aliquota è ridotta allo 0,1 per cento. I 
+Comuni possono modificare la suddetta aliquota, in aumento, sino allo 0,25 per cento o, in diminuzione, 
+fino all' azzeramento. Per gli immobili locati a canone concordato di cui alla  legge 9 dicembre 
+1998, n. 431 , l'imposta, determinata applicando l'aliquota stabilita dal comune ai sensi del comma 
+683, è ridotta al 75 per cento; 
+ 
+CONSIDERATO  che, nell’ambito della TASI, l’art. 1, comma 681, della legge 147/2013 prevede che, 
+nel  caso in cui l’unità immobiliare sia occupata da un soggetto diverso dal titolare del diritto reale 
+sull’unità immobiliare, quest’ultimo e l’occupante sono titolari di un’autonoma obbligazione tributaria, 
+rimettendo al Comune la determinazione della quota di imposta dovuta dall’occupante in misura 
+compresa fra il 10 e il 30 per cento dell’ammontare complessivo della TASI dovuta, salvo il caso 
+dell’occupante a titolo di abitazione principale, come introdotto dalla legge 208/2015; 
+ 
+PRESO ATTO che permane la spettanza esclusiva allo Stato del gettito derivante dagli immobili ad uso 
+produttivo classificati nel gruppo catastale D, sulla base dell’aliquota standard dello 0,76 per cento, con 
+possibilità per il Comune di aumentare sino a 0,3 punti percentuali tale aliquota, introdotta dall’art. 1, 
+comma 380 della legge 24/12/2012, n. 228;  
+ 
+CONSIDERATO  che, sempre nell’ambito della TASI, l’art. 1, comma 682, della legge 147/2013 
+prevede che il Comune proceda all’individuazione dei servizi indivisibili e l’indicazione analitica, per 
+ciascuno di tali servizi, dei relativi costi alla cui copertura la TASI è diretta; 
+ 
+RICHIAMATI,  in coerenza con lo schema di bilancio di previsione 2017/2019, posto all’esame del 
+Consiglio Comunale nell’odierna seduta, i seguenti servizi indivisibili comunali con i relativi costi, alla 
+cui copertura la TASI è diretta: 
+ 
+Descrizione Costo in  €  
+Servizio di Polizia Locale 269.230,00  
+Servizi correlati alla viabilità e infrastrutture stradali 439.930,00  
+Servizio di protezione civile 4.050,00  
+Servizi relativi ai parchi ed alla tutela ambientale del verde, altri servizi 
+relativi al territorio ed all’ambiente 
+39.767,00  
+Servizi cimiteriali 37.072,00  
+Totale 790.049,00  
+ 
+  
+CONSIDERATO che ai sensi dell’art. 1, comma 26, della legge 208/2015 per  l'anno  2016  è  stata sospesa  
+l'efficacia  delle  leggi regionali e delle deliberazioni degli enti locali nella parte in cui prevedono aumenti dei tributi e  
+delle  addizionali  attribuiti alle regioni e agli enti locali con legge dello Stato rispetto ai livelli di aliquote o tariffe 
+applicabili per l'anno 2015 e che la sospensione  di  cui  al  primo  periodo  non  si applica alla tassa sui rifiuti (TARI) 
+di cui  all'articolo  1,  comma 639, della legge 27/12/2013, n. 147, né  per  gli  enti  locali che deliberano il predissesto, 
+ai  sensi  dell'articolo  243-bis  del testo unico di cui al D.Lgs. 18/08/2000, n.  267,  o il dissesto, ai sensi degli articoli  
+246  e  seguenti  del  medesimo testo unico di cui al D.Lgs. 267/2000; 
+ 
+VISTO  che con il comma 42 dell’art. 1 della  legge di bilancio 2017 è stato prorogato anche per il 2017 il 
+blocco del potere delle Regioni e degli Enti locali di deliberare aumenti dei tributi e delle addizionali ad 
+essi attributi con legge dello Stato. Il blocco non è generalizzato, in quanto sono previste deroghe ed 
+esclusioni per il settore sanitario, la tassa sui rifiuti e per il canone di occupazione di spazi ed aree 
+pubbliche. Viene confermata, per il 2017, la maggiorazione TASI stabilita dai Comuni per l'anno 2016; 
+ 
+RICHIAMATA  la propria deliberazione n. 20 del 30/04/2016 con la quale sono state determinate per 
+l’anno 2016 le aliquote e tariffe delle componenti IMU e TASI della IUC; 
+ 
+RICHIAMATE inoltre,  in relazione alla componente TARI della IUC, i seguenti propri atti in 
+precedenza approvati ed esecutivi: 
+- deliberazione n. 4 del 02/03/2017 con la quale è stata approvato il Piano Finanziario TARI del 2017; 
+- deliberazione n. 5 del 02/03/2017, con la quale sono stare stabilite le tariffe della tassa sui rifiuti (TARI) 
+per l’anno 2017; 
+ 
+PRESO ATTO che non può essere reintrodotta l'autonomia dei Comuni nella scelt

@@ -1,0 +1,320 @@
+# TRIVIGLIANO (FR) 2018 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# altra_fattispecie | 0.76 percentuale | - aliquota dello 0.76% per le unità immobiliari, fatta eccezione per quelle classificate nelle categorie catastali
+# pertinenze_abitazione_principale | 0,60 percentuale | pertinenze (nella misura massima di un’unità pertinenziale per ciascuna delle cat. C/2, C/6 e C/7): 0,60%
+# fabbricati_rurali_strumentali | 0,0 percentuale | - aliquota per fabbricati rurali ad uso strumentale di cui all’art. 9, comma 3-bis, del D.L. 557/93: aliquota dello 0,0%
+# gruppo_d_stato | 0.76 percentuale | - aliquota immobili ad uso produttivo classificati nel gruppo catastale D, aliquota 0.76%
+# ===== testo =====
+COMUNE DI TRIVIGLIANO 
+Provincia di Frosinone 
+ 
+Deliberazione del Consiglio Comunale  
+___________________________________________________________________________________  
+N. 2                             OGGETTO:   IMU – Imposta Municipale Propria. Aliquote e detrazioni a valere per  
+Del 26.03.2018                                l’anno 2018.  
+___________________________________________________________________________________ 
+L'anno duemiladiciotto  il giorno  ventisei  del mese di marzo  alle ore 17.30  nella solita sala delle adunanze 
+consiliari del Comune suddetto. 
+Alla prima convocazione in sessione ordinaria, che è stata partecipata ai Signori Consiglieri a norma di 
+legge, risultano all'appello nominale: 
+ 
+CONSIGLIE RI                                                                                                                          Presenti           Assenti  
+1)    QUATRANA           Ennio                                                 x  
+ 
+2)    LATINI                    Gianluca  x  
+3)   BONANNI                Francesco  x  
+4)    MORICONI             Remo  x  
+5)    QUATRANA            Ivan  x  
+6)    PITOCCO                 Salvatore  x  
+7)    CINTI                       Romano  x  
+8)    CAPONERA             Attilio  x  
+9)    QUATRANA            Bruno  x  
+10 )    QUATRANA          Oreste  x  
+11)   BI ITTI                    Alessandro   x 
+ 
+Fra gli assenti risultano giustificati i seguenti consiglieri: 
+Assegnati  N.   11                                                                                  Presenti  N. 10 
+In carica   N.  11                                                                                   Assenti    N.   1 
+___________________________________________________________________________________ 
+Risultano altresì presenti,in qualità di assessori non facenti parte del Consiglio, i sigg………………….. 
+…………………………………………………………………………………………………………….. 
+Risultato che gli intervenuti sono in numero legale: 
+- Presiede il Signor Ennio Quatrana  nella qualità di  Sindaco 
+- Partecipa con funzioni consultive, referenti,di assistenza e verbalizzazione (art.97,c.4 
+  a del T.U. n. 267/2000) il Segretario signor Dr. Raffaele Allocca  
+  La seduta è pubblica  
+- Nominati scrutatori i Signori:  
+  Il presidente dichiara aperta la discussione sull'argomento in oggetto regolarmente iscritto all'ordine    
+  del giorno, premettendo che, sulla proposta della presente deliberazione hanno espresso parere   
+  favorevole: 
+( x )  il responsabile del servizio interessato (art.49,c.1 a del T.U. n.267/2000) 
+( x)  il segretario comunale (art.49,c.2 e 97 c.4 b del T.U. n. 267/2000) per quanto concerne la     
+        regolarità tecnica; 
+( x  )  il responsabile di Ragioneria, per quanto concerne la regolarità con (art.49,c.1 del T.U.n.267/2000)  
+Di identificare responsabile del procedimento relativo al presente atto il/la Sig. 
+………………………………………………………………………………………………………………………. 
+ 
+ 
+ 
+         IL PRESIDENTE                                                                                IL SEGRETARIO COMUNALE 
+        f.to Ennio Quatrana                                                                       f.to     Dr. Raffaele Allocca 
+ 
+_______________________________________________________________________________________  
+ 
+Il sottoscritto, visti gli atti d'ufficio, 
+A T T E S T A 
+ 
+-  che la presente deliberazione: 
+-  è stata affissa all'albo pretorio comunale il giorno  30.03.2018  per rimanervi per quindici giorni    
+   consecutivi (art. 124, c. 1, del  T.U. 18.08.2000 n. 267); 
+ 
+ 
+Dalla Residenza comunale, lì 30.03.2018                            
+                                                                        Timbro                                           Il Responsabile del Servizio      
+                                                                                                                                    f.to Dr. Raffaele  Allocca  
+____________________________________________________________________________________  
+Il sottoscritto, visti glia atti d'ufficio, 
+A T T E S T A 
+ 
+-  che la presente deliberazione: 
+(  )  E' divenuta esecutiva il giorno ......................................decorsi 10 giorni dalla pubblicazione( art. 134, c. 3, del  T.U.  
+       n. 267/2000) ; 
+ 
+ 
+(x)  E' stata affissa all'albo pretorio comunale, come prescritto dall'art. 124, c 1,  del   T.U. 18.08.2000  n. 267, per  
+      quindici giorni consecutivi dal __________________. al ___________________. 
+ 
+ 
+ 
+Dalla Residenza comunale, lì_________________ 
+ 
+ 
+                                                                                                                            Il Responsabile del Servizio 
+                                                                                                                                  Dr. Raffaele Allocca 
+________________________________________________________________________________________________ 
+ 
+ 
+ 
+ 
+ 
+E' copia conforme all'originale esistente agli atti 
+ 
+Lì _____________________ 
+ 
+ 
+                                                                                                                            Il Segretario Comunale 
+                                                                                                                               Dr. Raffaele Allocca 
+ 
+ 
+ 
+COMUNE DI TRIVIGLIANO 
+Provincia di Frosinone 
+ 
+n.     2    DEL 26.03.2018 
+ 
+ 
+ 
+Parere Deliberazione del Consiglio Comunale  
+ 
+ 
+ 
+OGGETTO: IMU – Imposta Municipale Propria. Aliquote e detrazioni a valere per l’anno 2018. 
+ 
+ 
+ 
+ 
+Parere espresso in ordine alla regolarità tecnica del Responsabile del Servizio, ex art. 49 T.U.E.L. D.Lgs 18.08.2000 n. 
+267, nei termini seguenti: 
+ 
+ 
+ 
+                                                            FAVOREVOLE 
+ 
+Trivigliano,lì 26.03.2018                                                                                                                                                                                                                                         
+    IL RESPONSABILE DEL SERVIZIO 
+ 
+                                 f.to     Dott. Allocca Raffaele 
+ 
+ 
+Parere espresso in ordine alla regolarità contabile, ex art. 49 T.U.E.L. D.Lgs 18.08.2000 n. 267, in combinato disposto 
+con l’art. 5 del Regolamento di Contabilità, nei termini seguenti: 
+ 
+ 
+       FAVOREVOLE 
+ 
+ 
+ 
+Trivigliano, lì 26.03.2018 
+ 
+ 
+                                                                       IL RESPONSABILE DEL SERVIZIO FINANZIARIO 
+                                                                                            f.to     Dott. Raffaele Allocca 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+IL CONSIGLIO COMUNALE 
+PREMESSO  che: 
+- in attuazione degli articoli 2 e 7 della legge 5 maggio 2009, n. 42 è stato emanato il decreto legislativo 14 
+marzo 2011, n. 23, in materia di federalismo fiscale municipale; 
+- ai sensi dell’articolo 8 del decreto legislativo 14 marzo 2011, n. 23 è stata istituita l’imposta municipale 
+propria (IMU) con decorrenza dall’anno 2014 in sostituzione, per la componente immobiliare, dell’imposta 
+sul reddito delle persone fisiche e delle relative addizionali dovute in relazione ai redditi fondiari relativi ai 
+beni non locati, e dell’imposta comunale sugli immobili (ICI); 
+- ai sensi dell’articolo 13 del D.L. 6.12.2011, n. 201, così come modificato dalla legge di 
+conversione 214/2011 e s.m.i., l’istituzione dell’imposta municipale propria (IMU) è stata 
+anticipata, in via sperimentale, a decorrere dall’anno 2012; 
+- la Legge di Stabilità 2014, L. 147/2013, ha previsto una complessiva riforma della fiscalità locale sugli 
+immobili mediante l’introduzione della Imposta Unica Comunale (IUC), basata su due presupposti 
+impositivi, uno costituito dal possesso di immobili e collegato alla loro natura e valore e l'altro collegato 
+all'erogazione e alla fruizione di servizi comunali; 
+- la IUC si compone dell'imposta municipale propria (IMU), di natura patrimoniale, dovuta dal possessore di 
+immobili, escluse le abitazioni principali, e di una componente riferita ai servizi, che si articola nel tributo 
+per i servizi indivisibili (TASI), a carico sia del possessore che dell'utilizzatore dell'immobile, e nella tassa 
+sui rifiuti (TARI), destinata a finanziare i costi del servizio di raccolta e smaltimento dei rifiuti, a carico 
+dell'utilizzatore; 
+ATTESO  che la legge 28.12.2015, n. 208 (legge di stabilità 2016), è nuovamente intervenuta a normare le 
+componenti IMU e TASI dell’Imposta unica comunale (IUC); 
+CONSIDERATO  che le principali novità introdotte in materia di Imposta municipale propria 
+(IMU), tutte novità di carattere obbligatorio, ossia applicabili senza la necessità che il Comune debba 
+emanare disposizioni al riguardo, sono: 
+- Riduzione IMU per abitazioni concesse in comodato d’uso gratuito a particolari condizioni 
+(art. 1, comma 10): 
+E’ riconosciuta una riduzione del 50% della base imponibile per le unità immobiliari, fatta eccezione per 
+quelle classificate nelle categorie catastali A/1, A/8 e A/9, concesse in comodato dal soggetto passivo ai 
+parenti in linea retta entro il primo grado (genitori/figli) che le utilizzano come abitazione principale, a 
+condizione che il contratto sia registrato e che il comodante possieda un solo immobile in Italia e risieda 
+anagraficamente nonché dimori abitualmente nello stesso comune in cui è situato l'immobile concesso in 
+comodato; il beneficio si applica anche nel caso in cui il comodante oltre all'immobile concesso in comodato 
+possieda nello stesso comune un altro immobile adibito a propria abitazione principale, ad eccezione delle 
+unità abitative classificate nelle categorie catastali A/1, A/8 e A/9; 
+- Riduzione delle aliquote IMU per abitazioni locate a canone concordato (art. 1, comma 53) Per gli 
+immobili locati a canone concordato di cui alla legge 9 dicembre 1998, n. 431, l’IMU determinata 
+applicando l'aliquota stabilita dal comune, è ridotta al 75% (riduzione del 25%); 
+- Esenzione delle unità immobiliari delle cooperative edilizia a proprietà indivisa destinate a studenti 
+universitari soci assegnatari, anche in deroga al richiesto requisito della residenza anagrafica; 
+- Esclusione dalla determinazione della rendita catastale degli immobili censiti nelle categorie catastali dei 
+gruppi D e E, i macchinari, congegni, attrezzature ed altri impianti, funzionali allo specifico processo 
+produttivo (c.d. “imbullonati”); 
+-Modifica tassazione IMU terreni agricoli (si riportano le norme che interessano il Comune di 
+Trivigliano) , per cui l’esenzione si applica sulla base dei criteri individuati dalla circolare n. 9 del 14 
+giugno 1993, (originariamente, a fini ICI), che reca l’individuazione dei comuni cd. montani o collinari , in 
+cui dunque conferma l’esenzione IMU  per i terreni  agricoli ricadenti nel Comune di Trivigliano; 
+RICHIAMATA  la Legge di Stabilità 2018, L. n. 205 del 27.12.2017 che all’articolo 1 comma 37 che fa 
+divieto agli enti di aumentare aliquote e tariffe rispetto a quelle deliberate nel 2015; 
+RITENUTO  quindi di dover confermare anche per l’anno 2018 le medesime aliquote e detrazione per 
+abitazione principale IMU deliberate per l’anno 2017; 
+ 
+RICHIAMATO  l'art. 1, comma 169, della Legge 27/12/2006, n. 296, che testualmente recita: “ Gli enti 
+locali deliberano le tariffe e le aliquote relative ai tributi di loro competenza entro la data fissata da norme 
+statali per la deliberazione del bilancio di previsione. Dette deliberazioni, anche se approvate 
+successivamente all'inizio dell'esercizio purché entro il termine innanzi indicato, hanno effetto dal 1° 
+gennaio dell'anno di riferimento. In caso di mancata approvazione entro il suddetto termine, le tariffe e le 
+aliquote si intendono prorogate di anno in anno”; 
+ 
+RICHIAMATO  il regolamento comunale della IUC (imposta unica comunale) che disciplina nella parte I l’ 
+Imposta Municipale propria, approvato con propria deliberazione numero  C.C. n. 4 del 14.05.2014; 
+CONSIDERATO che è stata fissata al 31 marzo 2018 la proroga per approvare il bilancio di 
+previsione 2018 degli enti locali, precedentemente fissata al 28 febbraio ; 
+ 
+CONSIDERATO che a decorrere dall’anno d’imposta 2012, tutte le deliberazioni regolamentari e tariffarie 
+relative alle entrate tributarie degli enti locali devono essere inviate al Ministero  dell’economia e delle 
+finanze, Dipartimento delle finanze, entro il termine di cui all’articolo 52, comma 2, del decreto legislativo n. 
+446 del 1997, e comunque entro trenta giorni dalla data di scadenza del termine previsto per l’approvazione 
+del bilancio di previsione ; 
+ 
+TENUTO CONTO che per quanto non specificamente ed espressamente previsto dal Regolamento IUC si 
+rinvia alle norme legislative inerenti l'imposta unica comunale (IUC) ed alla Legge 27 Luglio 2000 n. 212 “ 
+Statuto dei diritti del contribuente”, oltre a tutte le successive modificazioni ed integrazioni della normativa 
+regolanti la specifica materia ; 
+ 
+DATO ATTO CHE , ai sensi dell’art. 49 del D.L.gs 18.8.2000 n. 267  e s.m. e i sono stati richiesti e 
+formalmente acquisiti agli atti i pareri dei responsabili di servizio interessati; 
+ 
+CON VOTI  favorevoli n. 8, contrari n. 2 (Bruno Quatrana - Oreste Quatrana) , astenuti 0 
+espressi per alzata di mano, 
+ 
+DELIBERA 
+ 
+1. Le premesse costituiscono parte integrante e sostanziale del presente atto; 
+2. . Di confermare ed istituire , per quanto non già disposto, le seguenti aliquote a valere per 
+l’anno 2018 ai fini della determinazione dell’Imposta Municipale Propria (IMU): 
+ 
+- aliquota di base 0.76% 
+- aliquota dello 0.76%  per le unità immobiliari, fatta eccezione per quelle classificate nelle categorie catastali 
+A/1, A/8 e A/9, concesse in comodato dal soggetto passivo ai parenti in linea retta entro il primo grado 
+(genitori/figli) che le utilizzano come abitazione principale, a condizione che il contratto sia registrato e che 
+il comodante possieda un solo immobile in Italia e risieda anagraficamente nonché dimori abitualmente nello 
+stesso comune in cui è situato l'immobile concesso in comodato; il beneficio si applica anche nel caso in cui 
+il comodante oltre all'immobile concesso in comodato possieda nello stesso comune un altro immobile 
+adibito a propria abitazione principale, ad eccezione delle unità abitative classificate nelle categorie catastali 
+A/1, A/8 e A/9; 
+- aliquota abitazione principale, limitatamente alle cat. catastali A/1, A/8 e A/9 e relative 
+pertinenze (nella misura massima di un’unità pertinenziale per ciascuna delle cat. C/2, C/6 e C/7): 0,60%  
+- aliquota per fabbricati rurali ad uso strumentale di cui all’art. 9, comma 3-bis, del D.L. 
+557/93: aliquota dello 0,0% 
+- aliquota immobili ad uso produttivo classificati nel gruppo  catastale D, aliquota 0.76% 
+3. di non determinare per l’anno 2018 ulteriori detrazioni d’imposta per le abitazioni principali rispetto alla 
+detrazione di euro 200,00 rapportata al periodo dell’anno durante il quale si protrae tale destinazione; 
+4. di dare atto che dal 1° gennaio 2014, e quindi anche per l’anno 2018, non è più possibile l’applicazione 
+della maggiorazione di euro 50,00 alla detrazione per abitazione principale per ciascun figlio di età non 
+superiore a 26 anni; 
+5. di dare atto che non sono soggetti all’imposta municipale propria (IMU): 
+- gli immobili adibiti ad abitazione principale, ad eccezione di quelle classificate nelle categorie catastali 
+A/1, A/8 e A/9, e relative pertinenze (per pertinenze dell’abitazione principale si intendono esclusivamente 
+quelle classificate nelle categorie catastali C/2, C/6 e C/7, nella misura massima di un’unità pertinenziale per 
+ciascuna delle categorie catastali indicate, anche se iscritte in catasto unitamente all’unità ad uso abitativo); 
+- i terreni agricoli  
+- una sola unità immobiliare posseduta dai cittadini italiani non residenti nel territorio dello 
+Stato e iscritti all’AIRE, già pensionati nei rispettivi paesi di residenza, a titolo di proprietà o di usufrutto in 
+Italia, a condizione che non risulta locata o data in comodato d’uso (e considerata direttamente adibita ad 
+abitazione principale); 
+- le unità immobiliari appartenenti alle cooperative edilizie a proprietà indivisa, adibite ad 
+abitazione principale e relative pertinenze dei soci assegnatari, ivi incluse le unità immobiliari appartenenti 
+alle cooperative edilizie a proprietà indivisa destinate a studenti universitari soci assegnatari, anche in deroga 
+al richiesto requisito della residenza anagrafica; 
+- i fabbricati di civile abitazione destinati ad alloggi sociali come definiti dal decreto del 
+Ministro delle Infrastrutture 22 aprile 2008; 
+- la casa coniugale assegnata al coniuge, a seguito di provvedimento di separazione legale, annullamento, 
+scioglimento o cessazione degli effetti civili del matrimonio; 
+- un unico immobile posseduto, e non concesso in locazione, dal personale in servizio 
+permanente appartenente alle Forze armate e alle Forze di polizia ad ordinamento militare e da quello 
+dipendente delle Forse di polizia ad ordinamento civile, nonché dal personale del Corpo nazionale dei vigili 
+del fuoco, e, fatto salvo quanto previsto dall’articolo 28, comma 1, del D.Lgs. 19.5.2000, n. 139, dal 
+personale appartenente alla carriera prefettizia, per il quale non sono richieste le condizioni della dimora 
+abituale e della residenza anagrafica; 
+6. di dare atto che il vigente Regolamento per l’applicazione dell’imposta municipale propria (IMU) ha 
+assimilato all’abitazione principale gli immobili posseduti dai seguenti soggetti che pertanto risultano, dal 1° 
+gennaio 2015, non soggetti all’IMU: 
+- unità immobiliare posseduta a titolo di proprietà o di usufrutto da anziani o disabili che 
+acquisiscono la residenza in istituto di ricovero o sanitari a seguito di ricovero permanente, a condizione che 
+la stessa non risulti locata; in caso di più unità immobiliari, la predetta 
+agevolazione può essere applicata ad una sola unità immobiliare; 
+7. di dare atto che la base imponibile dell’IMU è ridotta del 50%: 
+- per le unità immobiliari, fatta eccezione per quelle classificate nelle categorie catastali A/1, A/8 e A/9, 
+concesse in comodato dal soggetto passivo ai parenti in linea retta entro il primo grado che le utilizzano 
+come abitazione principale, a condizione che il contratto sia registrato e che il comodante possieda un solo 
+immobile in Italia e risieda anagraficamente nonché dimori abitualmente nello stesso comune in cui è situato 
+l'immobile concesso in comodato; il beneficio si applica anche nel caso in cui il comodante oltre 
+all'immobile concesso in comodato possieda nello stesso comune un altro immobile adibito a propria 
+abitazione principale, ad eccezione delle unità abitative classificate nelle categorie catastali A/1, A/8 e A/9; 
+- per i fabbricati di interesse storico o artistico di cui all’art. 10 del codice di cui al D.Lgs. 22.1.2004, n. 42; 
+- per i fabbricati dichiarati inagibili o inabitabili e di fatto non utilizzati, limitatamente al periodo dell’anno 
+durante il quale sussistono dette condizioni e secondo le modalità previste nel regolamento comunale di 
+applicazione dell’IMU; 
+8. di dare atto che l’art. 2, comma 1, del D.L. 102/2013, conv. con modificaz. con L. 124/2013, ha disposto 
+l’esenzione IMU per gli immobili costruiti e destinati dall’impresa costruttrice alla vendita, fintanto che 
+permanga tale destinazione e non siano in ogni caso locati (c.d. immobili merce); 
+9. di trasmettere la presente deliberazione di approvazione delle aliquote IMU 2017, esclusivamente in via 
+telematica, entro il termine perentorio del 14 ottobre mediante inserimento del testo nell'apposita sezione del 
+Portale del federalismo fiscale, per la pubblicazione nel sito informatico di cui al D.Lgs. 360/1998; 
+10. di diffondere il presente atto tramite il sito internet del Comune di Trivigliano; 
+ 
+Successivamente, 
+ 
+IL CONS

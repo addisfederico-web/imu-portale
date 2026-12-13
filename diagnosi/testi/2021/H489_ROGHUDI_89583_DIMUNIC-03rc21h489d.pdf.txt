@@ -1,0 +1,288 @@
+# ROGHUDI (RC) 2021 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+# gruppo_d_stato | 0,76 percentuale | Stato: tutto il gettito degli immobili di categoria D, ad aliquota pari allo 0,76% (art. 1, c. 744, L.
+# altra_fattispecie | 0,5 percentuale |  aliquota dello 0,5% per le unità immobiliari adibite ad abitazione principale del contribuente e
+# fabbricati_rurali_strumentali | 0,1 percentuale |  aliquota dello 0,1% per i fabbricati rurali ad uso strumentale di cui all’art. 9, c. 3-bis, D.L. 30
+# fabbricati_costruiti_merce | 0,1 percentuale |  aliquota dello 0,1% per i fabbricati costruiti e destinati dall’impresa costruttrice alla vendita,
+# terreni_agricoli | 0,76 percentuale | fintanto che permanga tale destinazione e non siano in ogni caso locati  aliquota dello 0,76% per i terreni agricoli
+# gruppo_d_stato | 0,86 percentuale |  aliquota dello 0,86% per gli immobili ad uso produttivo classificati nel gruppo catastale D (di cui
+# altri_fabbricati | 0,86 percentuale | la quota pari allo 0,76% è riservata allo Stato)  aliquota dello 0,86% per tutti gli altri immobili
+# abitazione_principale_lusso | 0,50 percentuale | Aliquota ridotta abitazione principale e relative pertinenze (solo A/1, A/8 e A/9) 0,50%
+# altra_fattispecie | 0,86 percentuale | Aliquota ridotta unità immobiliari concesse in uso gratuito a parenti 0,86%
+# altra_fattispecie | 0,86 percentuale | Aliquota ridotta per unità immobiliari concesse in locazione a soggetto che la utilizza come abitazione principale 0,86%
+# altra_fattispecie | 0,86 percentuale | come abitazione principale 0,86% Aliquota ordinaria 0,86%
+# gruppo_d_stato | 0,86 percentuale | Aliquota per unità immobiliari ad uso produttivo del gruppo catastale D 0,86%
+# aree_fabbricabili | 0,86 percentuale | Terreni agricoli esenti Aree fabbricabili 0,86%
+# ===== testo =====
+COMUNE DI ROGHUDI 
+Città Metropolitana di Reggio Calabria 
+VIa Roma n. 6 - Roghudi (RC) 
+Tel. 0965789140 – Fax 0965771327 
+CF 80003210806 – comuneroghudi@pec.it 
+www.comunediroghudi.it 
+                            
+ 
+DELIBERAZIONE DEL  CONSIGLIO COMUNALE 
+ 
+N. 11  del  29.04.2021 
+ 
+OGGETTO:  Conferma aliquote e detrazioni IMU per l’anno 2021 (L. 27 dicembre 2019, n. 160) 
+  
+ 
+L’anno DUEMILAVENTUNO il giorno VENTINOVE, del mese di APRILE, alle ore 
+16:20, regolarmente convocato in seduta ordinaria di prima convocazione con avvisi scritti del 
+23.04.2021 prot. n. 1595, nella residenza comunale, in apposita sala, all’appello nominale risultano riuniti 
+i Signori: 
+N. Cognome e Nome Carica Presenti Assenti 
+1 Zavettieri Pierpaolo Sindaco X  
+2 Modaffari Pietro  Consigliere X  
+3 Stelitano Leonella Domenica Consigliere      X  
+4 Latella Paolo Consigliere  X 
+5 Cento Orlando Consigliere X  
+6 Nucera Gianluca Agostino Consigliere  X 
+7 Maesano Mariangela Consigliere X  
+8 Gatto Leonardo Consigliere  X 
+9 Nastasi Luciano Consigliere X  
+10 Mesano Donatella Consigliere X  
+  TOTALI 7 3 
+Presiede, ai sensi dell’art. 11 dello Statuto, il Consigliere Anziano Sig. Modafferi Pietro il quale ha 
+conseguito il maggior numero di preferenze tra i candidati a consigliere senza considerare i candidati alla 
+carica di Sindaco; 
+Si dà atto che è presente anche il sig. Maesano Antonino, vice sindaco non consigliere, che 
+partecipa ai lavori senza diritto di voto; 
+Partecipa l’avv. Manuela Falduto, Segretario comunale, incaricato della redazione del presente atto. 
+IL PRESIDENTE DEL CONSIGLIO 
+Constatato che i Consiglieri presenti in n. 7 su n. 11 Consiglieri assegnati e n. 10 in carica integrano il 
+numero legale richiesto per la valida costituzione dell'adunanza, ai sensi del combinato disposto delle 
+norme contenute negli articoli 37 e 38 del D. Lgs. 267/2000 e 25 del Regolamento per il funzionamento 
+
+ 
+ 2 
+del Consiglio Comunale, dichiara aperta la seduta ed invita il Consiglio a discutere e a deliberare 
+sull'oggetto sopraindicato posto all'ordine del giorno 
+ 
+Il Presidente del Consiglio non avendo nessun Consigliere chiesto la parola dichiara chiuso il dibattito 
+ed invita il Consiglio a votare sulla presente proposta di deliberazione 
+ 
+Procedutosi a votazione si consta il seguente risultato: 
+Presenti: 7;  Favorevoli: 7; Contrari: //; Astenuti:// 
+ 
+ 
+IL CONSIGLIO COMUNALE 
+ 
+VISTO l’art. 1, cc. 738-783, L. 27 dicembre 2019, n. 160 che disciplina ex novo l’Imposta municipale 
+propria (IMU), già istituita insieme alla TASI (per la componente riferita ai servizi) e alla TARI (per la 
+componente riferita al servizio rifiuti) come componente patrimoniale dell’Imposta Unica Comunale 
+(IUC) dalla legge di stabilità 2014 (Legge n. 147/2013), commi da 639 a 731 dell’articolo unico; 
+RILEVATO che sono esenti, ai sensi dell’art. 1, c. 758, L. n. 160/2019 i terreni agricoli: 
+a) posseduti e condotti dai coltivatori diretti e dagli imprenditori agricoli professionali di cui all’articolo 1 
+del decreto legislativo 29 marzo 2004, n. 99, iscritti alla previdenza agricola, comprese le società agricole 
+di cui all’articolo 1, comma 3, del citato decreto legislativo n. 99 del 2004, indipendentemente dalla loro 
+ubicazione; 
+b) ubicati nei comuni delle isole minori di cui all’allegato A annesso alla legge 28 dicembre 2001, n. 448; 
+c) a immutabile destinazione agro-silvo-pastorale a proprietà collettiva indivisibile e inusucapibile; 
+d) ricadenti in aree montane o di collina delimitate ai sensi dell’articolo 15 della legge 27 dicembre 1977, 
+n. 984, sulla base dei criteri individuati dalla circolare del Ministero delle finanze n. 9 del 14 giugno 1993, 
+pubblicata nel supplemento ordinario n. 53 alla Gazzetta Ufficiale n. 141 del 18 giugno 1993; 
+RILEVATO inoltre che, ai sensi dell’art. 1, c. 759, L. n. 160/2019, sono esenti dall’imposta per il 
+periodo dell’anno durante il quale sussistono le condizioni prescritte: 
+a) gli immobili posseduti dallo Stato, dai comuni, nonché gli immobili posseduti, nel proprio territorio, 
+dalle regioni, dalle province, dalle comunità montane, dai consorzi fra detti enti, dagli enti del Servizio 
+sanitario nazionale, destinati esclusivamente ai compiti istituzionali; 
+b) i fabbricati classificati o classificabili nelle categorie catastali da E/1 a E/9; 
+c) i fabbricati con destinazione ad usi culturali di cui all’articolo 5-bis del decreto del Presidente della 
+Repubblica 29 settembre 1973, n. 601; 
+d) i fabbricati destinati esclusivamente all’esercizio del culto, purché compatibile con le disposizioni degli 
+articoli 8 e 19 della Costituzione, e le loro pertinenze; 
+e) i fabbricati di proprietà della Santa Sede indicati negli articoli 13, 14, 15 e 16 del Trattato tra la Santa 
+Sede e l’Italia, sottoscritto l’11 febbraio 1929 e reso esecutivo con la legge 27 maggio 1929, n. 810; 
+f) i fabbricati appartenenti agli Stati esteri e alle organizzazioni internazionali per i quali è prevista 
+l’esenzione dall’imposta locale sul reddito dei fabbricati in base ad accordi internazionali resi esecutivi in 
+Italia; 
+g) gli immobili posseduti e utilizzati dai soggetti di cui alla lettera i) del comma 1 dell’articolo 7 del 
+decreto legislativo 30 dicembre 1992, n. 504, e destinati esclusivamente allo svolgimento con modalità 
+non commerciali delle attività previste nella medesima lettera i); si applicano, altresì, le disposizioni di cui 
+all’articolo 91-bis del decreto-legge 24 gennaio 2012, n. 1, convertito, con modificazioni, dalla legge 24 
+marzo 2012, n. 27, nonché il regolamento di cui al decreto del Ministro dell’economia e delle finanze 19 
+novembre 2012, n. 200; 
+RILEVATO che, ai sensi dell’art. 1, c. 747, L. n. 160/2019, la base imponibile dell’imposta è ridotta del 
+50 per cento nei seguenti casi: 
+a) per i fabbricati di interesse storico o artistico di cui all’articolo 10 del codice di cui al decreto 
+legislativo 22 gennaio 2004, n. 42; 
+b) per i fabbricati dichiarati inagibili o inabitabili e di fatto non utilizzati, limitatamente al periodo 
+dell’anno durante il quale sussistono dette condizioni. L’inagibilità o inabitabilità è accertata dall’ufficio 
+ 
+ 3 
+tecnico comunale con perizia a carico del proprietario, che allega idonea documentazione alla 
+dichiarazione. In alternativa, il contribuente ha facoltà di presentare una dichiarazione sostitutiva ai sensi 
+del testo unico di cui al decreto del Presidente della Repubblica 28 dicembre 2000, n. 445, che attesti la 
+dichiarazione di inagibilità o inabitabilità del fabbricato da parte di un tecnico abilitato, rispetto a quanto 
+previsto dal periodo precedente. Ai fini dell’applicazione della riduzione di cui alla presente lettera, i 
+comuni possono disciplinare le caratteristiche di fatiscenza sopravvenuta del fabbricato, non superabile 
+con interventi di manutenzione; 
+c) per le unità immobiliari, fatta eccezione per quelle classificate nelle categorie catastali A/1, A/8 e A/9, 
+concesse in comodato dal soggetto passivo ai parenti in linea retta entro il primo grado che le utilizzano 
+come abitazione principale, a condizione che il contratto sia registrato e che il comodante possieda una 
+sola abitazione in Italia e risieda anagraficamente nonché dimori abitualmente nello stesso comune in cui 
+è situato l’immobile concesso in comodato; il beneficio si applica anche nel caso in cui il comodante, 
+oltre all’immobile concesso in comodato, possieda nello stesso comune un altro immobile adibito a 
+propria abitazione principale, ad eccezione delle unità abitative classificate nelle categorie catastali A/1, 
+A/8 e A/9. Il beneficio di cui alla presente lettera si estende, in caso di morte del comodatario, al 
+coniuge di quest’ultimo in presenza di figli minori. 
+VISTO l’art. 1, c. 760, L. n. 160/2019 che dispone per le abitazioni locate a canone concordato di cui 
+alla legge 9 dicembre 1998, n. 431, la riduzione del 25% dell’aliquota stabilita dal comune; 
+VISTO l’art. 1, cc. 21-24, L. n. 208/2015 che dispone la modifica dei criteri di determinazione della 
+rendita catastale per i cosiddetti “imbullonati”, stabilendo che non concorrono alla stessa i macchinari, 
+congegni, attrezzature e altri impianti, funzionali allo specifico processo produttivo; 
+EVIDENZIATO che il gettito complessivo dell’IMU è così suddiviso tra Stato e comuni: 
+Stato:   tutto il gettito degli immobili di categoria D, ad aliquota pari allo 0,76% (art. 1, c. 744, L. 
+n. 160/2019); 
+Comuni: tutto il gettito sulle restanti unità immobiliari oltre al gettito sugli immobili di categoria D 
+dovuto 
+a seguito della manovra sulle aliquote; 
+RITENUTO necessario, con il presente provvedimento confermare per l’anno 2021, ai fini 
+dell’approvazione del bilancio di previsione,  le aliquote e le detrazioni dell’imposta municipale propria 
+approvate con deliberazione di Consiglio Comunale n. 12 del 26.05.2020; 
+VISTI: 
+a) l’articolo 174 del D.lgs n. 267/2000, il quale fissa al 31 dicembre il termine per l’approvazione del 
+bilancio di previsione dell’esercizio di riferimento; 
+b) l’articolo 172, comma 1, lettera c) del decreto legislativo 18 agosto 2000, n. 267, il quale prevede che 
+gli enti locali alleghino al bilancio di previsione “le deliberazioni con le quali sono determinati, per l'esercizio 
+successivo, le tariffe, le aliquote d'imposta e le eventuali maggiori detrazioni, le variazioni dei limiti di reddito per i tributi 
+locali”; 
+c) l’art. 53, comma 16, della legge 23 dicembre 2000, n. 388, come sostituito dall’art. 27, comma 8, della 
+legge 28 dicembre 2001, n. 448, il quale stabilisce che il termine per deliberare le aliquote e le tariffe dei 
+tributi locali, compresa l’aliquota dell’addizionale comunale all’IRPEF di cui all’art. 1, comma 3, del 
+d.Lgs. 28 settembre 1998, n. 360 e le tariffe dei servizi pubblici locali coincide con la data fissata da 
+norme statali per la deliberazione del bilancio di previsione; 
+d) l’articolo 1, comma 169, della legge 27 dicembre 2006, n. 296 (legge finanziaria 2007) il quale dispone: 
+“Gli enti locali deliberano le tariffe e le aliquote relative ai tributi di loro competenza entro la data fissata da norme statali 
+per la deliberazione del bilancio di previsione. Dette deliberazioni, anche se approvate successivamente all’inizio 
+dell’esercizio purché entro il termine innanzi indicato, hanno effetto dal 1º gennaio dell’anno di riferimento. In caso di 
+mancata approvazione entro il suddetto termine, le tariffe e le aliquote si intendono prorogate di anno in anno”; 
+e)La L. 17 luglio 2020, n. 77 che ha convertito, con modificazioni, il decreto legge 19 maggio 2020, n. 34 
+(decreto Rilancio), contenente “Misure urgenti in materia di salute, sostegno al lavoro e all’economia, 
+nonché di politiche sociali connesse all’emergenza epidemiologica da COVID-19”, al comma 3-bis 
+dell’art.106  ha previsto il differimento per la deliberazione del bilancio di previsione 2021 al 31 gennaio 
+2021 anziché nel termine ordinatorio del 31 dicembre. 
+ 
+ 4 
+f) il D.M. Ministero dell’Interno 13.01.2021, 0, che differisce ulteriormente al 31  marzo 2021  il termine 
+per la deliberazione del bilancio di previsione 2021/2023 e autorizza sino alla stessa data l’esercizio 
+provvisorio; 
+g)il  Decreto Sostegni, approvato nel Consiglio dei Ministri n.8 del 19 marzo 2021 ha ulteriormente 
+differito il termine di approvazione del bilancio al 30.04.2021 
+RILEVATO che la Risoluzione MEF n. 1/DF/2020 dello scorso 18 febbraio ha chiarito quanto segue: 
+“(…) atteso che la limitazione della potestà di diversificazione delle aliquote alle sole fattispecie che saranno individuate 
+dal decreto in questione decorre, per espressa previsione dell’art. 1, comma 756, della legge n. 160 del 2019, dall’anno 
+2021, solo da tale anno – e in ogni caso solo in seguito all’adozione del decreto – vigerà l’obbligo di redigere la delibera di 
+approvazione delle aliquote dell’IMU previa elaborazione, tramite un’apposita applicazione del Portale del federalismo 
+fiscale, del prospetto che ne formerà parte integrante”;  
+PRESO ATTO che in materia di aliquote e detrazioni d’imposta l’art. 1, cc. 748-755, L. n. 160/2019 
+fissa le seguenti misure di base: 
+ 
+Aliquote: 
+ aliquota dello 0,5% per le unità immobiliari adibite ad abitazione principale del contribuente e 
+relative pertinenze, limitatamente alle categorie A/1, A/8 e A/9; 
+ aliquota dello 0,1% per i fabbricati rurali ad uso strumentale di cui all’art. 9, c. 3-bis, D.L. 30 
+dicembre 1993, n. 557; 
+ aliquota dello 0,1% per i fabbricati costruiti e destinati dall’impresa costruttrice alla vendita, 
+fintanto che permanga tale destinazione e non siano in ogni caso locati; 
+ aliquota dello 0,76% per i terreni agricoli; 
+ aliquota dello 0,86% per gli immobili ad uso produttivo classificati nel gruppo catastale D (di cui 
+la quota pari allo 0,76% è riservata allo Stato); 
+ aliquota dello 0,86% per tutti gli altri immobili; 
+Detrazioni: 
+ detrazione d’imposta di €. 200,00, riconosciuta a favore di: 
+1) unità immobiliari adibite ad abitazione principale del contribuente e relative pertinenze; 
+2) unità immobiliari regolarmente assegnate dagli ex IACP (solo detrazione e non anche 
+aliquota ridotta per abitazione principale); 
+ 
+RILEVATO che, in materia di determinazione delle aliquote e delle detrazioni dell’imposta municipale 
+propria, ai sensi dell’art. 1, cc. 748-755, L. n. 160/2019, ai comuni sono concesse le seguenti facoltà di 
+manovra in materia di aliquote e detrazioni d’imposta: 
+ 
+Aliquote: 
+ aliquota per le unità immobiliari adibite ad abitazione principale del contribuente e relative 
+pertinenze, limitatamente alle categorie A/1, A/8 e A/9, incrementabile sino allo 0,6% e 
+riducibile sino all’azzeramento; 
+ aliquota per i fabbricati rurali ad uso strumentale di cui all’art. 9, c. 3-bis, D.L. 30 dicembre 1993, 
+n. 557, riducibile sino all’azzeramento; 
+ aliquota per i fabbricati costruiti e destinati dall’impresa costruttrice alla vendita, fintanto che 
+permanga tale destinazione e non siano in ogni caso locati, incrementabile sino allo 0,25% e 
+riducibile sino all’azzeramento; 
+ aliquota per i terreni agricoli, incrementabile sino all’1,06% e riducibile sino all’azzeramento; 
+ aliquota per gli immobili ad uso produttivo classificati nel gruppo catastale D (di cui la quota pari 
+allo 0,76% è riservata allo Stato), incrementabile sino all’1,06% e riducibile sino allo 0,76%; 
+ aliquota per tutti gli altri immobili, incrementabile sino all’1,06% e riducibile sino 
+all’azzeramento; 
+Detrazioni: i comuni possono disporre l’elevazione dell’importo della detrazione, fino a concorrenza 
+dell'imposta dovuta, nel rispetto dell'equilibrio di bilancio; 
+ 
+ 
+ 5 
+DATO ATTO che questo comune, per l’anno d’imposta 2020, con deliberazione di Consiglio 
+Comunale n. 12 in data 26/05/2020, esecutiva ai sensi di legge, ha approvato le seguenti aliquote di base 
+(e le detrazioni) dell’imposta municipale propria: 
+Aliquote e detrazioni 
+Aliquota ridotta abitazione principale e relative pertinenze (solo A/1, A/8 e A/9) 0,50% 
+Aliquota ridotta unità immobiliari concesse in uso gratuito a parenti 0,86% 
+Aliquota ridotta per unità immobiliari concesse in locazione a soggetto che la utilizza 
+come abitazione principale 0,86% 
+Aliquota ordinaria 0,86% 
+Aliquota per unità immobiliari ad uso produttivo del gruppo catastale D 0,86% 
+Terreni agricoli esenti 
+Aree fabbricabili 0,86% 
+……………………………………………………………………………………………  
+Detrazione per abitazione principale € 200,00 
+ 
+ 
+ 
+DATO ATTO, inoltre, che questo comune, per l’anno d’imposta 2019 non si è avvalso della facoltà di 
+maggiorare l’aliquota IMU fino ad un massimo dello 0,8 per mille consentito dall’articolo 1, comma 677, 
+della legge n. 147/2013; 
+RILEVATO che l’art. 1, c. 755, L. 27 dicembre 2019, n. 160 dispone: 
+“755. A decorrere dall’anno 2020, limitatamente agli immobili non esentati ai sensi dei commi da 10 a 26 dell’articolo 1 
+della legge 28 dicembre 2015, n. 208, i comuni, con espressa deliberazione del consiglio comunale, da adottare ai sensi del 
+comma 779, pubblicata nel sito internet del Dipartimento delle finanze del Ministero dell’economia e delle finanze ai sensi 
+del comma 767, possono aumentare ulteriormente l’aliquota massima dell’1,06 per cento di cui al comma 754 sino 
+all’1,14 per cento, in sostituzione della maggiorazione del tributo per i servizi indivisibili (TASI) di cui al comma 677 
+dell’articolo 1 della legge 27 dicembre 2013, n. 147, nella stessa misura applicata per l’anno 2015 e confermata fino 
+all’anno 2019 alle condizioni di cui al comma 28 dell’articolo 1 della legge n. 208 del 2015. I comuni negli anni 
+successivi possono solo ridurre la maggiorazione di cui al presente comma, restando esclusa ogni possibilità di variazione in 
+aumento.” 
+VISTO il Regolamento per l’applicazione dell’imposta municipale propria, approvato con deliberazione 
+di Consiglio comunale n. 11 in data26.05.20, esecutiva ai sensi di legge;,  
+RICORDATO che ai sensi dell’articolo 9 comma f) del Regolamento IMU è stata assimilata ad 
+abitazione principale l’unità immobiliare posseduta a titolo di proprietà o di usufrutto da anziani o 
+disabili che acquistano la residenza in istituti di ricovero o sanitari a seguito di ricovero permanente, a 
+condizione che la stessa non risulti locata; 
+RICHIAMATO l’art. 13, cc. 15-15-quater, D.L. 6 dicembre 2011, n. 201: 
+15. A decorrere dall'anno di imposta 2020, tutte le delibere regolamentari e tariffarie relative alle 
+entrate tributarie dei comuni sono inviate al Ministero dell'economia e delle finanze - Dipartimento delle 
+finanze, esclusivamente per via telematica, mediante inserimento del testo delle stesse nell'apposita 
+sezione del portale del federalismo fiscale, per la pubblicazione nel sito informatico di cui all'articolo 1, 
+comma 3, del decreto legislativo 28 settembre 1998, n. 360. Per le delibere regolamentari e tariffarie 
+relative alle entrate tributarie delle province e delle città metropolitane, la disposizione del primo periodo 
+si applica a decorrere dall'anno di imposta 2021.  
+15-bis. Con decreto del Ministro dell'economia e delle finanze, di concerto con il Ministro dell'interno, 
+sentita l'Agenzia per l'Italia digitale, da adottare entro novanta giorni dalla data di entrata in vigore 
+della presente disposizione, previa intesa in sede di Conferenza Stato-città ed autonomie locali, sono 
+stabilite le specifiche tecniche del formato elettronico da utilizzare per l'invio telematico di cui al comma 
+15, in modo tale da consentire il prelievo automatizzato delle informazioni utili per l'esecuzione degli 
+adempimenti relativi al pagamento dei tributi, e sono fissate le modalità di attuazione, anche graduale, 
+dell'obbligo di effettuare il predetto invio nel rispetto delle specifiche tecniche medesime.  
+15-ter. A decorrere dall'anno di imposta 2020, le delibere e i regolamenti concernenti i tributi comunali 
+diversi dall'imposta di soggiorno, dall'addizionale comunale all'imposta sul reddito delle persone fisiche 
+ 
+ 6 
+(IRPEF), dall'imposta municipale propria (IMU) e dal tributo per i servizi indivisibili (TASI) 
+acquistano efficacia dalla data della pubblicazione effettuata ai sensi del comma 15, a condizione che 
+detta pubblicazione avvenga entro il 28 ottobre dell'anno a cui la delibera o il regolamento si riferisce; a 
+tal fine, il comune è tenuto a effettuare l'invio telematico di cui al comma 15 entro il termine perentorio 
+del 14 ottobre dello stesso anno. I versamenti dei tributi diversi dall'imposta di soggiorno, 
+dall'addizionale comunale all'IRPEF, dall'IMU e dalla TASI la cui scadenza è fissata dal comune 
+prima del 1° dicembre di ciascun anno devono essere effettuati sulla base degli atti applicabili per l'anno 
+precedente. I versamenti dei medesimi tributi la cui scadenza è fissata dal comune in data successiva al 
+1° dicembre di ciascun anno devono essere effettuati sulla base degli atti pubblicati entro il 28 ottobre, a 
+saldo dell'im
