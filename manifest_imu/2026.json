@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2026_R": "c67e1c63a07f7ae7813852ddb9a3c44bfd949e0168bba1431185c244078901cb",
-    "2026_D": "0e6ef47fd8b65976858930feb70fcd9c070ceb364649f8d143b3c5c39183f797"
+    "2026_R": "e4d384f7dd709f38acd9e3adc779ad190248b88e328e6b7f24cd2cf2438a2e4d",
+    "2026_D": "78ade779c1fa5a942ff95d84282bbffc2f93222a6dbc5e8e2fc5864416ae3457"
   },
   "regolamenti_links": {
     "B842_2026_199063_CIMUNIC-01aq26b842d.pdf": {
@@ -3947,6 +3947,51 @@
       "nome_file_principale": "201263_CIMUNIC-07lt26d662d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d76814&nome=201263_CIMUNIC-07lt26d662d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d76bd2&nome=201263_CIMUNIC-07lt26d662dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "F808_2026_200285_CIMUNIC-14ca26f808d.pdf": {
+      "codice_catastale": "F808",
+      "comune": "MURAVERA",
+      "provincia": "CA",
+      "regione": "Sardegna",
+      "anno": "2026",
+      "numero_atto": "12",
+      "data_atto": "30/03/2026",
+      "data_pubblicazione": "14/10/2026",
+      "nome_file_principale": "200285_CIMUNIC-14ca26f808d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080ce9e6e&nome=200285_CIMUNIC-14ca26f808d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080ce9e4e&nome=200285_CIMUNIC-14ca26f808dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "I707_2026_197903_CIMUNIC-14nu26i707d.pdf": {
+      "codice_catastale": "I707",
+      "comune": "SEULO",
+      "provincia": "NU",
+      "regione": "Sardegna",
+      "anno": "2026",
+      "numero_atto": "2",
+      "data_atto": "27/02/2026",
+      "data_pubblicazione": "28/04/2026",
+      "nome_file_principale": "197903_CIMUNIC-14nu26i707d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080b61130&nome=197903_CIMUNIC-14nu26i707d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080b6112a&nome=197903_CIMUNIC-14nu26i707dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "G382_2026_200168_CIMUNIC-14vs26g382d.pdf": {
+      "codice_catastale": "G382",
+      "comune": "PAULI ARBAREI",
+      "provincia": "VS",
+      "regione": "Sardegna",
+      "anno": "2026",
+      "numero_atto": "6",
+      "data_atto": "06/07/2026",
+      "data_pubblicazione": "12/10/2026",
+      "nome_file_principale": "200168_CIMUNIC-14vs26g382d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080cdef07&nome=200168_CIMUNIC-14vs26g382d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080cdf321&nome=200168_CIMUNIC-14vs26g382dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
