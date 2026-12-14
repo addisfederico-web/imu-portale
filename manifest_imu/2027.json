@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2027_R": "26da701942d292337c18d1e414bcdc8b5e5d46d6e90ddcdab84254f32e46b3de",
-    "2027_D": "cbdb895a3c73410b7ee42b0a160cc892745d8259bf1caf0bbdd2ea3aa14f74a9"
+    "2027_R": "cd2db551b9364c3a80f12e6529928e7ffb0f04e840dadd03b8636863fafba78a",
+    "2027_D": "4592f30858e321744a1c21f446bbe893e70b3aba004d2ed268355b03811955a6"
   },
   "regolamenti_links": {
     "D086_2027_200844_CIMUNIC-03cs27d086d.pdf": {
@@ -183,6 +183,66 @@
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d59659&nome=201123_CIMUNIC-05mo27d486d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d592c9&nome=201123_CIMUNIC-05mo27d486dAM.pdf",
       "ha_variante_am": "si",
+      "note": ""
+    },
+    "C952_2027_201283_CIMUNIC-09mb27c952d.pdf": {
+      "codice_catastale": "C952",
+      "comune": "CONCOREZZO",
+      "provincia": "MB",
+      "regione": "Lombardia",
+      "anno": "2027",
+      "numero_atto": "58",
+      "data_atto": "23/11/2026",
+      "data_pubblicazione": "14/12/2026",
+      "nome_file_principale": "201283_CIMUNIC-09mb27c952d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d789d3&nome=201283_CIMUNIC-09mb27c952d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d789dc&nome=201283_CIMUNIC-09mb27c952dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "C162_2027_201363_CIMUNIC-12al27c162d.pdf": {
+      "codice_catastale": "C162",
+      "comune": "CASTELLETTO MONFERRATO",
+      "provincia": "AL",
+      "regione": "Piemonte",
+      "anno": "2027",
+      "numero_atto": "17",
+      "data_atto": "29/10/2026",
+      "data_pubblicazione": "14/12/2026",
+      "nome_file_principale": "201363_CIMUNIC-12al27c162d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d7d09f&nome=201363_CIMUNIC-12al27c162d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d7d2d6&nome=201363_CIMUNIC-12al27c162dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "I911_2027_201403_CIMUNIC-12al27i911d.pdf": {
+      "codice_catastale": "I911",
+      "comune": "SPINETO SCRIVIA",
+      "provincia": "AL",
+      "regione": "Piemonte",
+      "anno": "2027",
+      "numero_atto": "11",
+      "data_atto": "12/12/2026",
+      "data_pubblicazione": "14/12/2026",
+      "nome_file_principale": "201403_CIMUNIC-12al27i911d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d7f756&nome=201403_CIMUNIC-12al27i911d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d7fa7b&nome=201403_CIMUNIC-12al27i911dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "I337_2027_201364_CIMUNIC-12vc27i337dAM.pdf": {
+      "codice_catastale": "I337",
+      "comune": "SANTHIA'",
+      "provincia": "VC",
+      "regione": "Piemonte",
+      "anno": "2027",
+      "numero_atto": "39",
+      "data_atto": "09/12/2026",
+      "data_pubblicazione": "14/12/2026",
+      "nome_file_principale": "201364_CIMUNIC-12vc27i337dAM.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d7d67a&nome=201364_CIMUNIC-12vc27i337dAM.pdf",
+      "url_variante_am": "",
+      "ha_variante_am": "no",
       "note": ""
     }
   }
