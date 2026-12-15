@@ -1,8 +1,8 @@
 {
   "files": {},
   "csv_hashes": {
-    "2027_R": "cd2db551b9364c3a80f12e6529928e7ffb0f04e840dadd03b8636863fafba78a",
-    "2027_D": "52da823b01bc4f8435f4624e5a81d53c19e3fdbad20ac3cd0d5d6ca3d7305282"
+    "2027_R": "f16ddf9b8652704aa6b6ce9db072b20b760f91e82101bb66352434ff86ef8241",
+    "2027_D": "cadd1565093deecdcc39ceae15cd0eafde6b8046ffe7d6759b2f2e251f948fd3"
   },
   "regolamenti_links": {
     "D086_2027_200844_CIMUNIC-03cs27d086d.pdf": {
@@ -243,6 +243,51 @@
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d7d67a&nome=201364_CIMUNIC-12vc27i337dAM.pdf",
       "url_variante_am": "",
       "ha_variante_am": "no",
+      "note": ""
+    },
+    "M053_2027_201483_CIMUNIC-09mi27m053d.pdf": {
+      "codice_catastale": "M053",
+      "comune": "VIMODRONE",
+      "provincia": "MI",
+      "regione": "Lombardia",
+      "anno": "2027",
+      "numero_atto": "48",
+      "data_atto": "30/11/2026",
+      "data_pubblicazione": "15/12/2026",
+      "nome_file_principale": "201483_CIMUNIC-09mi27m053d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d836a5&nome=201483_CIMUNIC-09mi27m053d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d836db&nome=201483_CIMUNIC-09mi27m053dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "A182_2027_201264_CIMUNIC-12al27a182d.pdf": {
+      "codice_catastale": "A182",
+      "comune": "ALESSANDRIA",
+      "provincia": "AL",
+      "regione": "Piemonte",
+      "anno": "2027",
+      "numero_atto": "169",
+      "data_atto": "24/11/2026",
+      "data_pubblicazione": "15/12/2026",
+      "nome_file_principale": "201264_CIMUNIC-12al27a182d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d76ce6&nome=201264_CIMUNIC-12al27a182d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d76da9&nome=201264_CIMUNIC-12al27a182dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "C714_2027_201024_CIMUNIC-20ve27c714d.pdf": {
+      "codice_catastale": "C714",
+      "comune": "CINTO CAOMAGGIORE",
+      "provincia": "VE",
+      "regione": "Veneto",
+      "anno": "2027",
+      "numero_atto": "26",
+      "data_atto": "10/11/2026",
+      "data_pubblicazione": "15/12/2026",
+      "nome_file_principale": "201024_CIMUNIC-20ve27c714d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d4f3fe&nome=201024_CIMUNIC-20ve27c714d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080d4f3ed&nome=201024_CIMUNIC-20ve27c714dAM.pdf",
+      "ha_variante_am": "si",
       "note": ""
     }
   }
