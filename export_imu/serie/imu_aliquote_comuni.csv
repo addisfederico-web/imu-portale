@@ -94549,15 +94549,15 @@ C507;CERRETO GRUE;AL;2025;abitazione_principale_lusso;0.5;2025;delibera
 C507;CERRETO GRUE;AL;2025;gruppo_d_stato;0.88;2025;delibera
 C507;CERRETO GRUE;AL;2025;aree_fabbricabili;0.88;2025;delibera
 C507;CERRETO GRUE;AL;2025;terreni_agricoli;0.0;2024;anno_precedente
-C507;CERRETO GRUE;AL;2026;altri_fabbricati;0.88;2025;anno_precedente
-C507;CERRETO GRUE;AL;2026;abitazione_principale_lusso;0.5;2025;anno_precedente
-C507;CERRETO GRUE;AL;2026;gruppo_d_stato;0.88;2025;anno_precedente
-C507;CERRETO GRUE;AL;2026;aree_fabbricabili;0.88;2025;anno_precedente
+C507;CERRETO GRUE;AL;2026;altri_fabbricati;0.88;2026;delibera
+C507;CERRETO GRUE;AL;2026;abitazione_principale_lusso;0.5;2026;delibera
+C507;CERRETO GRUE;AL;2026;gruppo_d_stato;0.88;2026;delibera
+C507;CERRETO GRUE;AL;2026;aree_fabbricabili;0.88;2026;delibera
 C507;CERRETO GRUE;AL;2026;terreni_agricoli;0.0;2024;anno_precedente
-C507;CERRETO GRUE;AL;2027;altri_fabbricati;0.88;2025;anno_precedente
-C507;CERRETO GRUE;AL;2027;abitazione_principale_lusso;0.5;2025;anno_precedente
-C507;CERRETO GRUE;AL;2027;gruppo_d_stato;0.88;2025;anno_precedente
-C507;CERRETO GRUE;AL;2027;aree_fabbricabili;0.88;2025;anno_precedente
+C507;CERRETO GRUE;AL;2027;altri_fabbricati;0.88;2026;anno_precedente
+C507;CERRETO GRUE;AL;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
+C507;CERRETO GRUE;AL;2027;gruppo_d_stato;0.88;2026;anno_precedente
+C507;CERRETO GRUE;AL;2027;aree_fabbricabili;0.88;2026;anno_precedente
 C507;CERRETO GRUE;AL;2027;terreni_agricoli;0.0;2024;anno_precedente
 C508;CERETTO LOMELLINA;PV;2014;abitazione_principale_lusso;0.4;2014;delibera
 C508;CERETTO LOMELLINA;PV;2014;gruppo_d_stato;0.86;2014;delibera
@@ -359630,11 +359630,11 @@ L664;VANZAGHELLO;MI;2026;abitazione_principale_lusso;0.5;2026;delibera
 L664;VANZAGHELLO;MI;2026;gruppo_d_stato;1.14;2026;delibera
 L664;VANZAGHELLO;MI;2026;aree_fabbricabili;1.06;2026;delibera
 L664;VANZAGHELLO;MI;2026;terreni_agricoli;1.06;2026;delibera
-L664;VANZAGHELLO;MI;2027;altri_fabbricati;1.14;2026;anno_precedente
-L664;VANZAGHELLO;MI;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
-L664;VANZAGHELLO;MI;2027;gruppo_d_stato;1.14;2026;anno_precedente
-L664;VANZAGHELLO;MI;2027;aree_fabbricabili;1.06;2026;anno_precedente
-L664;VANZAGHELLO;MI;2027;terreni_agricoli;1.06;2026;anno_precedente
+L664;VANZAGHELLO;MI;2027;altri_fabbricati;1.14;2027;delibera
+L664;VANZAGHELLO;MI;2027;abitazione_principale_lusso;0.5;2027;delibera
+L664;VANZAGHELLO;MI;2027;gruppo_d_stato;1.14;2027;delibera
+L664;VANZAGHELLO;MI;2027;aree_fabbricabili;1.06;2027;delibera
+L664;VANZAGHELLO;MI;2027;terreni_agricoli;1.06;2027;delibera
 L665;VANZAGO;MI;2014;altri_fabbricati;0.29;2014;delibera
 L665;VANZAGO;MI;2014;abitazione_principale_lusso;0.6;2014;delibera
 L665;VANZAGO;MI;2014;aree_fabbricabili;1.06;2014;delibera
