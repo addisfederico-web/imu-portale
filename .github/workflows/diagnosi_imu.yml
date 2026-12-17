@@ -9,7 +9,11 @@ on:
     inputs:
       campione:
         description: "Delibere per anno"
-        default: "8"
+        default: "15"
+      solo_non_lette:
+        description: "Solo delibere senza aliquote lette"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -19,7 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
-      CAMPIONE_PER_ANNO: ${{ github.event.inputs.campione || '8' }}
+      CAMPIONE_PER_ANNO: ${{ github.event.inputs.campione || '15' }}
+      SOLO_NON_LETTE: ${{ github.event.inputs.solo_non_lette == 'false' && '0' || '1' }}
       OMP_THREAD_LIMIT: "1"
     steps:
       - uses: actions/checkout@v7
