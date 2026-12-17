@@ -1,0 +1,350 @@
+# SCALDASOLE (PV) 2020 - metodo testo_libero_pypdf
+# aliquote lette oggi:
+
+# ===== testo =====
+Documento prodotto con sistema automatizzato del Comune di Scaldasole.  Responsabile Procedimento: SEGRETARIO COMUNALE  (D.Lgs. n. 
+39/93 art.3). La presente copia è destinata unicamente alla pubblicazione sull'albo pretorio on-line 
+ 
+ 
+COMUNE DI SCALDASOLE 
+Provincia di Pavia  
+Via XI Febbraio, 7 
+Tel. 0382.997454 – Fax 0382.996396 
+Cod. Fisc. 00482750189  
+ 
+N. 15  Reg. Delib.   C O P I A  A L B O  
+del 21/05/2020   
+ 
+VERBALE DI DELIBERAZIONE 
+DEL CONSIGLIO COMUNALE 
+ 
+ 
+OGGETTO :  APPROVAZIONE REGOLAMENTO PER L'APPLICAZIONE 
+DELL'IMPOSTA MUNICIPALE PROPRIA.           
+ 
+  
+L’anno duemilaventi  addì ventuno  del mese di maggio  alle ore ventuno  e minuti zero  nella sala 
+delle adunanze del Palazzo Comunale, si è riunito il CONSIGLIO COMUNALE regolarmente convocato, 
+previa consegna degli inviti personali, avvenuta nei modi e termini di legge, osservate tutte le formalità 
+prescritte dal D.L.gs. n. 267/2000, dallo Statuto Comunale vigente e dal Regolamento sul funzionamento 
+del Consiglio Comunale consiliari, convocato dal Sindaco con avvisi scritti recapitati a norma di legge, si 
+è riunito, in adunanza ORDINARIA di PRIMA CONVOCAZIONE ed in seduta PUBBLICA. 
+Presiede il Sindaco. 
+All’appello su numero dieci componenti risultano i seguenti presenti e assenti: 
+ 
+ 
+Cognome e Nome 
+ 
+Carica 
+ 
+ 
+Presente 
+R@  
+ 
+BONANDIN Alberto 
+ 
+ 
+ 
+Sindaco 
+ 
+ 
+Sì 
+ 
+PITTALUGA Roberto 
+ 
+ 
+ 
+Consigliere 
+ 
+ 
+Sì 
+ 
+ERA Stefania 
+ 
+ 
+ 
+Consigliere 
+ 
+ 
+Sì 
+ 
+RABESCHI Luigi 
+ 
+ 
+ 
+Vice Sindaco 
+ 
+ 
+Sì 
+ 
+TASSI Guglielmina 
+ 
+ 
+ 
+Consigliere 
+ 
+ 
+Sì 
+ 
+ESPOSITO Salvatore 
+ 
+ 
+ 
+Consigliere 
+ 
+ 
+Giust. 
+ 
+BONANDIN Ilaria 
+ 
+ 
+ 
+Consigliere 
+ 
+ 
+Sì 
+ 
+STRADA Antonio 
+ 
+ 
+ 
+Consigliere 
+ 
+ 
+Sì 
+ 
+MARANGONI Paolo 
+ 
+ 
+ 
+Consigliere 
+ 
+ 
+Sì 
+ 
+BENI Mattia 
+ 
+ 
+ 
+Consigliere 
+ 
+ 
+Sì 
+ 
+Totale  PRESENTI         9 
+ 
+Totale  ASSENTI           1 
+ 
+Partecipa alla seduta il Segretario Comunale Dott.ssa Maranta COLACICCO con funzioni 
+consultive, referenti, di assistenza e di verbalizzazione. 
+ 
+Il Signor BONANDIN Alberto, nella sua qualità di Sindaco, assume la presidenza del 
+Consiglio Comunale, dopo aver constatato la validità dell’adunanza, dichiara aperta la seduta e invita 
+gli intervenuti, in seduta PUBBLICA, a discutere ed a deliberare sulla proposta di cui all’argomento 
+in oggetto. 
+ 
+
+ 
+Documento prodotto con sistema automatizzato del Comune di Scaldasole.  Responsabile Procedimento: SEGRETARIO COMUNALE  (D.Lgs. n. 
+39/93 art.3). La presente copia è destinata unicamente alla pubblicazione sull'albo pretorio on-line 
+ 
+ 
+OGGETTO :  APPROVAZIONE REGOLAMENTO PER L'APPLICAZIONE DELL'IMPOSTA 
+MUNICIPALE PROPRIA.           
+ 
+IL CONSIGLIO COMUNALE 
+ 
+Dato atto che sulla proposta di deliberazione di cui all’oggetto sono stati richiesti ed espressi dai   
+responsabili dei servizi interessati, ai sensi dell’art. 49 – comma 1, e ai sensi dell'art. 147 bis., comma 1, 
+del D.Lgs 18 agosto 2000, n. 267 e successive modificazioni e/ o integrazioni, i seguenti pareri inseriti 
+nella relativa deliberazione: 
+• Parere in ordine alla regolarità tecnica: PARERE FAVOREVOLE, da parte del responsabile del 
+servizio Ammnistrazione generale-economico finanziario;  
+• Parere in ordine alla regolarità contabile : PARERE FAVOREVOLE, da parte del responsabile del 
+Servizio Ammnistrazione generale-economico finanziario ;  
+Atteso l'adempimento di cui all'art. 147 bis- comma 2-  del D.Lgs 18 agosto 2000, n. 267 e successive 
+modificazioni e/ o integrazioni. 
+Il Sindaco introduce il punto ed invita il Segretario Comunale ad offrire precisazioni tecniche; 
+Richiamata  la deliberazione del Consiglio Comunale n. 10 del 10.01.2017 di approvazione dei 
+regolamenti di disciplina dell’Imposta unica comunale (IUC), istituita dall’art. 1, comma 639 L. 27 
+dicembre 2013 n. 147 (Disposizioni per la formazione del bilancio annuale e pluriennale dello Stato – 
+Legge di stabilità 2014) e composta da tre distinte entrate: l’imposta municipale propria (Imu), il tributo 
+per i servizi indivisibili (Tasi) e la tassa sui rifiuti (Tari), 
+Vista  la Legge 160/2019, in particolare il comma 738 dell’articolo unico, con cui vengono abolite la IUC 
+ad esclusione della componente TARI e viene istituita la nuova IMU, fondamentalmente data 
+dall’unificazione della TASI e della vecchia IMU; 
+Tenuto conto  che i Comuni, con deliberazione del Consiglio Comunale, adottata ai sensi dell’articolo 52 
+del decreto legislativo 15 dicembre 1997, n. 446, provvedono a: disciplinare con regolamento le proprie 
+entrate, anche tributarie, salvo per quanto attiene alla individuazione e definizione delle fattispecie 
+imponibili, dei soggetti passivi e della aliquota massima dei singoli tributi, nel rispetto delle esigenze di 
+semplificazione degli adempimenti dei contribuenti; 
+Visto  l’art. 27, comma 8°, della L. n. 448/2001 il quale dispone che: “Il comma 16 dell’art. 53 della legge 
+23 dicembre 2000, n. 388, è sostituito dal seguente: 16. Il termine per deliberare le aliquote e le tariffe dei 
+tributi locali, compresa l’aliquota dell’addizionale comunale all’IRPEF di cui all’articolo 1, comma 3, del 
+decreto legislativo 28 settembre 1998, n. 360, recante istituzione di una addizionale comunale all’IRPEF, 
+e successive modificazioni, e le tariffe dei servizi pubblici locali, nonché per approvare i regolamenti 
+relativi alle entrate degli enti locali, è stabilito entro la data fissata da norme statali per la deliberazione 
+del bilancio di previsione, attualmente al 31 luglio 2014, i regolamenti sulle entrate, anche se approvati 
+successivamente all’inizio dell’esercizio purché entro il termine di cui sopra, hanno effetto dal 1° gennaio 
+dell’anno di riferimento”. 
+Visto  l’art. 107 del Decreto Legge n. 18/2020, cosiddetto «Cura Italia», contenenti una serie di misure a 
+sostegno dell'emergenza da Covid-19, in vigore dal 17 marzo che ha disposto per gli enti locali il rinvio 
+dal 30 aprile al 31 maggio dei bilanci di previsione e dei rendiconti 2019; 
+Visto l’art. 1 comma 779 della Legge 160/2019 che dispone che  in deroga all’articolo 1, comma 169, 
+della legge 27 dicembre 2006, n. 296, all’articolo 53, comma 16, della legge 23 dicembre 2000, n. 388, e 
+all’articolo 172, comma 1, lettera c, del testo unico delle leggi sull’ordinamento degli enti locali, di cui al 
+decreto legislativo 18 agosto 2000, n. 267 i comuni possono approvare le delibere concernenti le aliquote 
+e il regolamento dell’imposta oltre il termine di approvazione del bilancio di previsione per gli anni 2020-
+2022 e comunque non oltre il 30 giugno 2020;  
+Considerato  che, a norma dell’art. 13, comma 15, del D.L. 201/2011, così come sostituito dall’ art. 15- 
+bis, comma 1, lett. a), D.L. 30 aprile 2019, n. 34, convertito, con modificazioni, dalla L. 28 giugno 2019, 
+n. 58, a decorrere dall’anno di imposta 2020, tutte le delibere regolamentari e tariffarie relative alle 
+entrate tributarie dei Comuni sono inviate al Ministero dell'Economia e delle Finanze - Dipartimento delle 
+finanze, esclusivamente per via telematica, mediante inserimento del testo delle stesse nell'apposita 
+ 
+Documento prodotto con sistema automatizzato del Comune di Scaldasole.  Responsabile Procedimento: SEGRETARIO COMUNALE  (D.Lgs. n. 
+39/93 art.3). La presente copia è destinata unicamente alla pubblicazione sull'albo pretorio on-line 
+ 
+sezione del portale del federalismo fiscale, per la pubblicazione nel sito informatico di cui all'articolo 1, 
+comma 3, del decreto legislativo 28 settembre 1998, n. 360;; 
+ 
+Atteso  che, ai sensi del dell’art. 1 comma 767 della legge n. 160 del 27 dicembre 2019, le aliquote e i 
+regolamenti hanno efficacia per l’anno di riferimento purché siano pubblicate sul sito internet del 
+Dipartimento delle finanze del Ministero dell’economia e delle finanze, entro il 28 ottobre dello stesso 
+anno; 
+Vista  la bozza di Regolamento come redatta dal competente Ufficio composto da n. 25 articoli; 
+Atteso  che il Sindaco Presidente pone in votazione la proposta depositata agli atti del Consiglio 
+Comunale che viene riportata nel relativo testo dell’atto deliberativo ed in riferimento all’argomento in 
+oggetto; 
+Atteso  che si passa a votazione;  
+Componenti il Consiglio comunale presenti n. 9; 
+Con votazione  resa in forma palese, con voti espressi per alzata di mano di cui: 
+N. 9 voti favorevoli, ai sensi del vigente Regolamento sul Funzionamento del Consiglio Comunale, 
+   
+D E L I B E R A 
+ 
+1. di richiamare  le premesse quale parte integrante e sostanziale della presente;  
+2. Di approvare  il regolamento per l’applicazione dell’Imposta Municipale Propria (I.M.U.), allegato e 
+parte integrante e sostanziale del presente provvedimento, composto da n. 25 articoli; 
+3. Di dare atto  che il Regolamento, ha effetto dal 1° gennaio 2020; 
+4. Di stabilire  che il regolamento dovrà essere trasmesso al Ministero dell’Economia e delle Finanze – 
+Portale del Federalismo Fiscale, ai sensi di quanto disposto dell’art. 1 comma 767 della legge n. 160 del 
+27 dicembre 2019; 
+5. Di incaricare  il Responsabile del Servizio Amministrazione Generale Economico Finanziario del 
+compimento degli atti successivi conseguenti e necessari per dare attuazione alla presente, ivi compresa la 
+pubblicazione del regolamento sul sito istituzionale dell’Ente, nella Sezione Amministrazione 
+Trasparente; 
+SUCCESSIVAMENTE 
+Attesa l’urgenza; 
+Ritenuta la necessità di dare immediata attuazione al presente provvedimento; 
+Visto l’art. 134 – comma 4 – del D.Lgs. 18 agosto 2000, n. 267; 
+Con votazione separata  resa in forma palese, con voti espressi per alzata di mano di cui: 
+N. 9 voti favorevoli, ai sensi del vigente Regolamento sul Funzionamento del Consiglio Comunale  
+ D E L I B E R A 
+-DI DICHIARARE la presente deliberazione immediatamente eseguibile. 
+ 
+Documento prodotto con sistema automatizzato del Comune di Scaldasole.  Responsabile Procedimento: SEGRETARIO COMUNALE  (D.Lgs. n. 
+39/93 art.3). La presente copia è destinata unicamente alla pubblicazione sull'albo pretorio on-line 
+ 
+ 
+ 
+COMUNE DI SCALDASOLE  
+Provincia di Pavia 
+Via XI Febbraio, 7 
+Tel. 0382.997454 – Fax 0382.996396 
+Cod. Fisc. 00482750189 
+ 
+PROPOSTA DI DELIBERAZIONE SOTTOPOSTA AL  
+CONSIGLIO COMUNALE   
+ 
+OGGETTO: APPROVAZIONE REGOLAMENTO PER L'APPLICAZIONE DELL'IMPOSTA 
+MUNICIPALE PROPRIA 
+ 
+ 
+Parere di regolarità tecnica:  
+Si esprime parere FAVOREVOLE in ordine alla regolarità tecnica della proposta in oggetto, ai sensi 
+dell’art. 49, comma 1 , e ai sensi dell'art. 147 bis., comma 1 del D.Lgs 18 agosto 2000, n. 267 e 
+successive modificazioni e/ o integrazioni.  
+Scaldasole lì   08.05.2020                                 Il responsabile del servizio Amministrazione generale- 
+                                                                                      economico finanziario 
+                                                                                           F.to  Gatti rag. Debora  
+ 
+ 
+Parere di regolarità contabile:  
+Si esprime parere FAVOREVOLE in ordine alla regolarità contabile della proposta in oggetto, ai sensi 
+dell’art. 49, comma 1, e ai sensi dell'art. 147 bis., comma 1 del D.Lgs 18 agosto 2000, n. 267 e successive 
+modificazioni e/ o integrazioni. 
+Scaldasole lì 08.05.2020                           Il responsabile del servizio Amministrazione generale- 
+                                                                                      economico finanziario 
+                                                                                           F.to  Gatti rag. Debora  
+ 
+Controllo di regolarità amministrativa contabile  
+Si assicura l'adempimento di cui all'art. 147 bis- comma 2 del D.Lgs 18 agosto 2000, n. 267 e successive 
+modificazioni e/ o integrazioni. 
+Scaldasole, lì 08.05.2020                                                          Il Segretario Comunale 
+                                                                                            F.to   Dott.ssa Maranta Colacicco 
+ 
+Documento prodotto con sistema automatizzato del Comune di Scaldasole.  Responsabile Procedimento: SEGRETARIO COMUNALE  (D.Lgs. n. 
+39/93 art.3). La presente copia è destinata unicamente alla pubblicazione sull'albo pretorio on-line 
+ 
+ 
+ 
+ 
+Documento prodotto con sistema automatizzato del Comune di Scaldasole.  Responsabile Procedimento: SEGRETARIO COMUNALE  (D.Lgs. n. 
+39/93 art.3). La presente copia è destinata unicamente alla pubblicazione sull'albo pretorio on-line 
+ 
+Fatto, letto e firmato. 
+IL PRESIDENTE 
+f.to BONANDIN Alberto 
+ 
+ 
+ 
+IL SEGRETARIO COMUNALE 
+f.to Dott.ssa Maranta COLACICCO 
+ 
+ 
+ 
+ 
+ 
+CERTIFICATO  DI  PUBBLICAZIONE 
+ 
+     Il sottoscritto Segretario Comunale certifica che la presente deliberazione in data odierna viene 
+pubblicata in copia mediante affissione all'Albo Pretorio Comunale, pubblicazione online, ove resterà 
+per 15 giorni consecutivi. 
+ 
+Scaldasole, lì 05/06/2020 
+ 
+ IL SEGRETARIO COMUNALE 
+f.to Dott.ssa Maranta COLACICCO  
+ 
+ 
+ 
+ 
+ 
+Copia conforme all’originale, in carta libera per uso amministrativo. 
+ 
+Scaldasole, lì _________________  
+    
+ 
+ IL SEGRETARIO COMUNALE 
+(Dott.ssa Maranta COLACICCO ) 
+ 
+ 
+__________________________________  
+ 
+ 
+________________________________________________________________________  
+ 
+CERTIFICATO DI ESECUTIVITA'  
+ 
+DIVENUTA ESECUTIVA IN DATA 15/06/2020 
+ 
+□  Perché dichiarata immediatamente eseguibile (art. 134, 4° comma, D.Lgs. 18 agosto 2000, n. 267)  
+ 
+□  Per la scadenza dei 10 giorni della pubblicazione (art.134, 3° comma, D.Lgs. 18 agosto 2000, n.267) 
+ 
+Scaldasole, lì 05/06/2020 
+ 
+ 
+                                                                                              IL SEGRETARIO COMUNALE  
+f.to Dott.ssa Maranta COLACICCO
