@@ -195,14 +195,14 @@ def atti_gia_estratti() -> set[tuple[str, str]]:
     nei CSV (così un PDF scaricato ma non elaborato, ad esempio per un run interrotto, viene ripreso)
     o finché è stata letta con una versione precedente del lettore.
     """
-    from estrai_aliquote_imu import METODI_ATTUALI
+    from estrai_aliquote_imu import lettura_attuale
 
     visti: set[tuple[str, str]] = set()
     for path in glob.glob(os.path.join(EXPORT_DIR, "*", "riepilogo_imu_comuni_*.csv")):
         with open(path, "r", encoding="utf-8") as f:
             for row in csv.DictReader(f, delimiter=";"):
                 # lette con un lettore precedente: si riscaricano per rileggerle
-                if row.get("anno") and row.get("file_pdf") and row.get("metodo") in METODI_ATTUALI:
+                if row.get("anno") and row.get("file_pdf") and lettura_attuale(row):
                     visti.add((row["anno"], row["file_pdf"]))
     return visti
 

@@ -32,11 +32,26 @@ DOWNLOAD_LIB_URL = (
 # viene da una versione precedente dell'estrazione e il PDF, se presente su disco, viene rielaborato.
 METODI_ATTUALI = {
     "tabella_prospetto",
+    "testo_libero_v3_pypdf",
+    "testo_libero_v3_pdfplumber",
+    "testo_libero_v3_ocr",
+    "nessun_testo",
+}
+# Lettore v3 (dicembre 2026): "aliquota pari al ...", ILIA del Friuli Venezia Giulia, testo con il font spostato,
+# esclusione degli intervalli e delle aliquote di legge citate. Le delibere lette con la v2 che hanno già
+# aliquote restano valide; si rileggono solo quelle senza aliquote.
+METODI_VALIDI_SE_OK = {
     "testo_libero_v2_pypdf",
     "testo_libero_v2_pdfplumber",
     "testo_libero_v2_ocr",
-    "nessun_testo",
 }
+
+
+def lettura_attuale(riga_riepilogo: Dict[str, Any]) -> bool:
+    """True se la delibera non va riletta con il lettore attuale."""
+    metodo = riga_riepilogo.get("metodo")
+    return metodo in METODI_ATTUALI or (
+        metodo in METODI_VALIDI_SE_OK and riga_riepilogo.get("stato_estrazione") == "ok")
 
 COLS_CAT = [
     "codice_catastale",
@@ -473,7 +488,7 @@ def _elabora_singolo_pdf(
             }
             return anno, riep_row, []
         # versione del lettore nel metodo: le delibere lette con un lettore precedente vengono rilette
-        metodo_testo = metodo_testo.replace("testo_libero_", "testo_libero_v2_")
+        metodo_testo = metodo_testo.replace("testo_libero_", "testo_libero_v3_")
         estratte = testo_imu.aliquote_da_testo(testo)
 
     stato = "ok" if estratte else "nessuna_aliquota_riconosciuta"
@@ -586,7 +601,7 @@ def main():
         meta = manifest_files.get(file_id, {})
         anno_eff = str(meta.get("anno") or anno)
         esistente = risultati.get((anno_eff, pulisci_testo_csv(nome_file)))
-        if esistente is None or esistente[0].get("metodo") not in METODI_ATTUALI:
+        if esistente is None or not lettura_attuale(esistente[0]):
             da_elaborare.append((pdf_path, meta, anno_env))
 
     print(

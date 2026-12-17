@@ -71,10 +71,15 @@ jobs:
           DA_RILEGGERE=$(python3 - <<'PY'
           import csv, glob, re
           s = open("estrai_aliquote_imu.py", encoding="utf-8").read()
-          attuali = set(re.findall(r'"([a-z0-9_]+)"', s[s.index("METODI_ATTUALI"):s.index("}", s.index("METODI_ATTUALI"))]))
+          def insieme(nome):
+              i = s.index(nome + " = {")
+              return set(re.findall(r'"([a-z0-9_]+)"', s[i:s.index("}", i)]))
+          attuali, validi_se_ok = insieme("METODI_ATTUALI"), insieme("METODI_VALIDI_SE_OK")
           for p in sorted(glob.glob("export_imu/*/riepilogo_imu_comuni_*.csv")):
               with open(p, encoding="utf-8") as f:
-                  if any(r.get("metodo") not in attuali for r in csv.DictReader(f, delimiter=";")):
+                  if any(r.get("metodo") not in attuali
+                         and not (r.get("metodo") in validi_se_ok and r.get("stato_estrazione") == "ok")
+                         for r in csv.DictReader(f, delimiter=";")):
                       print(p.split("/")[1])
           PY
           )
