@@ -71117,15 +71117,15 @@ B857;CASABONA;KR;2025;abitazione_principale_lusso;0.6;2025;delibera
 B857;CASABONA;KR;2025;gruppo_d_stato;1.06;2025;delibera
 B857;CASABONA;KR;2025;aree_fabbricabili;1.06;2025;delibera
 B857;CASABONA;KR;2025;terreni_agricoli;0.76;2024;anno_precedente
-B857;CASABONA;KR;2026;altri_fabbricati;1.06;2025;anno_precedente
-B857;CASABONA;KR;2026;abitazione_principale_lusso;0.6;2025;anno_precedente
-B857;CASABONA;KR;2026;gruppo_d_stato;1.06;2025;anno_precedente
-B857;CASABONA;KR;2026;aree_fabbricabili;1.06;2025;anno_precedente
+B857;CASABONA;KR;2026;altri_fabbricati;1.06;2026;delibera
+B857;CASABONA;KR;2026;abitazione_principale_lusso;0.6;2026;delibera
+B857;CASABONA;KR;2026;gruppo_d_stato;1.06;2026;delibera
+B857;CASABONA;KR;2026;aree_fabbricabili;1.06;2026;delibera
 B857;CASABONA;KR;2026;terreni_agricoli;0.76;2024;anno_precedente
-B857;CASABONA;KR;2027;altri_fabbricati;1.06;2025;anno_precedente
-B857;CASABONA;KR;2027;abitazione_principale_lusso;0.6;2025;anno_precedente
-B857;CASABONA;KR;2027;gruppo_d_stato;1.06;2025;anno_precedente
-B857;CASABONA;KR;2027;aree_fabbricabili;1.06;2025;anno_precedente
+B857;CASABONA;KR;2027;altri_fabbricati;1.06;2026;anno_precedente
+B857;CASABONA;KR;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
+B857;CASABONA;KR;2027;gruppo_d_stato;1.06;2026;anno_precedente
+B857;CASABONA;KR;2027;aree_fabbricabili;1.06;2026;anno_precedente
 B857;CASABONA;KR;2027;terreni_agricoli;0.76;2024;anno_precedente
 B858;CASACALENDA;CB;2014;altri_fabbricati;1.0;2014;delibera
 B858;CASACALENDA;CB;2014;abitazione_principale_lusso;0.5;2014;delibera
@@ -112273,10 +112273,10 @@ C936;VALSOLDA;CO;2026;abitazione_principale_lusso;0.6;2026;delibera
 C936;VALSOLDA;CO;2026;gruppo_d_stato;1.06;2026;delibera
 C936;VALSOLDA;CO;2026;aree_fabbricabili;1.06;2026;delibera
 C936;VALSOLDA;CO;2026;terreni_agricoli;0.76;2022;anno_precedente
-C936;VALSOLDA;CO;2027;altri_fabbricati;1.06;2026;anno_precedente
-C936;VALSOLDA;CO;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-C936;VALSOLDA;CO;2027;gruppo_d_stato;1.06;2026;anno_precedente
-C936;VALSOLDA;CO;2027;aree_fabbricabili;1.06;2026;anno_precedente
+C936;VALSOLDA;CO;2027;altri_fabbricati;1.06;2027;delibera
+C936;VALSOLDA;CO;2027;abitazione_principale_lusso;0.6;2027;delibera
+C936;VALSOLDA;CO;2027;gruppo_d_stato;1.06;2027;delibera
+C936;VALSOLDA;CO;2027;aree_fabbricabili;1.06;2027;delibera
 C936;VALSOLDA;CO;2027;terreni_agricoli;0.76;2022;anno_precedente
 C937;COMUN NUOVO;BG;2014;abitazione_principale_lusso;0.1;2014;delibera
 C937;COMUN NUOVO;BG;2014;aree_fabbricabili;0.96;2014;delibera
@@ -170741,10 +170741,10 @@ E497;LAVENONE;BS;2026;altri_fabbricati;1.06;2026;delibera
 E497;LAVENONE;BS;2026;abitazione_principale_lusso;0.6;2026;delibera
 E497;LAVENONE;BS;2026;gruppo_d_stato;1.06;2026;delibera
 E497;LAVENONE;BS;2026;aree_fabbricabili;1.06;2026;delibera
-E497;LAVENONE;BS;2027;altri_fabbricati;1.06;2026;anno_precedente
-E497;LAVENONE;BS;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-E497;LAVENONE;BS;2027;gruppo_d_stato;1.06;2026;anno_precedente
-E497;LAVENONE;BS;2027;aree_fabbricabili;1.06;2026;anno_precedente
+E497;LAVENONE;BS;2027;altri_fabbricati;1.06;2027;delibera
+E497;LAVENONE;BS;2027;abitazione_principale_lusso;0.6;2027;delibera
+E497;LAVENONE;BS;2027;gruppo_d_stato;1.06;2027;delibera
+E497;LAVENONE;BS;2027;aree_fabbricabili;1.06;2027;delibera
 E498;LAVIANO;SA;2020;altri_fabbricati;0.1;2020;delibera
 E498;LAVIANO;SA;2020;abitazione_principale_lusso;0.4;2020;delibera
 E498;LAVIANO;SA;2021;altri_fabbricati;0.1;2020;anno_precedente
@@ -187267,11 +187267,11 @@ E949;MARIANA MANTOVANA;MN;2026;abitazione_principale_lusso;0.5;2026;delibera
 E949;MARIANA MANTOVANA;MN;2026;gruppo_d_stato;0.86;2026;delibera
 E949;MARIANA MANTOVANA;MN;2026;aree_fabbricabili;0.86;2026;delibera
 E949;MARIANA MANTOVANA;MN;2026;terreni_agricoli;0.76;2026;delibera
-E949;MARIANA MANTOVANA;MN;2027;altri_fabbricati;0.86;2026;anno_precedente
-E949;MARIANA MANTOVANA;MN;2027;abitazione_principale_lusso;0.5;2026;anno_precedente
-E949;MARIANA MANTOVANA;MN;2027;gruppo_d_stato;0.86;2026;anno_precedente
-E949;MARIANA MANTOVANA;MN;2027;aree_fabbricabili;0.86;2026;anno_precedente
-E949;MARIANA MANTOVANA;MN;2027;terreni_agricoli;0.76;2026;anno_precedente
+E949;MARIANA MANTOVANA;MN;2027;altri_fabbricati;0.86;2027;delibera
+E949;MARIANA MANTOVANA;MN;2027;abitazione_principale_lusso;0.5;2027;delibera
+E949;MARIANA MANTOVANA;MN;2027;gruppo_d_stato;0.86;2027;delibera
+E949;MARIANA MANTOVANA;MN;2027;aree_fabbricabili;0.86;2027;delibera
+E949;MARIANA MANTOVANA;MN;2027;terreni_agricoli;0.76;2027;delibera
 E951;MARIANO COMENSE;CO;2014;altri_fabbricati;1.03;2014;delibera
 E951;MARIANO COMENSE;CO;2014;gruppo_d_stato;0.76;2014;delibera
 E951;MARIANO COMENSE;CO;2015;altri_fabbricati;0.3;2015;delibera
@@ -250356,10 +250356,10 @@ G588;PIAZZOLO;BG;2026;altri_fabbricati;1.06;2026;delibera
 G588;PIAZZOLO;BG;2026;abitazione_principale_lusso;0.6;2026;delibera
 G588;PIAZZOLO;BG;2026;gruppo_d_stato;1.06;2026;delibera
 G588;PIAZZOLO;BG;2026;aree_fabbricabili;1.06;2026;delibera
-G588;PIAZZOLO;BG;2027;altri_fabbricati;1.06;2026;anno_precedente
-G588;PIAZZOLO;BG;2027;abitazione_principale_lusso;0.6;2026;anno_precedente
-G588;PIAZZOLO;BG;2027;gruppo_d_stato;1.06;2026;anno_precedente
-G588;PIAZZOLO;BG;2027;aree_fabbricabili;1.06;2026;anno_precedente
+G588;PIAZZOLO;BG;2027;altri_fabbricati;1.06;2027;delibera
+G588;PIAZZOLO;BG;2027;abitazione_principale_lusso;0.6;2027;delibera
+G588;PIAZZOLO;BG;2027;gruppo_d_stato;1.06;2027;delibera
+G588;PIAZZOLO;BG;2027;aree_fabbricabili;1.06;2027;delibera
 G589;PICCIANO;PE;2014;altri_fabbricati;1.06;2014;delibera
 G589;PICCIANO;PE;2015;altri_fabbricati;1.06;2014;anno_precedente
 G589;PICCIANO;PE;2016;altri_fabbricati;1.06;2014;anno_precedente
@@ -350136,10 +350136,10 @@ L274;TORRE ORSAIA;SA;2026;altri_fabbricati;0.86;2025;anno_precedente
 L274;TORRE ORSAIA;SA;2026;abitazione_principale_lusso;0.55;2025;anno_precedente
 L274;TORRE ORSAIA;SA;2026;gruppo_d_stato;0.86;2025;anno_precedente
 L274;TORRE ORSAIA;SA;2026;aree_fabbricabili;0.86;2025;anno_precedente
-L274;TORRE ORSAIA;SA;2027;altri_fabbricati;0.86;2025;anno_precedente
-L274;TORRE ORSAIA;SA;2027;abitazione_principale_lusso;0.55;2025;anno_precedente
-L274;TORRE ORSAIA;SA;2027;gruppo_d_stato;0.86;2025;anno_precedente
-L274;TORRE ORSAIA;SA;2027;aree_fabbricabili;0.86;2025;anno_precedente
+L274;TORRE ORSAIA;SA;2027;altri_fabbricati;0.86;2027;delibera
+L274;TORRE ORSAIA;SA;2027;abitazione_principale_lusso;0.55;2027;delibera
+L274;TORRE ORSAIA;SA;2027;gruppo_d_stato;0.86;2027;delibera
+L274;TORRE ORSAIA;SA;2027;aree_fabbricabili;0.86;2027;delibera
 L276;TORRE PALLAVICINA;BG;2014;altri_fabbricati;0.96;2014;delibera
 L276;TORRE PALLAVICINA;BG;2014;abitazione_principale_lusso;0.2;2014;delibera
 L276;TORRE PALLAVICINA;BG;2014;aree_fabbricabili;0.1;2014;delibera
