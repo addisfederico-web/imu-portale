@@ -1,7 +1,7 @@
 {
   "files": {},
   "csv_hashes": {
-    "2024_R": "c7c30ff4fef7dded07b65273e1dae33071f8044ea73390c33a8ef9b81e3bb42c",
+    "2024_R": "0bc4ff67faeebcbd16aba53616bb2b02edd37a3d86c00395a823f7b40078a880",
     "2024_D": "ba39554aef06956333e061abcfd7aaac81d4593a6742915bd7eb33ca81984abf"
   },
   "regolamenti_links": {
@@ -3753,6 +3753,66 @@
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f230806a4a28&nome=185969_CIMUNIC-20vr24i826d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f230806a4a45&nome=185969_CIMUNIC-20vr24i826dAM.pdf",
       "ha_variante_am": "si",
+      "note": ""
+    },
+    "I995_2024_187072_CIMUNIC-14ca24i995d.pdf": {
+      "codice_catastale": "I995",
+      "comune": "SUELLI",
+      "provincia": "CA",
+      "regione": "Sardegna",
+      "anno": "2024",
+      "numero_atto": "25",
+      "data_atto": "22/12/2023",
+      "data_pubblicazione": "19/09/2024",
+      "nome_file_principale": "187072_CIMUNIC-14ca24i995d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f230806c2b82&nome=187072_CIMUNIC-14ca24i995d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f230806c2b79&nome=187072_CIMUNIC-14ca24i995dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "E747_2024_180170_CIMUNIC-14ot24e747d.pdf": {
+      "codice_catastale": "E747",
+      "comune": "LUOGOSANTO",
+      "provincia": "OT",
+      "regione": "Sardegna",
+      "anno": "2024",
+      "numero_atto": "47",
+      "data_atto": "29/12/2023",
+      "data_pubblicazione": "25/01/2024",
+      "nome_file_principale": "180170_CIMUNIC-14ot24e747d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080558a63&nome=180170_CIMUNIC-14ot24e747d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080558a78&nome=180170_CIMUNIC-14ot24e747dAM.pdf",
+      "ha_variante_am": "si",
+      "note": "TESTO REGOLAMENTO INSERITO NEL FILE DELLA DELIBERA"
+    },
+    "F667_2024_185216_CIMUNIC-14ot24f667d.pdf": {
+      "codice_catastale": "F667",
+      "comune": "MONTI",
+      "provincia": "OT",
+      "regione": "Sardegna",
+      "anno": "2024",
+      "numero_atto": "18",
+      "data_atto": "14/06/2024",
+      "data_pubblicazione": "18/06/2024",
+      "nome_file_principale": "185216_CIMUNIC-14ot24f667d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f2308062a964&nome=185216_CIMUNIC-14ot24f667d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f2308062a40d&nome=185216_CIMUNIC-14ot24f667dAM.pdf",
+      "ha_variante_am": "si",
+      "note": "INAPPLICABILE PER IL 2024 (ADOTTATA OLTRE TERMINE BILANCIO)"
+    },
+    "I428_2024_187867_CIMUNIC-14vs24i428dAM.pdf": {
+      "codice_catastale": "I428",
+      "comune": "SARDARA",
+      "provincia": "VS",
+      "regione": "Sardegna",
+      "anno": "2024",
+      "numero_atto": "26",
+      "data_atto": "17/06/2024",
+      "data_pubblicazione": "03/10/2024",
+      "nome_file_principale": "187867_CIMUNIC-14vs24i428dAM.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f230806d94b0&nome=187867_CIMUNIC-14vs24i428dAM.pdf",
+      "url_variante_am": "",
+      "ha_variante_am": "no",
       "note": ""
     }
   }
