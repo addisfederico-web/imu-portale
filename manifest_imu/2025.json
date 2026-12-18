@@ -1,7 +1,7 @@
 {
   "files": {},
   "csv_hashes": {
-    "2025_R": "f37468049baaefc857ae3a75bfe32bcd9beb140092127e821cb0157f00dc3edd",
+    "2025_R": "5ac20704bddfdb4ad183af7cbc04fbaf857d4231807708175b57b8d58fe96cfe",
     "2025_D": "d9ebe949171fa3482a74c826aff1a9e78f900f3c1d36374bea44f05c5c7fb893"
   },
   "regolamenti_links": {
@@ -7007,6 +7007,51 @@
       "nome_file_principale": "192386_CIMUNIC-20vr25l781d.pdf",
       "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f230807c34d8&nome=192386_CIMUNIC-20vr25l781d.pdf",
       "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f230807c34ce&nome=192386_CIMUNIC-20vr25l781dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "D430_2025_191871_CIMUNIC-14ca25d430d.pdf": {
+      "codice_catastale": "D430",
+      "comune": "ESCALAPLANO",
+      "provincia": "CA",
+      "regione": "Sardegna",
+      "anno": "2025",
+      "numero_atto": "30",
+      "data_atto": "06/12/2024",
+      "data_pubblicazione": "10/03/2025",
+      "nome_file_principale": "191871_CIMUNIC-14ca25d430d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f2308079cbbb&nome=191871_CIMUNIC-14ca25d430d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f2308079ce68&nome=191871_CIMUNIC-14ca25d430dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "I312_2025_190463_CIMUNIC-14ot25i312d.pdf": {
+      "codice_catastale": "I312",
+      "comune": "SANTA TERESA GALLURA",
+      "provincia": "OT",
+      "regione": "Sardegna",
+      "anno": "2025",
+      "numero_atto": "41",
+      "data_atto": "19/12/2024",
+      "data_pubblicazione": "07/01/2025",
+      "nome_file_principale": "190463_CIMUNIC-14ot25i312d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080749cb1&nome=190463_CIMUNIC-14ot25i312d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f23080749ca3&nome=190463_CIMUNIC-14ot25i312dAM.pdf",
+      "ha_variante_am": "si",
+      "note": ""
+    },
+    "L463_2025_191354_CIMUNIC-14vs25l463d.pdf": {
+      "codice_catastale": "L463",
+      "comune": "TUILI",
+      "provincia": "VS",
+      "regione": "Sardegna",
+      "anno": "2025",
+      "numero_atto": "36",
+      "data_atto": "16/12/2024",
+      "data_pubblicazione": "12/02/2025",
+      "nome_file_principale": "191354_CIMUNIC-14vs25l463d.pdf",
+      "url_regolamento": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f2308077b92c&nome=191354_CIMUNIC-14vs25l463d.pdf",
+      "url_variante_am": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_imu/download_lib.php?key=0900f2308077b5db&nome=191354_CIMUNIC-14vs25l463dAM.pdf",
       "ha_variante_am": "si",
       "note": ""
     }
