@@ -17,6 +17,15 @@ Formato di tutti i CSV: UTF-8, separatore `;`, così le virgole dei numeri non s
 - `riepilogo_imu_comuni_<anno>.csv`: una riga per delibera, con `url_delibera` e l'esito dell'estrazione.
 - `link_regolamenti_imu_<anno>.csv`: un regolamento per riga, con `url_regolamento` e `url_variante_am`.
 
+## IMI della provincia di Bolzano (`export_imi_bz/<anno>/aliquote_imi_bz_<anno>.csv`)
+
+In Alto Adige al posto dell'IMU c'è l'IMI (GIS, legge provinciale 3/2014), con regole proprie. La Provincia pubblica per ogni comune e anno una **tabella riassuntiva su modello unico** (portale enti locali, sezione IMI): `imi_bolzano.py` le legge tutte dal 2014 (il 2020 non è stato pubblicato dalla Provincia).
+
+- Una riga per voce della tabella: `descrizione` (italiano), `aliquota_raw`/`aliquota_valore` (percentuale), `detrazione_euro`, `codice_ascot` (codice provinciale della fattispecie, uguale in tutti i comuni: A0100 = abitazione principale), `codice_f24`, `comune_con_esigenza_abitativa` (aliquote più alte per le seconde case), link alla tabella e alla delibera.
+- Le righe senza codice ASCOT sono di solito l'aliquota ordinaria (0,76% di base).
+- `metodo = ocr`: tabella scansionata, letta con OCR (poche, da verificare). Alcuni anni alcuni comuni pubblicano solo la delibera senza tabella: per quegli anni il comune manca.
+- Workflow `Aggiorna IMI Bolzano`: ogni lunedì, legge solo le tabelle nuove (`export_imi_bz/manifest.json`).
+
 ## Serie storica (`export_imu/serie/imu_aliquote_comuni.csv`)
 
 Per i grafici: una riga per comune, anno e fattispecie (`altri_fabbricati` = aliquota ordinaria, `abitazione_principale_lusso`, `gruppo_d_stato`, `aree_fabbricabili`, `terreni_agricoli`) con `aliquota_percento` (i per mille divisi per 10). `origine`: `delibera` (letta da una delibera dell'anno) o `anno_precedente` (nessuna delibera la modifica: per legge resta in vigore l'ultima, dell'anno in `anno_fonte`). Valori oltre i limiti di legge scartati. Si rigenera a ogni aggiornamento (`serie_imu.py`).
