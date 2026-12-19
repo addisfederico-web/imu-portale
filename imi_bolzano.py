@@ -183,7 +183,7 @@ def leggi_tabella(t: str) -> tuple[list[dict], str]:
     return voci, esigenza
 
 
-RE_TEDESCO = re.compile(r"[äöüß]|\b(mit|und|der|die|das|für|von|im|zur|Wohnung|Gebäude)\b")
+RE_TEDESCO = re.compile(r"[äöüß]|\b(mit|und|der|die|das|des|für|von|vom|im|zur|wird|Absatz|Gesetzes|Wohnung|Gebäude)\b")
 
 
 def completa_descrizioni(righe: list[dict]) -> None:
@@ -259,8 +259,9 @@ def main() -> int:
         with (d / f"aliquote_imi_bz_{anno}.csv").open("w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=CAMPI, delimiter=";", extrasaction="ignore")
             w.writeheader()
-            w.writerows(sorted(righe, key=lambda r: (r["comune"], int(r["posizione"] or 0))))
-        print(f"{anno}: {len({r['codice_catastale'] for r in righe})} comuni, {len(righe)} righe")
+            uniche = list({tuple(str(r.get(c, "")) for c in CAMPI if c != "url_delibera"): r for r in righe}.values())
+            w.writerows(sorted(uniche, key=lambda r: (r["comune"], int(r["posizione"] or 0))))
+        print(f"{anno}: {len({r['codice_catastale'] for r in uniche})} comuni, {len(uniche)} righe")
     return 0
 
 
