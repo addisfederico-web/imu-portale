@@ -1,0 +1,45 @@
+name: Aggiorna IMIS Trento
+
+# Aliquote IMIS dei comuni della provincia di Trento dal Portale IMIS del Consorzio dei Comuni Trentini
+# (accesso ospite). Ogni lunedì rilegge l'anno in corso e il prossimo: i comuni confermano i dati in primavera.
+# A mano: Actions > Aggiorna IMIS Trento > Run workflow (anni separati da spazio, vuoto = in corso e prossimo).
+on:
+  schedule:
+    - cron: "53 4 * * 1"
+  workflow_dispatch:
+    inputs:
+      anni:
+        description: "Anni (es. 2024 2025 2026)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: imis-trento
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - run: pip install requests beautifulsoup4
+      - name: Leggi le schede dei comuni
+        run: python imis_trento.py ${{ inputs.anni }}
+      - name: Salva
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A export_imis_tn
+          if git diff --cached --quiet; then echo "Nessuna novità"; exit 0; fi
+          git commit -q -m "Aggiorna aliquote IMIS Trento"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; sleep 15; done
+          exit 1

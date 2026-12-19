@@ -26,6 +26,15 @@ In Alto Adige al posto dell'IMU c'è l'IMI (GIS, legge provinciale 3/2014), con 
 - `metodo = ocr`: tabella scansionata, letta con OCR (poche, da verificare). Alcuni anni alcuni comuni pubblicano solo la delibera senza tabella: per quegli anni il comune manca.
 - Workflow `Aggiorna IMI Bolzano`: ogni lunedì, legge solo le tabelle nuove (`export_imi_bz/manifest.json`).
 
+## IMIS della provincia di Trento (`export_imis_tn/<anno>/`)
+
+In Trentino al posto dell'IMU c'è l'IMIS (legge provinciale 14/2014). `imis_trento.py` legge le schede che i comuni confermano nel Portale IMIS del Consorzio dei Comuni Trentini (accesso ospite, dal 2024; nel 2026 131 comuni su 166).
+
+- `aliquote_imis_tn_<anno>.csv`: una riga per comune e categoria catastale (A01…F04, FBR = aree fabbricabili) con `aliquota` (ordinaria), `aliquota_oltre_soglia` (D1 con rendita oltre 75.000 €, D7/D8 oltre 50.000 €), `aliquota_abitazione_principale`, `aliquota_strumentali_agricoli`.
+- `parametri_imis_tn_<anno>.csv`: detrazione per l'abitazione principale, agevolazioni (comodato, anziani in casa di riposo, AIRE), fattispecie particolari, importo minimo, scadenze.
+- Il portale usa per qualche comune un codice Istat vecchio: il comune si riconosce anche per nome.
+- Workflow `Aggiorna IMIS Trento`: ogni lunedì, anno in corso e prossimo. I comuni che non sono nel portale si coprono con le delibere del MEF (`export_imu`).
+
 ## Serie storica (`export_imu/serie/imu_aliquote_comuni.csv`)
 
 Per i grafici: una riga per comune, anno e fattispecie (`altri_fabbricati` = aliquota ordinaria, `abitazione_principale_lusso`, `gruppo_d_stato`, `aree_fabbricabili`, `terreni_agricoli`) con `aliquota_percento` (i per mille divisi per 10). `origine`: `delibera` (letta da una delibera dell'anno) o `anno_precedente` (nessuna delibera la modifica: per legge resta in vigore l'ultima, dell'anno in `anno_fonte`). Valori oltre i limiti di legge scartati. Si rigenera a ogni aggiornamento (`serie_imu.py`).
